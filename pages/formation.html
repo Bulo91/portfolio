@@ -21,11 +21,10 @@
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="a-propos.html">À propos</a></li>
                 <li><a href="formation.html" class="active">Formation</a></li>
-                <li><a href="competences-bts.html">Compétences BTS</a></li>
+                <li><a href="competences-bts.html">Compétences</a></li>
                 <li><a href="situations.html">Situations</a></li>
                 <li><a href="stages.html">Stages</a></li>
                 <li><a href="veille-technologique.html">Veille technologique</a></li>
-                <li><a href="preuves-annexes.html">Preuves</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             
@@ -63,11 +62,10 @@
         <section class="page-header">
             <a href="../index.html" class="back-link">← Retour à l'accueil</a>
             <h1>Ma formation</h1>
-            <p>Mon parcours scolaire et mes formations.</p>
         </section>
 
         <!-- ===== TIMELINE DES FORMATIONS ===== -->
-        <section class="content">
+        <section class="content content--max-xl">
             <div class="formation-timeline">
                 <!-- BTS SIO SLAM -->
                 <article class="formation-card formation-card--current">
@@ -160,19 +158,8 @@
             </div>
         </section>
 
-        <!-- ===== COMPÉTENCES TECHNIQUES (données : assets/data/data.js) ===== -->
-        <section class="content" aria-labelledby="competences-techniques-title">
-            <div class="section-header">
-                <h2 id="competences-techniques-title">Compétences techniques</h2>
-                <p>Technologies, outils et pratiques mobilisés dans le cadre du BTS SIO option SLAM</p>
-            </div>
-            <div id="competencesTechniquesContainer" class="competences-tech">
-                <p class="text-muted">Chargement…</p>
-            </div>
-        </section>
-
         <!-- ===== CERTIFICATIONS ===== -->
-        <section class="content">
+        <section class="content content--max-xl">
             <div class="section-header">
                 <h2>Certifications et compétences</h2>
                 <p>Certifications obtenues et compétences validées</p>
@@ -185,7 +172,9 @@
                     <p class="certification-card__date">16/02/2026</p>
                     <p class="text-muted" style="font-size: 0.85rem; margin-bottom: var(--space-sm);">Ministère de l’Éducation nationale / Plateforme PIX</p>
                     <p class="certification-card__desc">La certification PIX permet d’évaluer et de valider les compétences numériques, notamment dans les domaines de la gestion des données, de la communication, de la sécurité et de la création de contenu.</p>
-                    <p class="text-muted" style="font-size: 0.85rem; margin-top: var(--space-md); text-align: left;"><strong>Preuve :</strong> attestation PIX disponible sur demande le jour de soutenance.</p>
+                    <div class="certification-card__actions">
+                        <a href="../assets/documents/certification-pix-20260216.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Ouvrir le certificat PIX (PDF)</a>
+                    </div>
                 </article>
             </div>
         </section>
@@ -204,7 +193,6 @@
     </footer>
 
     <!-- ========== SCRIPTS ========== -->
-    <script src="../assets/data/data.js"></script>
     <script src="../assets/js/main.js"></script>
 </body>
 </html>

@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Compétences BTS SIO SLAM - Bulent KURT - Tableau de synthèse des compétences et lien avec les projets du portfolio.">
+    <meta name="description" content="Compétences techniques et référentiel BTS SIO SLAM - Bulent KURT - Langages, outils, méthodes et tableau de synthèse.">
     <meta name="author" content="Bulent KURT">
     <meta name="theme-color" content="#7C9EB2">
-    <title>Compétences BTS | Portfolio BTS SIO SLAM - Bulent KURT</title>
+    <title>Compétences | Portfolio BTS SIO SLAM - Bulent KURT</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css" crossorigin="anonymous">
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -16,19 +17,18 @@
             <div class="logo">
                 <a href="../index.html" aria-label="Accueil">Bulent KURT - Portfolio</a>
             </div>
-            
+
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="a-propos.html">À propos</a></li>
                 <li><a href="formation.html">Formation</a></li>
-                <li><a href="competences-bts.html" class="active">Compétences BTS</a></li>
+                <li><a href="competences-bts.html" class="active">Compétences</a></li>
                 <li><a href="situations.html">Situations</a></li>
                 <li><a href="stages.html">Stages</a></li>
                 <li><a href="veille-technologique.html">Veille technologique</a></li>
-                <li><a href="preuves-annexes.html">Preuves</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
-            
+
             <div class="navbar-actions">
                 <button class="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false">
                     <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -46,7 +46,7 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                
+
                 <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
                     <span></span>
                     <span></span>
@@ -59,34 +59,289 @@
     <main class="competences-bts-page">
         <section class="page-header">
             <a href="../index.html" class="back-link">← Retour à l'accueil</a>
-            <h1>Compétences BTS SIO</h1>
-            <p>Référentiel officiel et tableau de synthèse</p>
+            <h1>Compétences</h1>
+            <p class="page-header__lead">Vue structurée des langages, outils et pratiques mobilisés en formation et en projets — niveaux donnés à titre indicatif.</p>
         </section>
 
-        <section class="content content-narrow" aria-labelledby="competences-intro-title">
-            <h2 id="competences-intro-title" class="visually-hidden">Présentation</h2>
-            <div class="competences-intro">
-                <p>Dans le cadre de ma formation en BTS SIO option SLAM, j’ai développé plusieurs compétences en lien avec le référentiel officiel.</p>
-                <p>Ces compétences sont mobilisées à travers les différentes situations professionnelles présentées dans ce portfolio.</p>
-                <p>Le tableau de synthèse ci-dessous permet de visualiser l’ensemble des compétences acquises et leur lien avec mes projets.</p>
+        <!-- 1. Langages et technologies -->
+        <section class="content" aria-labelledby="langages-tech-title">
+            <div class="section-header">
+                <h2 id="langages-tech-title">Langages et technologies</h2>
+                <p>Technologies utilisées dans mes réalisations : niveau, rôle et contexte.</p>
             </div>
-
-            <div class="competences-bts-list">
-                <h3 class="competences-bts-list__title">Compétences principales</h3>
-                <ul class="competences-list">
-                    <li>Développement d’applications</li>
-                    <li>Gestion de bases de données</li>
-                    <li>Travail en mode projet</li>
-                    <li>Maintenance et amélioration d’applications</li>
-                    <li>Utilisation d’API et services web</li>
-                </ul>
+            <div class="skill-cards-grid" role="list">
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-html5-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">HTML</h3>
+                    <span class="skill-niveau skill-niveau--bon">Bon</span>
+                    <p class="skill-card__usage">Structure des pages web</p>
+                    <p class="skill-card__context">Portfolio, projets BTS</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-css3-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">CSS</h3>
+                    <span class="skill-niveau skill-niveau--bon">Bon</span>
+                    <p class="skill-card__usage">Mise en forme, responsive design</p>
+                    <p class="skill-card__context">Portfolio, projets web</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-javascript-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">JavaScript</h3>
+                    <span class="skill-niveau skill-niveau--debutant">Débutant</span>
+                    <p class="skill-card__usage">Interactions simples</p>
+                    <p class="skill-card__context">Portfolio</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-php-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">PHP</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Développement back-end</p>
+                    <p class="skill-card__context">Symfony, BTS</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-mysql-original colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">SQL</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Bases de données</p>
+                    <p class="skill-card__context">BTS, API, Android</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-java-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Java</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">POO et applications Android</p>
+                    <p class="skill-card__context">MediatekFormation Mobile</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-csharp-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">C#</h3>
+                    <span class="skill-niveau skill-niveau--debutant">Débutant</span>
+                    <p class="skill-card__usage">API REST</p>
+                    <p class="skill-card__context">MediatekDocuments</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-python-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Python</h3>
+                    <span class="skill-niveau skill-niveau--debutant">Débutant</span>
+                    <p class="skill-card__usage">Apprentissage et exercices</p>
+                    <p class="skill-card__context">Exercices</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-symfony-original colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Symfony</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Applications web</p>
+                    <p class="skill-card__context">MediatekFormation</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--local" aria-hidden="true">
+                        <img class="skill-card__logo-img" src="../assets/icons/twig.svg" width="48" height="48" alt="" loading="lazy" decoding="async" data-fallback="Twig">
+                        <span class="skill-card__logo-placeholder" hidden aria-hidden="true"></span>
+                    </div>
+                    <h3 class="skill-card__title">Twig</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Templates côté serveur</p>
+                    <p class="skill-card__context">Symfony</p>
+                </article>
+                <article class="skill-card" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--local" aria-hidden="true">
+                        <img class="skill-card__logo-img" src="../assets/icons/api-rest.svg" width="48" height="48" alt="" loading="lazy" decoding="async" data-fallback="API">
+                        <span class="skill-card__logo-placeholder" hidden aria-hidden="true"></span>
+                    </div>
+                    <h3 class="skill-card__title">API REST</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Communication entre services</p>
+                    <p class="skill-card__context">API, Android</p>
+                </article>
+                <article class="skill-card skill-card--discrete" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--local" aria-hidden="true">
+                        <img class="skill-card__logo-img" src="../assets/icons/c.svg" width="48" height="48" alt="" loading="lazy" decoding="async" data-fallback="C">
+                        <span class="skill-card__logo-placeholder" hidden aria-hidden="true"></span>
+                    </div>
+                    <h3 class="skill-card__title">C</h3>
+                    <span class="skill-niveau skill-niveau--debutant">Débutant</span>
+                    <p class="skill-card__usage">Bases de la programmation système</p>
+                    <p class="skill-card__context">BUT GEII (hors socle BTS SIO)</p>
+                </article>
             </div>
         </section>
 
-        <section class="content content-narrow" aria-labelledby="tableau-synthese-title">
-            <h2 id="tableau-synthese-title" class="visually-hidden">Tableau de synthèse</h2>
+        <!-- 2. Outils et environnements -->
+        <section class="content" aria-labelledby="outils-env-title">
+            <div class="section-header">
+                <h2 id="outils-env-title">Outils et environnements</h2>
+                <p>Environnements de travail et chaîne d’outils.</p>
+            </div>
+            <div class="skill-cards-grid skill-cards-grid--tools" role="list">
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-git-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Git</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Versioning</p>
+                    <p class="skill-card__context">BTS, stages</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-github-original colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">GitHub</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Gestion de dépôts</p>
+                    <p class="skill-card__context">Projets</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-vscode-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">VS Code</h3>
+                    <span class="skill-niveau skill-niveau--bon">Bon</span>
+                    <p class="skill-card__usage">Développement web</p>
+                    <p class="skill-card__context">Usage principal</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-androidstudio-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Android Studio</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Développement mobile</p>
+                    <p class="skill-card__context">Projets Android</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-visualstudio-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Visual Studio</h3>
+                    <span class="skill-niveau skill-niveau--mixte">Débutant à intermédiaire</span>
+                    <p class="skill-card__usage">Développement C#</p>
+                    <p class="skill-card__context">MediatekDocuments</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--local" aria-hidden="true">
+                        <img class="skill-card__logo-img" src="../assets/icons/wamp.svg" width="48" height="48" alt="" loading="lazy" decoding="async" data-fallback="WAMP">
+                        <span class="skill-card__logo-placeholder" hidden aria-hidden="true"></span>
+                    </div>
+                    <h3 class="skill-card__title">WAMP</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Environnement local web / PHP</p>
+                    <p class="skill-card__context">Tests et projets</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--local" aria-hidden="true">
+                        <img class="skill-card__logo-img" src="../assets/icons/phpmyadmin.svg" width="48" height="48" alt="" loading="lazy" decoding="async" data-fallback="pma">
+                        <span class="skill-card__logo-placeholder" hidden aria-hidden="true"></span>
+                    </div>
+                    <h3 class="skill-card__title">phpMyAdmin</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Gestion MySQL</p>
+                    <p class="skill-card__context">Projets web</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-postman-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">Postman</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Tests d’API</p>
+                    <p class="skill-card__context">API REST</p>
+                </article>
+                <article class="skill-card skill-card--tool" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--devicon" aria-hidden="true">
+                        <i class="devicon-sqlite-plain colored"></i>
+                    </div>
+                    <h3 class="skill-card__title">SQLite</h3>
+                    <span class="skill-niveau skill-niveau--intermediaire">Intermédiaire</span>
+                    <p class="skill-card__usage">Base embarquée (mobile)</p>
+                    <p class="skill-card__context">Android</p>
+                </article>
+                <article class="skill-card skill-card--tool skill-card--discrete" role="listitem">
+                    <div class="skill-card__logo skill-card__logo--local" aria-hidden="true">
+                        <img class="skill-card__logo-img" src="../assets/icons/virtualbox.svg" width="48" height="48" alt="" loading="lazy" decoding="async" data-fallback="VBox">
+                        <span class="skill-card__logo-placeholder" hidden aria-hidden="true"></span>
+                    </div>
+                    <h3 class="skill-card__title">VirtualBox</h3>
+                    <span class="skill-niveau skill-niveau--debutant">Débutant</span>
+                    <p class="skill-card__usage">Machines virtuelles pour tests</p>
+                    <p class="skill-card__context">Usage ponctuel</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. Méthodes et pratiques -->
+        <section class="content content-narrow" aria-labelledby="methodes-title">
+            <div class="section-header">
+                <h2 id="methodes-title">Méthodes et pratiques</h2>
+                <p>Façons de travailler et de structurer les projets.</p>
+            </div>
+            <div class="methodes-grid" role="list">
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Versioning (Git)</h3>
+                    <p class="methode-card__text">Historisation des changements et branches pour isoler les évolutions.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Travail en mode projet (Kanban)</h3>
+                    <p class="methode-card__text">Découpage des tâches, suivi d’avancement et priorités.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">UML</h3>
+                    <p class="methode-card__text">Diagrammes de cas d’utilisation et de classes pour cadrer le besoin.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">MCD / MLD / MPD</h3>
+                    <p class="methode-card__text">Modélisation des données avant implémentation SQL.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Tests</h3>
+                    <p class="methode-card__text">Vérifications manuelles des parcours et des cas nominaux.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Débogage</h3>
+                    <p class="methode-card__text">Analyse des erreurs, logs et pas à pas dans l’IDE.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Sécurité (bases)</h3>
+                    <p class="methode-card__text">Principes élémentaires : validation des entrées, mots de passe, bonnes pratiques.</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Responsive design</h3>
+                    <p class="methode-card__text">Mise en page adaptable aux largeurs d’écran (CSS, media queries).</p>
+                </article>
+                <article class="methode-card" role="listitem">
+                    <h3 class="methode-card__title">Documentation</h3>
+                    <p class="methode-card__text">README, commentaires ciblés et notices utilisateur simples.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. Tableau de synthèse -->
+        <section class="content content-narrow" aria-labelledby="tableau-synthese-heading">
+            <div class="section-header">
+                <h2 id="tableau-synthese-heading">Tableau de synthèse</h2>
+                <p>Document attendu pour l’épreuve E4</p>
+            </div>
             <div class="competences-synthese">
-                <p class="text-muted">Le tableau de synthese est pret et sera remis avec le dossier de soutenance.</p>
+                <p>Le tableau de synthèse permet de visualiser les compétences mobilisées dans mes différentes situations professionnelles et constitue un document central pour l’épreuve.</p>
+                <a href="../assets/documents/tableau_synthese_bts_sio.ods" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Voir le tableau de synthèse</a>
             </div>
         </section>
     </main>
@@ -102,7 +357,6 @@
         </div>
     </footer>
 
-    <script src="../assets/data/data.js"></script>
     <script src="../assets/js/main.js"></script>
 </body>
 </html>

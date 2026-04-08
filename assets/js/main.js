@@ -615,16 +615,6 @@
                         a.href = `tel:${tel}`;
                     }
                 });
-
-                if (!fc.querySelector('.footer-note')) {
-                    const note = document.createElement('p');
-                    note.className = 'footer-note';
-                    note.textContent = 'Portfolio en cours d\'amelioration';
-                    note.style.opacity = '0.8';
-                    note.style.fontSize = '0.9rem';
-                    note.style.marginTop = '0.4rem';
-                    fc.appendChild(note);
-                }
             });
         },
 
@@ -710,7 +700,6 @@
             this.renderSituationsPage();
             this.renderStages();
             this.renderFormations();
-            this.renderPreuves();
             this.renderProfil();
             this.renderCompetencesTechniques();
         },
@@ -727,7 +716,7 @@
         },
 
         /**
-         * Compétences techniques (page Formation)
+         * Compétences techniques (page Compétences)
          */
         renderCompetencesTechniques() {
             const container = document.getElementById('competencesTechniquesContainer');
@@ -1018,72 +1007,6 @@
         },
 
         /**
-         * Preuves
-         */
-        renderPreuves() {
-            const container = document.getElementById('preuvesContainer');
-            if (!container || typeof portfolioData === 'undefined') return;
-
-            const preuves = portfolioData.preuves || [];
-            if (preuves.length === 0) {
-                container.innerHTML = '<p class="no-results">Aucune preuve configurée.</p>';
-                return;
-            }
-
-            // Grouper par catégorie
-            const grouped = {};
-            preuves.forEach(p => {
-                const cat = p.categorie || 'Autre';
-                if (!grouped[cat]) grouped[cat] = [];
-                grouped[cat].push(p);
-            });
-
-            let html = '';
-
-            Object.keys(grouped).forEach(cat => {
-                html += `
-                    <article class="preuves-section">
-                        <h2>${Utils.escapeHTML(cat)}</h2>
-                        <ul class="documents-list">
-                `;
-
-                grouped[cat].forEach(preuve => {
-                    const icon = this.getPreuveIcon(preuve.type);
-                    const hasFile = preuve.fichier && !/\[À compléter\]|^\s*$/i.test(preuve.fichier);
-                    const actionHTML = hasFile
-                        ? `<a href="${Utils.escapeHTML(preuve.fichier)}" class="btn btn-sm btn-secondary" target="_blank" rel="noopener noreferrer">Consulter</a>`
-                        : `<span class="text-muted">Document en preparation</span>`;
-                    html += `
-                        <li>
-                            <span class="doc-icon">${icon}</span>
-                            <div class="doc-info">
-                                <h3>${Utils.escapeHTML(preuve.id)} - ${Utils.escapeHTML(preuve.titre)}</h3>
-                                <p>${Utils.escapeHTML(preuve.description)}</p>
-                                ${actionHTML}
-                            </div>
-                        </li>
-                    `;
-                });
-
-                html += '</ul></article>';
-            });
-
-            container.innerHTML = html;
-        },
-
-        getPreuveIcon(type) {
-            const icons = {
-                'document': '📄',
-                'attestation': '🏆',
-                'certificat': '🎓',
-                'capture': '🖼️',
-                'code': '💻',
-                'pdf': '📑'
-            };
-            return icons[type] || '📎';
-        },
-
-        /**
          * Profil sur la page À propos
          */
         renderProfil() {
@@ -1113,6 +1036,33 @@
                     </div>
                 </div>
             `;
+        }
+    };
+
+    // ===================================
+    // 6b. FALLBACK LOGOS (page compétences BTS — SVG locaux)
+    // ===================================
+    const SkillCardLogoFallback = {
+        init() {
+            if (!Utils.isPage('competences-bts')) return;
+
+            document.querySelectorAll('.skill-card__logo--local img.skill-card__logo-img').forEach(img => {
+                const onFail = () => {
+                    const wrap = img.closest('.skill-card__logo');
+                    if (!wrap || wrap.classList.contains('skill-card__logo--broken')) return;
+                    wrap.classList.add('skill-card__logo--broken');
+                    const ph = wrap.querySelector('.skill-card__logo-placeholder');
+                    if (ph) {
+                        ph.textContent = img.getAttribute('data-fallback') || '?';
+                        ph.removeAttribute('hidden');
+                    }
+                };
+
+                img.addEventListener('error', onFail);
+                if (img.complete && img.naturalWidth === 0) {
+                    onFail();
+                }
+            });
         }
     };
 
@@ -1189,6 +1139,9 @@
 
         // 7. Aperçu compétences accueil
         HomeCompetencesPreview.init();
+
+        // 8. Fallback logos compétences BTS
+        SkillCardLogoFallback.init();
 
         // Log dev
         console.log('✅ Portfolio BTS SIO - Scripts initialisés');

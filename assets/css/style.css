@@ -160,6 +160,7 @@
        LAYOUT
        =================== */
     --max-width: 1200px;
+    --max-width-wide: 1400px;
     --max-width-narrow: 800px;
     --navbar-height: 80px;
     --sidebar-width: 280px;
@@ -600,6 +601,11 @@ main {
     max-width: var(--max-width-narrow);
 }
 
+/* Contenu plus large (évite le conflit avec .content--wide seul, utilisé ailleurs) */
+.content.content--max-xl {
+    max-width: var(--max-width-wide);
+}
+
 /* ===================================
    HERO SECTION
    =================================== */
@@ -755,7 +761,11 @@ main {
     font-size: 1.1rem;
     line-height: 1.75;
     max-width: 38rem;
-    margin: 0 auto var(--space-xl);
+    margin: 0 auto var(--space-lg);
+}
+
+.hero--minimal .hero-buttons--minimal {
+    margin-bottom: var(--space-xl);
 }
 
 .hero--minimal .hero-objective-block {
@@ -1651,6 +1661,225 @@ tbody tr:last-child td {
     align-items: center;
     gap: var(--space-sm);
     justify-content: center;
+}
+
+/* Page compétences BTS — grilles de cartes (logos Simple Icons) */
+.competences-bts-page .page-header__lead {
+    max-width: 40rem;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: var(--space-sm);
+    font-size: 1rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.skill-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--space-lg);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (min-width: 1100px) {
+    .skill-cards-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1099px) {
+    .skill-cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.skill-card:hover {
+    border-color: rgba(var(--color-primary-rgb), 0.35);
+    box-shadow: var(--shadow-card);
+}
+
+.skill-card--discrete {
+    opacity: 0.92;
+    border-style: dashed;
+    border-color: var(--color-border);
+}
+
+.skill-card--discrete:hover {
+    box-shadow: none;
+}
+
+.skill-card__logo {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-xs);
+    flex-shrink: 0;
+    border-radius: var(--radius-md);
+    background: rgba(var(--color-primary-rgb), 0.06);
+    box-sizing: border-box;
+}
+
+/* Devicon (police officielle) */
+.skill-card__logo--devicon i {
+    font-size: 2.5rem;
+    line-height: 1;
+    display: block;
+}
+
+/* SVG locaux */
+.skill-card__logo--local .skill-card__logo-img {
+    width: 44px;
+    height: 44px;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+.skill-card__logo-placeholder {
+    display: none;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    background: rgba(var(--color-primary-rgb), 0.08);
+    border: 1px dashed var(--color-border);
+    color: var(--color-text-secondary);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.15;
+    padding: 4px;
+    box-sizing: border-box;
+    word-break: break-word;
+}
+
+.skill-card__logo--broken .skill-card__logo-img {
+    display: none !important;
+}
+
+.skill-card__logo--broken .skill-card__logo-placeholder {
+    display: flex !important;
+}
+
+.skill-card__title {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--color-heading);
+    line-height: 1.3;
+}
+
+.skill-card--discrete .skill-card__title {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.skill-card .skill-niveau {
+    align-self: flex-start;
+}
+
+.skill-card__usage {
+    font-size: 0.875rem;
+    color: var(--color-text);
+    margin: 0;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.skill-card__context {
+    font-size: 0.8125rem;
+    color: var(--color-text-secondary);
+    margin: 0;
+    padding-top: var(--space-sm);
+    border-top: 1px solid var(--color-border-light);
+    line-height: 1.45;
+}
+
+.skill-niveau--mixte {
+    font-size: 0.625rem;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    font-weight: 600;
+    border-color: rgba(var(--color-primary-rgb), 0.45);
+    color: var(--color-text-secondary);
+    background: rgba(var(--color-primary-rgb), 0.06);
+}
+
+/* Logos couleur Devicon : pas d’inversion */
+[data-theme="dark"] .skill-card__logo--devicon i {
+    filter: none;
+    opacity: 0.98;
+}
+
+/* SVG locaux monochromes (#000) : inversion pour lisibilité */
+[data-theme="dark"] .skill-card__logo--local .skill-card__logo-img {
+    filter: brightness(0) invert(1);
+    opacity: 0.9;
+}
+
+[data-theme="dark"] .skill-card--discrete .skill-card__logo--local .skill-card__logo-img {
+    opacity: 0.8;
+}
+
+/* Méthodes — cartes sobres */
+.methodes-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+@media (min-width: 600px) {
+    .methodes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .methodes-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.methode-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-lg);
+}
+
+.methode-card__title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 var(--space-sm);
+    color: var(--color-heading);
+}
+
+.methode-card__text {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    margin: 0;
+    line-height: 1.55;
 }
 
 /* Actions tableau */
@@ -2699,7 +2928,7 @@ textarea {
 .formation-timeline {
     position: relative;
     padding-left: var(--space-3xl);
-    max-width: 900px;
+    max-width: 100%;
     margin: 0 auto;
 }
 
@@ -2737,7 +2966,7 @@ textarea {
 .formation-card__option,
 .formation-card__etablissement,
 .formation-card__description {
-    max-width: 75ch;
+    max-width: min(118ch, 100%);
 }
 
 .formation-card:hover {
@@ -2845,7 +3074,7 @@ textarea {
 .formation-card__description {
     color: var(--color-text);
     line-height: 1.9;
-    max-width: 75ch;
+    max-width: min(118ch, 100%);
 }
 
 .formation-card__description p {
@@ -2899,7 +3128,7 @@ textarea {
 /* Certifications */
 .certifications-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
     gap: var(--space-xl);
     margin-top: var(--space-xl);
 }
@@ -2946,6 +3175,14 @@ textarea {
     color: var(--color-text-secondary);
     font-size: 0.9rem;
     line-height: 1.6;
+}
+
+.certification-card__actions {
+    margin-top: var(--space-lg);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    justify-content: center;
 }
 
 /* Responsive timeline */
@@ -3130,6 +3367,25 @@ textarea {
     margin-bottom: 0;
 }
 
+.veille-card__source-wrap {
+    margin-top: var(--space-lg);
+    margin-bottom: 0 !important;
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border-light);
+}
+
+.veille-card__source-link {
+    color: var(--color-primary-light);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.veille-card__source-link:hover {
+    text-decoration: underline;
+    color: var(--color-primary);
+}
+
 .veille-conclusion {
     background: var(--color-surface);
     border: 1px solid var(--color-border);
@@ -3251,10 +3507,24 @@ textarea {
 }
 
 .veille-intro-images { grid-template-columns: repeat(3, 1fr); }
+.veille-intro-images--single {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+}
+
 .veille-evolution-images { grid-template-columns: repeat(3, 1fr); }
+.veille-evolution-images--pair {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 900px;
+}
+
 .veille-perspectives-images { grid-template-columns: repeat(3, 1fr); }
 .veille-method-images { grid-template-columns: repeat(3, 1fr); }
 .veille-conclusion-images { grid-template-columns: repeat(2, 1fr); }
+
+.veille-definition-images--single {
+    grid-template-columns: 1fr;
+}
 
 /* Frise chronologique */
 .veille-timeline {
@@ -3404,6 +3674,35 @@ textarea {
     font-weight: bold;
 }
 
+/* Domaines : cartes sans photo (version sobre) */
+.veille-domaine-card--compact .veille-domaine-card__head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-lg);
+    background: var(--color-card);
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.veille-domaine-card--compact .veille-domaine-card__head h3 {
+    margin: 0;
+    color: var(--color-heading);
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.veille-domaine-card--compact .veille-domaine-card__icon {
+    position: static;
+    filter: none;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.veille-domaine-card--compact .veille-domaine-card__body {
+    padding-top: var(--space-md);
+}
+
 /* Avantages / Limites : deux colonnes */
 .veille-pros-cons {
     display: grid;
@@ -3491,12 +3790,21 @@ textarea {
     color: var(--color-warning);
 }
 
-/* Perspectives : texte + image */
+/* Perspectives : texte + une illustration */
 .veille-perspectives-layout {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr minmax(220px, 360px);
     gap: var(--space-xl);
     margin-top: var(--space-lg);
+    align-items: start;
+}
+
+.veille-perspectives-aside {
+    margin: 0;
+}
+
+.veille-perspectives-aside .veille-figure {
+    margin: 0;
 }
 
 .veille-perspectives-text p {
@@ -3601,6 +3909,15 @@ textarea {
     }
 
     .veille-domaines-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .veille-evolution-images--pair {
+        grid-template-columns: 1fr;
+        max-width: none;
+    }
+
+    .veille-perspectives-layout {
         grid-template-columns: 1fr;
     }
 
@@ -3955,6 +4272,26 @@ textarea {
 .situation-section h3 {
     margin-top: var(--space-lg);
     margin-bottom: var(--space-sm);
+}
+
+.situation-section .images-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-md);
+    margin-top: var(--space-sm);
+}
+
+.situation-section .images-grid img {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border-light);
+    box-shadow: var(--shadow-card);
+}
+
+.situation-section h3 + img {
+    margin-top: var(--space-sm);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border-light);
+    box-shadow: var(--shadow-card);
 }
 
 .competences-mobilisees {
@@ -4530,7 +4867,9 @@ footer a:hover {
     .cards-container,
     .situations-grid,
     .skills-grid,
-    .competences-grid {
+    .competences-grid,
+    .skill-cards-grid,
+    .methodes-grid {
         display: block;
     }
     

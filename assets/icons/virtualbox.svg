@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true">
+  <!-- Placeholder VirtualBox  remplacez par votre SVG officiel si besoin -->
+  <path fill="none" stroke="#000" stroke-width="2" d="M8 16 24 8l16 8v16l-16 8-16-8V16z"/>
+  <path fill="#000" d="M24 20 32 24v8l-8 4-8-4v-8l8-4z" opacity="0.85"/>
+</svg>

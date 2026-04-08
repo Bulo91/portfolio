@@ -388,58 +388,8 @@ const portfolioData = {
     ],
 
     // =========================================================================
-    // PREUVES ET ANNEXES
+    // Preuves : integrees dans chaque page de situation (plus de page dediee).
     // =========================================================================
-    // Documents justificatifs pour les épreuves
-    // Types : document, attestation, certificat, capture, code, pdf
-    // =========================================================================
-    preuves: [
-        {
-            id: "P01",
-            titre: "Tableau de synthese BTS SIO",
-            type: "document",
-            categorie: "Documents de reference",
-            description: "Document de synthese des competences (version a deposer avant soutenance).",
-            fichier: "",
-            situationsLiees: ["SP01", "SP02", "SP03"]
-        },
-        {
-            id: "P02",
-            titre: "Attestations de stage",
-            type: "attestation",
-            categorie: "Stages",
-            description: "Attestations des deux periodes de stage (fichier a deposer dans assets/documents).",
-            fichier: "",
-            situationsLiees: ["SP01", "SP02", "SP03"]
-        },
-        {
-            id: "P03",
-            titre: "Preuves situation SP01",
-            type: "capture",
-            categorie: "Situations professionnelles",
-            description: "Captures, extraits de code et documentation associes a SP01.",
-            fichier: "",
-            situationsLiees: ["SP01"]
-        },
-        {
-            id: "P04",
-            titre: "Preuves situation SP02",
-            type: "capture",
-            categorie: "Situations professionnelles",
-            description: "Captures, scripts SQL et elements techniques associes a SP02.",
-            fichier: "",
-            situationsLiees: ["SP02"]
-        },
-        {
-            id: "P05",
-            titre: "Preuves situation SP03",
-            type: "capture",
-            categorie: "Situations professionnelles",
-            description: "Captures mobile, APK et documentation associes a SP03.",
-            fichier: "",
-            situationsLiees: ["SP03"]
-        }
-    ],
 
     // =========================================================================
     // CERTIFICATIONS (optionnel)
@@ -459,54 +409,46 @@ const portfolioData = {
     // =========================================================================
     // COMPÉTENCES TECHNIQUES (pour affichage — page Formation)
     // =========================================================================
+    // Aligné sur pages/competences-bts.html (affichage statique ; données de secours / cohérence)
     competencesTechniques: {
         langages: [
-            { nom: "HTML", niveau: "Bon", contexte: "Développement de pages web", projets: "Portfolio, projets BTS" },
-            { nom: "CSS", niveau: "Bon", contexte: "Mise en forme et responsive design", projets: "Portfolio, projets web" },
-            { nom: "JavaScript", niveau: "Débutant", contexte: "Dynamisation basique de pages web", projets: "Portfolio" },
-            { nom: "PHP", niveau: "Intermédiaire", contexte: "Développement back-end", projets: "Symfony, projets BTS" },
-            { nom: "SQL", niveau: "Intermédiaire", contexte: "Gestion de bases de données", projets: "Projets BTS, API" },
-            { nom: "Java", niveau: "Intermédiaire", contexte: "Programmation orientée objet", projets: "Projets Android / BTS" },
-            { nom: "C#", niveau: "Débutant", contexte: "Développement d’API", projets: "API REST C#" },
-            { nom: "Python", niveau: "Débutant", contexte: "Apprentissage", projets: "Exercices" }
+            { nom: "HTML", niveau: "Bon", contexte: "Structure des pages web", projets: "Portfolio, projets BTS" },
+            { nom: "CSS", niveau: "Bon", contexte: "Mise en forme, responsive design", projets: "Portfolio, projets web" },
+            { nom: "JavaScript", niveau: "Débutant", contexte: "Interactions simples", projets: "Portfolio" },
+            { nom: "PHP", niveau: "Intermédiaire", contexte: "Développement back-end", projets: "Symfony, BTS" },
+            { nom: "SQL", niveau: "Intermédiaire", contexte: "Bases de données", projets: "BTS, API, Android" },
+            { nom: "Java", niveau: "Intermédiaire", contexte: "POO et Android", projets: "MediatekFormation Mobile" },
+            { nom: "C#", niveau: "Débutant", contexte: "API REST", projets: "MediatekDocuments" },
+            { nom: "Python", niveau: "Débutant", contexte: "Apprentissage", projets: "Exercices" },
+            { nom: "Symfony", niveau: "Intermédiaire", contexte: "Applications web", projets: "MediatekFormation" },
+            { nom: "Twig", niveau: "Intermédiaire", contexte: "Templates côté serveur", projets: "Symfony" },
+            { nom: "API REST", niveau: "Intermédiaire", contexte: "Communication entre services", projets: "API, Android" },
+            { nom: "C", niveau: "Débutant", contexte: "Bases programmation système", projets: "BUT GEII" }
         ],
-        frameworks: [
-            { nom: "Symfony", niveau: "Intermédiaire", utilisation: "Développement web back-end", projets: "Ateliers Symfony" },
-            { nom: "Bootstrap", niveau: "Bon", utilisation: "Design responsive", projets: "Portfolio / projets web" },
-            { nom: "Tailwind", niveau: "Débutant", utilisation: "CSS utilitaire", projets: "Tests" },
-            { nom: ".NET", niveau: "Débutant", utilisation: "Développement API", projets: "API REST C#" },
-            { nom: "Android Studio", niveau: "Intermédiaire", utilisation: "Développement mobile", projets: "Projet Android" },
-            { nom: "Twig", niveau: "Intermédiaire", utilisation: "Templates Symfony", projets: "Symfony" },
-            { nom: "API REST", niveau: "Intermédiaire", utilisation: "Communication client/serveur", projets: "API C#, projets web" }
-        ],
-        basesDonnees: {
-            sgdb: "MySQL",
-            contexte: "Stockage et gestion de données dans des projets web",
-            operations: ["SELECT", "INSERT", "UPDATE", "DELETE", "jointures simples"],
-            projets: "Projets BTS, Symfony, API"
-        },
+        frameworks: [],
+        basesDonnees: null,
         outilsDev: [
-            { nom: "VS Code", usage: "Utilisation principale pour le développement web" },
-            { nom: "Android Studio", usage: "Développement d’applications Android" },
-            { nom: "Visual Studio", usage: "Développement en C# (.NET)" },
-            { nom: "Git", usage: "Versioning de projets" },
-            { nom: "GitHub", usage: "Hébergement de code et collaboration" },
-            { nom: "WAMP", usage: "Serveur local pour PHP / MySQL" },
-            { nom: "phpMyAdmin", usage: "Gestion des bases de données" },
-            { nom: "Postman", usage: "Test d’API REST" },
-            { nom: "Figma", usage: "Design d’interfaces" }
+            { nom: "Git", usage: "Versioning — BTS, stages" },
+            { nom: "GitHub", usage: "Dépôts — projets" },
+            { nom: "VS Code", usage: "Développement web" },
+            { nom: "Android Studio", usage: "Développement mobile" },
+            { nom: "Visual Studio", usage: "C# — débutant à intermédiaire" },
+            { nom: "WAMP", usage: "Environnement local" },
+            { nom: "phpMyAdmin", usage: "Gestion MySQL" },
+            { nom: "Postman", usage: "Tests API" },
+            { nom: "SQLite", usage: "Base mobile" },
+            { nom: "VirtualBox", usage: "VM pour tests (débutant)" }
         ],
         methodes: [
-            { titre: "Versioning", description: "Utilisation de Git pour suivre les modifications" },
-            { titre: "Travail collaboratif", description: "Travail en groupe avec communication régulière" },
-            { titre: "UML", description: "Notions de diagrammes (cas d’utilisation, classes)" },
-            { titre: "MCD / MLD / MPD", description: "Modélisation de bases de données" },
-            { titre: "Tests", description: "Tests manuels des fonctionnalités développées" },
-            { titre: "Débogage", description: "Analyse des erreurs et recherche de solutions" },
-            { titre: "Sécurité", description: "Notions de base (validation des données, gestion des accès)" },
-            { titre: "Responsive design", description: "Adaptation des interfaces aux différents écrans" },
-            { titre: "Accessibilité", description: "Prise en compte de la lisibilité et de la structure" },
-            { titre: "Documentation", description: "Rédaction de documentation simple" }
+            { titre: "Versioning (Git)", description: "Suivi des versions et branches." },
+            { titre: "Travail en mode projet (Kanban)", description: "Tâches et avancement." },
+            { titre: "UML", description: "Cas d’utilisation, classes." },
+            { titre: "MCD / MLD / MPD", description: "Modélisation données avant SQL." },
+            { titre: "Tests", description: "Vérifications manuelles des parcours." },
+            { titre: "Débogage", description: "Erreurs, logs, IDE." },
+            { titre: "Sécurité (bases)", description: "Validation, bonnes pratiques." },
+            { titre: "Responsive design", description: "CSS et media queries." },
+            { titre: "Documentation", description: "README et notices simples." }
         ]
     }
 };

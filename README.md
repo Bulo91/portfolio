@@ -6,6 +6,8 @@ Portfolio numérique statique pour le BTS Services Informatiques aux Organisatio
 
 Ce portfolio a été conçu pour présenter les compétences, situations professionnelles et parcours d'un candidat au BTS SIO option SLAM. Il est **100% offline**, sans aucune dépendance à des CDN ou librairies externes.
 
+Les éléments de preuve (compte rendu, dépôt GitHub, documentation, démonstration, etc.) sont regroupés **dans chaque page de situation professionnelle** pour une lecture autonome et un accès direct pour le jury.
+
 ### Caractéristiques
 
 - ✅ **100% statique et offline** - Fonctionne sans connexion internet
@@ -34,7 +36,7 @@ portfolio-bts/
 │   ├── situation-03.html        # Détail situation professionnelle 03
 │   ├── situation-04.html        # Détail situation professionnelle 04
 │   ├── stages.html              # Expériences en entreprise
-│   ├── preuves-annexes.html     # Documents justificatifs
+│   ├── veille-technologique.html # Veille technologique
 │   └── contact.html             # Coordonnées et formulaire
 │
 ├── assets/

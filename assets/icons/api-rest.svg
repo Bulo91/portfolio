@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true">
+  <!-- Placeholder API / REST  remplacez par votre SVG officiel si besoin -->
+  <rect x="4" y="4" width="40" height="40" rx="6" fill="none" stroke="#000" stroke-width="2"/>
+  <path fill="#000" d="M12 14h24v3H12zm0 8h18v3H12zm0 8h22v3H12z"/>
+  <circle cx="38" cy="18" r="3" fill="#000"/>
+</svg>
