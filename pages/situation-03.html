@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SP03 — Développement d'une application mobile Android avec gestion des favoris (MediatekFormation Mobile, BTS SIO SLAM CNED).">
+    <meta name="author" content="Bulent KURT">
+    <meta name="theme-color" content="#7C9EB2">
+    <title>SP03 — Développement d'une application mobile Android avec gestion des favoris | Portfolio BTS SIO SLAM</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Navigation principale">
+            <div class="logo">
+                <a href="../index.html" aria-label="Accueil">Portfolio</a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+                <li><a href="formation.html">Formation</a></li>
+                <li><a href="competences-bts.html">Compétences BTS</a></li>
+                <li><a href="situations.html" class="active">Situations</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="veille-technologique.html">Veille technologique</a></li>
+                <li><a href="preuves-annexes.html">Preuves</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="navbar-actions">
+                <button class="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false">
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+
+                <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== CONTENU PRINCIPAL ========== -->
+    <main>
+        <section class="page-header">
+            <a href="situations.html" class="back-link">← Retour aux situations</a>
+            <h1>Développement d'une application mobile Android avec gestion des favoris</h1>
+            <p><strong>Projet MediatekFormation Mobile</strong> – BTS SIO SLAM</p>
+            <p>Période <strong>2025</strong> — Projet réalisé dans le cadre du BTS SIO SLAM.</p>
+        </section>
+
+        <section class="content situation-detail">
+            <div class="situation-header-info">
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Contexte</strong>
+                        <span>Projet BTS SIO option SLAM</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Structure / organisation</strong>
+                        <span>CNED</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Type de mission</strong>
+                        <span>Projet scolaire</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Période</strong>
+                        <span>2025</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Personnes impliquées</strong>
+                        <span>Travail réalisé seul</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 1. Contexte du besoin -->
+            <article class="situation-section">
+                <h2>1. Contexte du besoin</h2>
+                <p>Cette situation porte sur l'évolution d'une application mobile déjà en place dans le cadre du projet MediatekFormation : il s'agissait d'enrichir l'existant pour répondre à de nouveaux besoins fonctionnels.</p>
+                <ul class="competences-list">
+                    <li><strong>Amélioration d'une application mobile existante</strong> — poursuite et extension des fonctionnalités sur la base du code fourni.</li>
+                    <li><strong>Ajout du filtrage</strong> — permettre à l'utilisateur de restreindre la liste des formations selon des critères pertinents.</li>
+                    <li><strong>Ajout des favoris</strong> — enregistrer et retrouver facilement les formations marquées comme favorites.</li>
+                    <li><strong>Utilisation d'une API</strong> — échanges avec le back-end via une API REST pour récupérer et mettre à jour les données.</li>
+                </ul>
+            </article>
+
+            <!-- 2. Analyse du besoin -->
+            <article class="situation-section">
+                <h2>2. Analyse du besoin</h2>
+                <h3>Fonctionnalités attendues</h3>
+                <ul class="competences-list">
+                    <li><strong>Consultation des formations</strong> — affichage clair du catalogue, navigation dans les listes.</li>
+                    <li><strong>Filtrage</strong> — recherche ou filtres pour affiner les résultats affichés.</li>
+                    <li><strong>Gestion des favoris</strong> — ajout, suppression et consultation des formations favorites.</li>
+                </ul>
+                <h3>Contraintes techniques</h3>
+                <ul class="competences-list">
+                    <li><strong>Environnement Android</strong> — respect du cycle de vie des activités ou fragments, bonnes pratiques UI et gestion des erreurs réseau.</li>
+                    <li><strong>SQLite</strong> — persistance locale des favoris (ou données associées) avec un schéma cohérent et des requêtes adaptées.</li>
+                </ul>
+            </article>
+
+            <!-- 3. Mission -->
+            <article class="situation-section">
+                <h2>3. Mission</h2>
+                <p><strong>Rôle :</strong> développeur mobile — <strong>Travail :</strong> projet réalisé seul.</p>
+                <ul class="competences-list">
+                    <li>Conception et implémentation des nouvelles fonctionnalités (filtrage, favoris) dans l'application Android.</li>
+                    <li>Mise en place et utilisation d'une <strong>base locale</strong> (SQLite) pour le stockage côté appareil.</li>
+                    <li>Intégration avec l'<strong>API REST</strong> existante pour la synchronisation des données.</li>
+                    <li><strong>Tests</strong> (manuel sur émulateur / appareil) et <strong>documentation</strong> du travail réalisé.</li>
+                </ul>
+            </article>
+
+            <!-- 4. Réalisation technique -->
+            <article class="situation-section">
+                <h2>4. Réalisation technique</h2>
+                <h3>Technologies et langages</h3>
+                <div class="tech-tags">
+                    <span class="tag">Java</span>
+                    <span class="tag">Android</span>
+                    <span class="tag">SQLite</span>
+                    <span class="tag">API REST</span>
+                </div>
+                <h3>Logiciels et outils</h3>
+                <ul class="competences-list">
+                    <li><strong>IDE :</strong> Android Studio</li>
+                    <li><strong>Versioning :</strong> GitHub</li>
+                    <li><strong>Tests API :</strong> Postman</li>
+                </ul>
+                <h3>Architecture</h3>
+                <p>Architecture globale : <strong>application mobile</strong> + <strong>API REST</strong> + <strong>base de données locale</strong> (SQLite) pour la persistance et la cohérence des favoris avec les données distantes.</p>
+            </article>
+
+            <!-- 5. Fonctionnalités -->
+            <article class="situation-section">
+                <h2>5. Fonctionnalités</h2>
+                <ul class="competences-list">
+                    <li><strong>Filtrage des formations</strong> — affichage des résultats selon les critères choisis.</li>
+                    <li><strong>Ajout et suppression de favoris</strong> — bascule de l'état favori pour une formation.</li>
+                    <li><strong>Stockage local</strong> — enregistrement des informations nécessaires en SQLite.</li>
+                    <li><strong>Synchronisation des données</strong> — récupération et mise à jour via l'API en cohérence avec la base locale.</li>
+                </ul>
+            </article>
+
+            <!-- 6. Difficultés -->
+            <article class="situation-section">
+                <h2>6. Difficultés rencontrées</h2>
+                <h3>Prise en main d'Android</h3>
+                <p><strong>Solution :</strong> lecture de la documentation officielle, tests sur émulateur, débogage pas à pas et structuration du code (activités, adaptateurs, appels réseau).</p>
+                <h3>Modélisation et requêtes SQLite</h3>
+                <p><strong>Solution :</strong> définition d'un schéma simple et stable, utilisation d'un helper ou d'un accès structuré aux données, vérification des opérations CRUD sur les favoris.</p>
+                <h3>Synchronisation avec l'API</h3>
+                <p><strong>Solution :</strong> appels HTTP documentés (Postman), gestion des réponses et des erreurs, règles claires pour aligner l'état local et les données serveur après chaque opération.</p>
+            </article>
+
+            <!-- 7. Résultats -->
+            <article class="situation-section">
+                <h2>7. Résultats</h2>
+                <ul class="competences-list">
+                    <li><strong>Application fonctionnelle</strong> — l'application mobile intègre les évolutions demandées.</li>
+                    <li><strong>Fonctionnalités opérationnelles</strong> — filtrage, favoris et persistance locale utilisables de bout en bout.</li>
+                    <li><strong>Interface utilisateur</strong> — possibilité d'améliorer encore le design et l'ergonomie dans une version ultérieure.</li>
+                </ul>
+            </article>
+
+            <!-- 8. Compétences BTS -->
+            <article class="situation-section">
+                <h2>8. Compétences BTS mobilisées</h2>
+                <ul class="competences-mobilisees">
+                    <li>
+                        <strong>B2.1 — Concevoir et développer une solution applicative</strong>
+                        <p>Développement des écrans et de la logique métier en Java sous Android, intégration de l'API et des favoris.</p>
+                        <p><em>Preuves envisageables :</em> extraits de code, captures d'écran de l'application.</p>
+                    </li>
+                    <li>
+                        <strong>B2.3 — Gérer les données</strong>
+                        <p>Utilisation de SQLite pour le stockage local et cohérence avec les données issues de l'API REST.</p>
+                        <p><em>Preuves envisageables :</em> schéma ou scripts SQLite, captures des données.</p>
+                    </li>
+                    <li>
+                        <strong>B2.2 — Assurer la maintenance corrective ou évolutive d'une solution applicative</strong>
+                        <p>Amélioration d'une application existante : ajout de fonctionnalités sans casser l'existant, évolution progressive.</p>
+                        <p><em>Preuves envisageables :</em> historique de commits, comparaison avant / après.</p>
+                    </li>
+                    <li>
+                        <strong>B1.4 — Travailler en mode projet</strong>
+                        <p>Organisation du travail en autonomie, tests, documentation et respect du cadre du projet scolaire.</p>
+                        <p><em>Preuves envisageables :</em> planning personnel, documentation livrée.</p>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- 9. Livrables -->
+            <article class="situation-section">
+                <h2>9. Livrables et preuves</h2>
+                <p class="text-muted">Les preuves associees (captures, APK, documentation) sont regroupees sur la page Preuves et annexes.</p>
+
+                <ul class="competences-list">
+                    <li>Captures de l'application Android (catalogue, filtres, favoris)</li>
+                    <li>Elements techniques sur SQLite et API REST</li>
+                    <li>Documentation et livrables de demonstration</li>
+                </ul>
+            </article>
+
+            <!-- 10. Bilan -->
+            <article class="situation-section">
+                <h2>10. Bilan personnel</h2>
+                <h3>Apprentissages</h3>
+                <ul class="competences-list">
+                    <li>Développement mobile Android avec Java et composants natifs.</li>
+                    <li>Persistance locale avec SQLite et articulation avec une API REST.</li>
+                    <li>Gestion des favoris et synchronisation des données dans un projet réel.</li>
+                </ul>
+                <h3>Amélioration</h3>
+                <p>Poursuivre le travail sur l'interface utilisateur (ergonomie, cohérence visuelle) et sur la robustesse des cas limites (connexion instable, données partielles).</p>
+                <h3>Compétences</h3>
+                <p>Cette situation renforce mes compétences en développement d'applications mobiles, en gestion de données locales et distantes, et en autonomie sur un projet technique complet.</p>
+            </article>
+
+            <!-- 11. Synthèse -->
+            <article class="situation-section">
+                <h2>11. Synthèse</h2>
+                <p>La situation <strong>MediatekFormation Mobile</strong> couvre le développement et l'amélioration d'une application Android (filtrage, favoris, SQLite, API REST), en autonomie et en lien direct avec les objectifs du BTS SIO SLAM.</p>
+            </article>
+
+            <nav class="situation-nav" aria-label="Navigation entre les situations">
+                <a href="situation-02.html">← SP02 — MediatekDocuments</a>
+                <a href="situations.html">Retour a la liste des situations →</a>
+            </nav>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 - Bulent KURT - Portfolio BTS SIO SLAM</p>
+            <p>
+                <a href="https://github.com/Bulo91" target="_blank" rel="noopener noreferrer">GitHub</a> |
+                <a href="https://www.linkedin.com/in/bk910/" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../assets/data/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
