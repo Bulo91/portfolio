@@ -10,7 +10,6 @@
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-    <!-- ========== HEADER / NAVIGATION ========== -->
     <header>
         <nav class="navbar" role="navigation" aria-label="Navigation principale">
             <div class="logo">
@@ -55,198 +54,391 @@
         </nav>
     </header>
 
-    <!-- ========== CONTENU PRINCIPAL ========== -->
-    <main>
-        <section class="page-header">
-            <a href="situations.html" class="back-link">← Retour aux situations</a>
-            <h1>Développement d'une application mobile Android avec gestion des favoris</h1>
-            <p><strong>Projet MediatekFormation Mobile</strong> – BTS SIO SLAM</p>
-            <p>Période <strong>2025</strong> — Projet réalisé dans le cadre du BTS SIO SLAM.</p>
-        </section>
+    <main class="situation-page">
+        <div class="situation-page__inner">
+            <a href="situations.html" class="situation-page__back">← Retour aux situations</a>
 
-        <section class="content situation-detail">
-            <div class="situation-header-info">
-                <div class="info-grid">
-                    <div class="info-item">
+            <header class="situation-page__banner" aria-labelledby="sp03-title">
+                <div class="situation-page__banner-content">
+                    <p class="situation-page__eyebrow">Situation professionnelle SP03 · MediatekFormation Mobile</p>
+                    <h1 id="sp03-title" class="situation-page__title">Développement d'une application mobile Android avec gestion des favoris</h1>
+                    <p class="situation-page__lead">Évolution d’une application Android du projet MediatekFormation — BTS SIO option SLAM, <strong>2025</strong>.</p>
+                    <ul class="situation-page__pills" aria-label="Informations clés">
+                        <li class="situation-page__pill">Projet scolaire</li>
+                        <li class="situation-page__pill">Autonomie</li>
+                        <li class="situation-page__pill">API existante</li>
+                    </ul>
+                    <div class="situation-page__banner-badges" aria-label="Technologies principales">
+                        <span class="situation-page__tech-badge situation-page__tech-badge--accent">Java</span>
+                        <span class="situation-page__tech-badge">Android</span>
+                        <span class="situation-page__tech-badge">SQLite</span>
+                        <span class="situation-page__tech-badge">API REST</span>
+                    </div>
+                    <p class="situation-page__banner-note">Emplacement visuel : vous pouvez remplacer la zone à droite par une capture d’écran principale de l’application (bannière).</p>
+                </div>
+                <div class="situation-page__banner-media">
+                    <div class="situation-page__banner-media-inner situation-page__banner-media-inner--empty" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                    </div>
+                    <div class="situation-page__banner-overlay" aria-hidden="true"></div>
+                </div>
+            </header>
+
+            <section class="situation-page__section" aria-labelledby="sp03-intro-heading">
+                <h2 id="sp03-intro-heading" class="situation-page__section-title">Présentation du projet</h2>
+                <div class="situation-page__intro-grid">
+                    <div class="situation-page__intro-text">
+                        <p>Cette situation porte sur l’évolution d’une <strong>application mobile</strong> déjà en place dans le cadre du projet MediatekFormation : enrichir l’existant pour répondre à de nouveaux besoins fonctionnels.</p>
+                        <p>Les travaux portent sur le <strong>filtrage</strong> des formations, la gestion des <strong>favoris</strong> et la persistance locale avec <strong>SQLite</strong>, en s’appuyant sur l’<strong>API REST</strong> existante.</p>
+                        <p>Le développement a été mené <strong>seul</strong>, avec tests sur émulateur ou appareil et documentation du travail réalisé.</p>
+                    </div>
+                    <figure class="situation-page__intro-figure situation-page__intro-figure--bare">
+                        <div class="situation-page__intro-portrait">
+                            <div class="situation-page__intro-portrait-inner" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                            </div>
+                        </div>
+                        <figcaption class="situation-page__intro-caption">Emplacement capture — interface mobile</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="situation-page__meta" aria-label="Informations sur le projet">
+                <div class="situation-page__meta-grid">
+                    <div class="situation-page__meta-item">
                         <strong>Contexte</strong>
                         <span>Projet BTS SIO option SLAM</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Structure / organisation</strong>
                         <span>CNED</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Type de mission</strong>
                         <span>Projet scolaire</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Période</strong>
                         <span>2025</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Personnes impliquées</strong>
                         <span>Travail réalisé seul</span>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            <!-- 1. Contexte du besoin -->
-            <article class="situation-section">
-                <h2>1. Contexte du besoin</h2>
-                <p>Cette situation porte sur l'évolution d'une application mobile déjà en place dans le cadre du projet MediatekFormation : il s'agissait d'enrichir l'existant pour répondre à de nouveaux besoins fonctionnels.</p>
-                <ul class="competences-list">
-                    <li><strong>Amélioration d'une application mobile existante</strong> — poursuite et extension des fonctionnalités sur la base du code fourni.</li>
-                    <li><strong>Ajout du filtrage</strong> — permettre à l'utilisateur de restreindre la liste des formations selon des critères pertinents.</li>
-                    <li><strong>Ajout des favoris</strong> — enregistrer et retrouver facilement les formations marquées comme favorites.</li>
-                    <li><strong>Utilisation d'une API</strong> — échanges avec le back-end via une API REST pour récupérer et mettre à jour les données.</li>
-                </ul>
-            </article>
-
-            <!-- 2. Analyse du besoin -->
-            <article class="situation-section">
-                <h2>2. Analyse du besoin</h2>
-                <h3>Fonctionnalités attendues</h3>
-                <ul class="competences-list">
-                    <li><strong>Consultation des formations</strong> — affichage clair du catalogue, navigation dans les listes.</li>
-                    <li><strong>Filtrage</strong> — recherche ou filtres pour affiner les résultats affichés.</li>
-                    <li><strong>Gestion des favoris</strong> — ajout, suppression et consultation des formations favorites.</li>
-                </ul>
-                <h3>Contraintes techniques</h3>
-                <ul class="competences-list">
-                    <li><strong>Environnement Android</strong> — respect du cycle de vie des activités ou fragments, bonnes pratiques UI et gestion des erreurs réseau.</li>
-                    <li><strong>SQLite</strong> — persistance locale des favoris (ou données associées) avec un schéma cohérent et des requêtes adaptées.</li>
-                </ul>
-            </article>
-
-            <!-- 3. Mission -->
-            <article class="situation-section">
-                <h2>3. Mission</h2>
-                <p><strong>Rôle :</strong> développeur mobile — <strong>Travail :</strong> projet réalisé seul.</p>
-                <ul class="competences-list">
-                    <li>Conception et implémentation des nouvelles fonctionnalités (filtrage, favoris) dans l'application Android.</li>
-                    <li>Mise en place et utilisation d'une <strong>base locale</strong> (SQLite) pour le stockage côté appareil.</li>
-                    <li>Intégration avec l'<strong>API REST</strong> existante pour la synchronisation des données.</li>
-                    <li><strong>Tests</strong> (manuel sur émulateur / appareil) et <strong>documentation</strong> du travail réalisé.</li>
-                </ul>
-            </article>
-
-            <!-- 4. Réalisation technique -->
-            <article class="situation-section">
-                <h2>4. Réalisation technique</h2>
-                <h3>Technologies et langages</h3>
-                <div class="tech-tags">
-                    <span class="tag">Java</span>
-                    <span class="tag">Android</span>
-                    <span class="tag">SQLite</span>
-                    <span class="tag">API REST</span>
+            <section class="situation-page__section" aria-labelledby="sp03-trios-heading">
+                <h2 id="sp03-trios-heading" class="visually-hidden">Contexte, objectifs et solution</h2>
+                <div class="situation-page__trio-grid">
+                    <article class="situation-page__trio-card">
+                        <div class="situation-page__trio-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3 class="situation-page__trio-title">Contexte</h3>
+                        <p class="situation-page__trio-text">Poursuite et extension des fonctionnalités sur la base du code fourni : <strong>amélioration d’une application mobile existante</strong>, ajout du <strong>filtrage</strong> et des <strong>favoris</strong>, échanges avec le back-end via une <strong>API REST</strong>.</p>
+                    </article>
+                    <article class="situation-page__trio-card">
+                        <div class="situation-page__trio-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                        </div>
+                        <h3 class="situation-page__trio-title">Objectif</h3>
+                        <p class="situation-page__trio-text"><strong>Fonctionnalités attendues :</strong></p>
+                        <ul class="situation-page__trio-list">
+                            <li><strong>Consultation des formations</strong> — affichage du catalogue, navigation dans les listes.</li>
+                            <li><strong>Filtrage</strong> — recherche ou filtres pour affiner les résultats.</li>
+                            <li><strong>Gestion des favoris</strong> — ajout, suppression et consultation des formations favorites.</li>
+                        </ul>
+                    </article>
+                    <article class="situation-page__trio-card">
+                        <div class="situation-page__trio-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3 class="situation-page__trio-title">Solution développée</h3>
+                        <p class="situation-page__trio-text">Application <strong>Android</strong> en <strong>Java</strong>, <strong>SQLite</strong> pour la persistance locale des favoris, intégration avec l’<strong>API REST</strong> pour récupérer et mettre à jour les données.</p>
+                        <p class="situation-page__trio-text"><strong>Rôle :</strong> développeur mobile — <strong>Travail :</strong> projet réalisé seul.</p>
+                        <ul class="situation-page__trio-list">
+                            <li>Implémentation filtrage et favoris</li>
+                            <li>Base locale et synchronisation</li>
+                            <li>Tests manuels et documentation</li>
+                        </ul>
+                    </article>
                 </div>
-                <h3>Logiciels et outils</h3>
-                <ul class="competences-list">
-                    <li><strong>IDE :</strong> Android Studio</li>
-                    <li><strong>Versioning :</strong> GitHub</li>
-                    <li><strong>Tests API :</strong> Postman</li>
-                </ul>
-                <h3>Architecture</h3>
-                <p>Architecture globale : <strong>application mobile</strong> + <strong>API REST</strong> + <strong>base de données locale</strong> (SQLite) pour la persistance et la cohérence des favoris avec les données distantes.</p>
-            </article>
+            </section>
 
-            <!-- 5. Fonctionnalités -->
-            <article class="situation-section">
-                <h2>5. Fonctionnalités</h2>
-                <ul class="competences-list">
-                    <li><strong>Filtrage des formations</strong> — affichage des résultats selon les critères choisis.</li>
-                    <li><strong>Ajout et suppression de favoris</strong> — bascule de l'état favori pour une formation.</li>
-                    <li><strong>Stockage local</strong> — enregistrement des informations nécessaires en SQLite.</li>
-                    <li><strong>Synchronisation des données</strong> — récupération et mise à jour via l'API en cohérence avec la base locale.</li>
-                </ul>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp03-tech-heading">
+                <h2 id="sp03-tech-heading" class="situation-page__section-title">Technologies utilisées</h2>
+                <p class="situation-page__section-lead">Environnement mobile, persistance locale et échanges réseau.</p>
+                <div class="situation-page__tech-row" aria-label="Stack technique">
+                    <span class="situation-page__tech-pill">Java</span>
+                    <span class="situation-page__tech-pill">Android</span>
+                    <span class="situation-page__tech-pill">SQLite</span>
+                    <span class="situation-page__tech-pill">API REST</span>
+                    <span class="situation-page__tech-pill">GitHub</span>
+                    <span class="situation-page__tech-pill">Postman</span>
+                </div>
+                <dl class="situation-page__tools">
+                    <div class="situation-page__tools-row">
+                        <dt>IDE</dt>
+                        <dd>Android Studio</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Versioning</dt>
+                        <dd>GitHub</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Tests API</dt>
+                        <dd>Postman</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Architecture</dt>
+                        <dd>Application mobile + API REST + base de données locale (SQLite) pour la persistance et la cohérence des favoris avec les données distantes</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Contraintes</dt>
+                        <dd>Cycle de vie des activités ou fragments, bonnes pratiques UI, gestion des erreurs réseau ; schéma SQLite cohérent et requêtes adaptées</dd>
+                    </div>
+                </dl>
+            </section>
 
-            <!-- 6. Difficultés -->
-            <article class="situation-section">
-                <h2>6. Difficultés rencontrées</h2>
-                <h3>Prise en main d'Android</h3>
-                <p><strong>Solution :</strong> lecture de la documentation officielle, tests sur émulateur, débogage pas à pas et structuration du code (activités, adaptateurs, appels réseau).</p>
-                <h3>Modélisation et requêtes SQLite</h3>
-                <p><strong>Solution :</strong> définition d'un schéma simple et stable, utilisation d'un helper ou d'un accès structuré aux données, vérification des opérations CRUD sur les favoris.</p>
-                <h3>Synchronisation avec l'API</h3>
-                <p><strong>Solution :</strong> appels HTTP documentés (Postman), gestion des réponses et des erreurs, règles claires pour aligner l'état local et les données serveur après chaque opération.</p>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp03-features-heading">
+                <h2 id="sp03-features-heading" class="situation-page__section-title">Fonctionnalités principales</h2>
+                <div class="situation-page__features">
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Catalogue formations</h3>
+                        <p class="situation-page__feature-desc">Consultation des formations — affichage clair du catalogue et navigation dans les listes.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Filtrage</h3>
+                        <p class="situation-page__feature-desc">Filtrage des formations — affichage des résultats selon les critères choisis.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Favoris</h3>
+                        <p class="situation-page__feature-desc">Ajout et suppression de favoris — bascule de l’état favori pour une formation.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Stockage local (SQLite)</h3>
+                        <p class="situation-page__feature-desc">Enregistrement des informations nécessaires en SQLite avec schéma cohérent.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Synchronisation API</h3>
+                        <p class="situation-page__feature-desc">Récupération et mise à jour via l’API en cohérence avec la base locale.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Tests &amp; documentation</h3>
+                        <p class="situation-page__feature-desc">Tests manuels sur émulateur ou appareil et documentation du travail réalisé.</p>
+                    </article>
+                </div>
+            </section>
 
-            <!-- 7. Résultats -->
-            <article class="situation-section">
-                <h2>7. Résultats</h2>
-                <ul class="competences-list">
-                    <li><strong>Application fonctionnelle</strong> — l'application mobile intègre les évolutions demandées.</li>
-                    <li><strong>Fonctionnalités opérationnelles</strong> — filtrage, favoris et persistance locale utilisables de bout en bout.</li>
-                    <li><strong>Interface utilisateur</strong> — possibilité d'améliorer encore le design et l'ergonomie dans une version ultérieure.</li>
-                </ul>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp03-shots-heading">
+                <h2 id="sp03-shots-heading" class="situation-page__section-title">Captures du projet</h2>
+                <p class="situation-page__section-lead">Emplacements prévus pour les captures (catalogue, filtres, favoris, technique).</p>
+                <div class="situation-page__shots">
+                    <div class="situation-page__shot situation-page__shot--placeholder" role="img" aria-label="Emplacement capture catalogue ou filtres">
+                        <span class="situation-page__shot-placeholder-inner" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        </span>
+                        <span class="situation-page__shot-label">Catalogue / filtres</span>
+                    </div>
+                    <div class="situation-page__shot situation-page__shot--placeholder" role="img" aria-label="Emplacement capture favoris">
+                        <span class="situation-page__shot-placeholder-inner" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        </span>
+                        <span class="situation-page__shot-label">Favoris</span>
+                    </div>
+                    <div class="situation-page__shot situation-page__shot--placeholder" role="img" aria-label="Emplacement capture SQLite ou schéma">
+                        <span class="situation-page__shot-placeholder-inner" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        </span>
+                        <span class="situation-page__shot-label">SQLite / technique</span>
+                    </div>
+                    <div class="situation-page__shot situation-page__shot--placeholder" role="img" aria-label="Emplacement capture documentation ou APK">
+                        <span class="situation-page__shot-placeholder-inner" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        </span>
+                        <span class="situation-page__shot-label">Documentation / livrable</span>
+                    </div>
+                </div>
+            </section>
 
-            <!-- 8. Compétences BTS -->
-            <article class="situation-section">
-                <h2>8. Compétences BTS mobilisées</h2>
-                <ul class="competences-mobilisees">
-                    <li>
-                        <strong>B2.1 — Concevoir et développer une solution applicative</strong>
-                        <p>Développement des écrans et de la logique métier en Java sous Android, intégration de l'API et des favoris.</p>
-                        <p><em>Preuves envisageables :</em> extraits de code, captures d'écran de l'application.</p>
-                    </li>
-                    <li>
-                        <strong>B2.3 — Gérer les données</strong>
-                        <p>Utilisation de SQLite pour le stockage local et cohérence avec les données issues de l'API REST.</p>
-                        <p><em>Preuves envisageables :</em> schéma ou scripts SQLite, captures des données.</p>
-                    </li>
-                    <li>
-                        <strong>B2.2 — Assurer la maintenance corrective ou évolutive d'une solution applicative</strong>
-                        <p>Amélioration d'une application existante : ajout de fonctionnalités sans casser l'existant, évolution progressive.</p>
-                        <p><em>Preuves envisageables :</em> historique de commits, comparaison avant / après.</p>
-                    </li>
-                    <li>
-                        <strong>B1.4 — Travailler en mode projet</strong>
-                        <p>Organisation du travail en autonomie, tests, documentation et respect du cadre du projet scolaire.</p>
-                        <p><em>Preuves envisageables :</em> planning personnel, documentation livrée.</p>
-                    </li>
-                </ul>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp03-skills-heading">
+                <h2 id="sp03-skills-heading" class="situation-page__section-title">Compétences acquises</h2>
+                <div class="situation-page__skill-grid">
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Développement</h3>
+                        <p class="situation-page__skill-text">Développement mobile Android en Java : écrans, logique métier, intégration de l’API et gestion des favoris.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Gestion de projet</h3>
+                        <p class="situation-page__skill-text">Organisation du travail en autonomie, tests, documentation et respect du cadre du projet scolaire.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Base de données</h3>
+                        <p class="situation-page__skill-text">SQLite : schéma stable, opérations CRUD sur les favoris et alignement avec les données serveur.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Interface utilisateur</h3>
+                        <p class="situation-page__skill-text">Listes, filtres et parcours utilisateur ; pistes d’amélioration du design et de l’ergonomie identifiées pour une version ultérieure.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Résolution de problèmes</h3>
+                        <p class="situation-page__skill-text">Prise en main d’Android, modélisation SQLite, synchronisation avec l’API et gestion des cas réseau.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Travail en autonomie</h3>
+                        <p class="situation-page__skill-text">Conception et implémentation des fonctionnalités seul, du besoin aux livrables de démonstration.</p>
+                    </article>
+                </div>
+            </section>
 
-            <!-- 9. Livrables -->
-            <article class="situation-section">
-                <h2>9. Livrables et preuves</h2>
-                <p class="text-muted">Les preuves associées (captures, APK, documentation) sont présentées dans les sections de cette page.</p>
+            <section class="situation-page__section situation-page__section--detail" aria-labelledby="sp03-detail-heading">
+                <h2 id="sp03-detail-heading" class="situation-page__section-title">Analyse, réalisation et bilan</h2>
 
-                <ul class="competences-list">
-                    <li>Captures de l'application Android (catalogue, filtres, favoris)</li>
-                    <li>Elements techniques sur SQLite et API REST</li>
-                    <li>Documentation et livrables de demonstration</li>
-                </ul>
-            </article>
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Analyse du besoin — détail</h3>
+                    <div class="situation-page__detail-cols">
+                        <div>
+                            <p class="situation-page__detail-label">Fonctionnalités attendues</p>
+                            <ul class="situation-page__detail-list">
+                                <li><strong>Consultation des formations</strong> — affichage clair du catalogue, navigation dans les listes.</li>
+                                <li><strong>Filtrage</strong> — recherche ou filtres pour affiner les résultats affichés.</li>
+                                <li><strong>Gestion des favoris</strong> — ajout, suppression et consultation des formations favorites.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="situation-page__detail-label">Contraintes techniques</p>
+                            <ul class="situation-page__detail-list">
+                                <li><strong>Environnement Android</strong> — respect du cycle de vie des activités ou fragments, bonnes pratiques UI et gestion des erreurs réseau.</li>
+                                <li><strong>SQLite</strong> — persistance locale des favoris (ou données associées) avec un schéma cohérent et des requêtes adaptées.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
 
-            <!-- 10. Bilan -->
-            <article class="situation-section">
-                <h2>10. Bilan personnel</h2>
-                <h3>Apprentissages</h3>
-                <ul class="competences-list">
-                    <li>Développement mobile Android avec Java et composants natifs.</li>
-                    <li>Persistance locale avec SQLite et articulation avec une API REST.</li>
-                    <li>Gestion des favoris et synchronisation des données dans un projet réel.</li>
-                </ul>
-                <h3>Amélioration</h3>
-                <p>Poursuivre le travail sur l'interface utilisateur (ergonomie, cohérence visuelle) et sur la robustesse des cas limites (connexion instable, données partielles).</p>
-                <h3>Compétences</h3>
-                <p>Cette situation renforce mes compétences en développement d'applications mobiles, en gestion de données locales et distantes, et en autonomie sur un projet technique complet.</p>
-            </article>
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Mission — tâches confiées</h3>
+                    <p class="situation-page__detail-p"><strong>Rôle :</strong> développeur mobile — <strong>Travail :</strong> projet réalisé seul.</p>
+                    <ul class="situation-page__detail-list">
+                        <li>Conception et implémentation des nouvelles fonctionnalités (filtrage, favoris) dans l’application Android.</li>
+                        <li>Mise en place et utilisation d’une <strong>base locale</strong> (SQLite) pour le stockage côté appareil.</li>
+                        <li>Intégration avec l’<strong>API REST</strong> existante pour la synchronisation des données.</li>
+                        <li><strong>Tests</strong> (manuel sur émulateur / appareil) et <strong>documentation</strong> du travail réalisé.</li>
+                    </ul>
+                </div>
 
-            <!-- 11. Synthèse -->
-            <article class="situation-section">
-                <h2>11. Synthèse</h2>
-                <p>La situation <strong>MediatekFormation Mobile</strong> couvre le développement et l'amélioration d'une application Android (filtrage, favoris, SQLite, API REST), en autonomie et en lien direct avec les objectifs du BTS SIO SLAM.</p>
-            </article>
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Difficultés rencontrées</h3>
+                    <div class="situation-page__diff-grid">
+                        <article class="situation-page__diff-card">
+                            <h4 class="situation-page__diff-h">Prise en main d’Android</h4>
+                            <p><strong>Solution :</strong> lecture de la documentation officielle, tests sur émulateur, débogage pas à pas et structuration du code (activités, adaptateurs, appels réseau).</p>
+                        </article>
+                        <article class="situation-page__diff-card">
+                            <h4 class="situation-page__diff-h">SQLite</h4>
+                            <p><strong>Solution :</strong> définition d’un schéma simple et stable, utilisation d’un helper ou d’un accès structuré aux données, vérification des opérations CRUD sur les favoris.</p>
+                        </article>
+                        <article class="situation-page__diff-card">
+                            <h4 class="situation-page__diff-h">Synchronisation avec l’API</h4>
+                            <p><strong>Solution :</strong> appels HTTP documentés (Postman), gestion des réponses et des erreurs, règles claires pour aligner l’état local et les données serveur après chaque opération.</p>
+                        </article>
+                    </div>
+                </div>
 
-            <nav class="situation-nav" aria-label="Navigation entre les situations">
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Résultats</h3>
+                    <ul class="situation-page__detail-list">
+                        <li><strong>Application fonctionnelle</strong> — l’application mobile intègre les évolutions demandées.</li>
+                        <li><strong>Fonctionnalités opérationnelles</strong> — filtrage, favoris et persistance locale utilisables de bout en bout.</li>
+                        <li><strong>Interface utilisateur</strong> — possibilité d’améliorer encore le design et l’ergonomie dans une version ultérieure.</li>
+                    </ul>
+                </div>
+
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Compétences BTS mobilisées</h3>
+                    <ul class="situation-page__bts-list">
+                        <li class="situation-page__bts-item">
+                            <strong>B2.1 — Concevoir et développer une solution applicative</strong>
+                            <p>Développement des écrans et de la logique métier en Java sous Android, intégration de l’API et des favoris.</p>
+                            <p><em>Preuves envisageables :</em> extraits de code, captures d’écran de l’application.</p>
+                        </li>
+                        <li class="situation-page__bts-item">
+                            <strong>B2.3 — Gérer les données</strong>
+                            <p>Utilisation de SQLite pour le stockage local et cohérence avec les données issues de l’API REST.</p>
+                            <p><em>Preuves envisageables :</em> schéma ou scripts SQLite, captures des données.</p>
+                        </li>
+                        <li class="situation-page__bts-item">
+                            <strong>B2.2 — Assurer la maintenance corrective ou évolutive d'une solution applicative</strong>
+                            <p>Amélioration d’une application existante : ajout de fonctionnalités sans casser l’existant, évolution progressive.</p>
+                            <p><em>Preuves envisageables :</em> historique de commits, comparaison avant / après.</p>
+                        </li>
+                        <li class="situation-page__bts-item">
+                            <strong>B1.4 — Travailler en mode projet</strong>
+                            <p>Organisation du travail en autonomie, tests, documentation et respect du cadre du projet scolaire.</p>
+                            <p><em>Preuves envisageables :</em> planning personnel, documentation livrée.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Livrables et preuves</h3>
+                    <p class="situation-page__section-lead">Les preuves associées (captures, APK, documentation) sont présentées dans les sections de cette page.</p>
+                    <ul class="situation-page__detail-list">
+                        <li>Captures de l’application Android (catalogue, filtres, favoris)</li>
+                        <li>Éléments techniques sur SQLite et API REST</li>
+                        <li>Documentation et livrables de démonstration</li>
+                    </ul>
+                </div>
+
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Bilan personnel</h3>
+                    <div class="situation-page__detail-cols">
+                        <div>
+                            <p class="situation-page__detail-label">Apprentissages</p>
+                            <ul class="situation-page__detail-list">
+                                <li>Développement mobile Android avec Java et composants natifs.</li>
+                                <li>Persistance locale avec SQLite et articulation avec une API REST.</li>
+                                <li>Gestion des favoris et synchronisation des données dans un projet réel.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="situation-page__detail-label">Amélioration</p>
+                            <p class="situation-page__detail-p">Poursuivre le travail sur l’interface utilisateur (ergonomie, cohérence visuelle) et sur la robustesse des cas limites (connexion instable, données partielles).</p>
+                            <p class="situation-page__detail-label">Compétences</p>
+                            <p class="situation-page__detail-p">Cette situation renforce mes compétences en développement d’applications mobiles, en gestion de données locales et distantes, et en autonomie sur un projet technique complet.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="situation-page__detail-block situation-page__detail-block--highlight">
+                    <h3 class="situation-page__detail-title">Synthèse</h3>
+                    <p class="situation-page__detail-p">La situation <strong>MediatekFormation Mobile</strong> couvre le développement et l’amélioration d’une application Android (filtrage, favoris, SQLite, API REST), en autonomie et en lien direct avec les objectifs du BTS SIO SLAM.</p>
+                </div>
+            </section>
+
+            <nav class="situation-nav situation-page__nav" aria-label="Navigation entre les situations">
                 <a href="situation-02.html">← SP02 — MediatekDocuments</a>
-                <a href="situations.html">Retour a la liste des situations →</a>
+                <a href="situations.html">Retour à la liste des situations →</a>
             </nav>
-        </section>
+        </div>
     </main>
 
     <footer>

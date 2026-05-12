@@ -9,14 +9,12 @@
     <title>Veille technologique – Réalité virtuelle | Portfolio BTS SIO SLAM - Bulent KURT</title>
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
-<body>
-    <!-- ========== HEADER / NAVIGATION ========== -->
+<body class="veille-page">
     <header>
         <nav class="navbar" role="navigation" aria-label="Navigation principale">
             <div class="logo">
                 <a href="../index.html" aria-label="Accueil">Bulent KURT - Portfolio</a>
             </div>
-            
             <ul class="nav-links">
                 <li><a href="../index.html">Accueil</a></li>
                 <li><a href="a-propos.html">À propos</a></li>
@@ -27,8 +25,6 @@
                 <li><a href="veille-technologique.html" class="active">Veille technologique</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
-            
-            <!-- Zone droite : toggle dark + menu burger -->
             <div class="navbar-actions">
                 <button class="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false">
                     <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -46,159 +42,170 @@
                         <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
                 </button>
-                
                 <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                    <span></span><span></span><span></span>
                 </button>
             </div>
         </nav>
     </header>
 
-    <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
-        <!-- ===== EN-TÊTE DE PAGE ===== -->
         <section class="page-header">
             <a href="../index.html" class="back-link">← Retour à l'accueil</a>
             <h1>Veille technologique – La réalité virtuelle</h1>
             <p>Suivi des tendances et des évolutions autour de la VR, dans le cadre de ma formation BTS SIO et de mon projet professionnel.</p>
         </section>
 
-        <!-- ===== INTRODUCTION – Présentation du sujet ===== -->
-        <section class="content">
-            <div class="veille-block veille-block--intro" id="introduction">
-                <h2>Introduction – Présentation du sujet</h2>
-                <p class="veille-lead">La <strong>réalité virtuelle (VR)</strong> est une technologie en développement constant, présente dans le jeu vidéo, la formation, la médecine et le monde du travail. Cette page présente les notions de base, l’évolution du domaine et des usages représentatifs, puis la façon dont je m’informe régulièrement.</p>
-                <div class="veille-intro-images veille-intro-images--single">
-                    <figure class="veille-figure">
-                        <img src="https://images.unsplash.com/photo-1617802690658-1173a812650d?w=600&q=80" alt="Casque de réalité virtuelle porté" loading="lazy" width="600" height="400">
-                        <figcaption>Casque de réalité virtuelle</figcaption>
+        <div class="vr-pro">
+        <div class="vr-pro__shell">
+
+            <figure class="vr-editorial vr-reveal">
+                <img src="../assets/images/vr/Futuristic_virtual_reality_heads…_202605121751.jpeg" alt="Casques et interfaces de réalité virtuelle futuristes" width="1600" height="640" loading="eager" decoding="async" class="vr-editorial__img">
+                <figcaption class="vr-editorial__cap">Immersion · Interaction · Usages professionnels</figcaption>
+            </figure>
+
+            <section class="vr-section vr-reveal" id="vr-intro">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Introduction</span>
+                    <h2>Présentation du sujet</h2>
+                </header>
+                <div class="vr-intro-grid">
+                    <div class="vr-intro-grid__text">
+                        <p class="vr-lead">La <strong>réalité virtuelle (VR)</strong> est une technologie en développement constant, présente dans le jeu vidéo, la formation, la médecine et le monde du travail. Cette page présente les notions de base, l’évolution du domaine et des usages représentatifs, puis la façon dont je m’informe régulièrement.</p>
+                        <div class="vr-pill-grid">
+                            <div class="vr-pill"><svg class="vr-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span><strong>Immersion</strong> — présence dans la scène</span></div>
+                            <div class="vr-pill"><svg class="vr-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0"/><path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34"/></svg><span><strong>Interaction</strong> — gestes et contrôleurs</span></div>
+                            <div class="vr-pill"><svg class="vr-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span><strong>Environnement 3D</strong> — spatialisation</span></div>
+                            <div class="vr-pill"><svg class="vr-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="12.01"/></svg><span><strong>Usages professionnels</strong> — formation, industrie, santé</span></div>
+                        </div>
+                    </div>
+                    <figure class="vr-media-card vr-media-card--lift">
+                        <img src="../assets/images/vr/Person_immersed_virtual_reality_…_202605121751.jpeg" alt="Personne équipée d'un casque VR et de contrôleurs" width="800" height="600" loading="lazy" decoding="async">
+                        <figcaption>Casque, contrôleurs et scène immersive</figcaption>
                     </figure>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- ===== 1. DÉFINITION ===== -->
-        <section class="content">
-            <div class="veille-block" id="definition">
-                <h2>1. Définition de la réalité virtuelle</h2>
-                <p class="veille-lead">La VR s’appuie sur l’<strong>immersion</strong> et l’<strong>interaction</strong> : casque, contrôleurs et scène 3D permettent d’agir dans un environnement numérique de manière proche d’une présence réelle.</p>
-                <div class="veille-definition-grid">
-                    <div class="veille-definition-text">
+            <section class="vr-section vr-reveal" id="definition">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Fondamentaux</span>
+                    <h2>1. Définition de la réalité virtuelle</h2>
+                </header>
+                <p class="vr-lead vr-lead--center">La VR s’appuie sur l’<strong>immersion</strong> et l’<strong>interaction</strong> : casque, contrôleurs et scène 3D permettent d’agir dans un environnement numérique de manière proche d’une présence réelle.</p>
+                <div class="vr-def-layout vr-def-layout--split">
+                    <figure class="vr-media-card vr-media-card--wide">
+                        <img src="../assets/images/vr/Technology_research_workspace_mu…_202605122035.jpeg" alt="Espace de travail et veille sur les technologies immersives" width="900" height="560" loading="lazy" decoding="async">
+                        <figcaption>Matériel, logiciels et environnement 3D</figcaption>
+                    </figure>
+                    <div class="vr-def-layout__text">
                         <p>La <strong>réalité virtuelle (VR)</strong> est une technologie qui permet une <strong>immersion</strong> dans un environnement numérique en 3D. Grâce à un casque VR et à des capteurs de mouvement (manettes, trackers), l'utilisateur est plongé dans un monde synthétique et peut <strong>interagir directement</strong> avec cet environnement : déplacements, manipulations d'objets, regard à 360°.</p>
                         <p>Contrairement à un simple écran, la VR crée une sensation de présence : le cerveau perçoit l'espace virtuel comme un lieu dans lequel on agit, ce qui ouvre des usages dans le jeu, la formation, la médecine ou l'architecture.</p>
                     </div>
-                    <div class="veille-definition-images veille-definition-images--single">
-                        <figure class="veille-figure">
-                            <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80" alt="Utilisateur immergé dans un environnement virtuel" loading="lazy" width="600" height="400">
-                            <figcaption>Immersion dans un environnement virtuel</figcaption>
-                        </figure>
-                    </div>
                 </div>
-            </div>
-        </section>
+                <div class="vr-mini-cards">
+                    <article class="vr-mini-card"><span class="vr-mini-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Immersion</h3><p>Champ visuel enveloppant, audio spatial et tracking pour ancrer l’utilisateur dans la scène.</p></article>
+                    <article class="vr-mini-card"><span class="vr-mini-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0"/><path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8"/></svg></span><h3>Interaction</h3><p>Contrôleurs, mains ou regard pour manipuler l’interface et les objets virtuels.</p></article>
+                    <article class="vr-mini-card"><span class="vr-mini-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><h3>Présence virtuelle</h3><p>Sensation d’être « sur place » : lien direct avec l’apprentissage et la simulation.</p></article>
+                    <article class="vr-mini-card"><span class="vr-mini-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></span><h3>Environnement 3D</h3><p>Scènes modélisées, moteurs temps réel et rendu pour la cohérence spatiale.</p></article>
+                </div>
+            </section>
 
-        <!-- ===== 2. ÉVOLUTION ===== -->
-        <section class="content">
-            <div class="veille-block" id="evolution">
-                <h2>2. Évolution de la réalité virtuelle</h2>
-                <p class="veille-lead">La VR résulte de plusieurs décennies de recherche et d’améliorations matérielles et logicielles. La frise ci-dessous en résume les grandes étapes.</p>
-                <div class="veille-evolution-images veille-evolution-images--pair">
-                    <figure class="veille-figure">
-                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500&q=80" alt="Matériel de réalité virtuelle, contexte historique" loading="lazy" width="500" height="330">
-                        <figcaption>Matériel plus ancien (laboratoire / prototypage)</figcaption>
-                    </figure>
-                    <figure class="veille-figure">
-                        <img src="https://images.unsplash.com/photo-1617802690658-1173a812650d?w=500&q=80" alt="Casque de réalité virtuelle récent" loading="lazy" width="500" height="330">
-                        <figcaption>Casques récents grand public et professionnels</figcaption>
-                    </figure>
-                </div>
-                <div class="veille-timeline">
-                    <div class="veille-timeline__item">
-                        <div class="veille-timeline__marker"></div>
-                        <div class="veille-timeline__content">
+            <section class="vr-section vr-reveal" id="evolution">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Historique</span>
+                    <h2>2. Évolution de la réalité virtuelle</h2>
+                </header>
+                <p class="vr-lead">La VR résulte de plusieurs décennies de recherche et d’améliorations matérielles et logicielles. La frise ci-dessous en résume les grandes étapes.</p>
+                <div class="vr-timeline" role="list">
+                    <div class="vr-timeline__line" aria-hidden="true"></div>
+                    <article class="vr-timeline__row vr-timeline__row--left" role="listitem">
+                        <div class="vr-timeline__dot" aria-hidden="true"></div>
+                        <div class="vr-timeline__card">
+                            <figure class="vr-timeline__fig"><img src="../assets/images/vr/old_virtual_reality_prototype_202605121751.jpeg" alt="Prototype historique de VR" width="480" height="300" loading="lazy" decoding="async"></figure>
                             <h3>Années 1960–1990</h3>
                             <p>Premières simulations : armée, aviation, recherche. Ancêtres du casque (Sword of Damocles, NASA). Technologies lourdes et coûteuses.</p>
                         </div>
-                    </div>
-                    <div class="veille-timeline__item">
-                        <div class="veille-timeline__marker"></div>
-                        <div class="veille-timeline__content">
+                    </article>
+                    <article class="vr-timeline__row vr-timeline__row--right" role="listitem">
+                        <div class="vr-timeline__dot" aria-hidden="true"></div>
+                        <div class="vr-timeline__card">
+                            <figure class="vr-timeline__fig"><img src="../assets/images/vr/early_vr_gaming_headset_202605121751.jpeg" alt="Premiers casques orientés jeu" width="480" height="300" loading="lazy" decoding="async"></figure>
                             <h3>Années 2000</h3>
                             <p>Progrès des cartes graphiques et des écrans. Premiers prototypes grand public (coût encore élevé). Jeux et expériences limités.</p>
                         </div>
-                    </div>
-                    <div class="veille-timeline__item">
-                        <div class="veille-timeline__marker"></div>
-                        <div class="veille-timeline__content">
+                    </article>
+                    <article class="vr-timeline__row vr-timeline__row--left" role="listitem">
+                        <div class="vr-timeline__dot" aria-hidden="true"></div>
+                        <div class="vr-timeline__card">
+                            <figure class="vr-timeline__fig"><img src="../assets/images/vr/oculus_rift_first_generation_202605121751.jpeg" alt="Casque Oculus Rift, génération grand public" width="480" height="300" loading="lazy" decoding="async"></figure>
                             <h3>Années 2010</h3>
                             <p>Démocratisation avec Oculus Rift, HTC Vive, PlayStation VR. Casques grand public, moteurs de jeu (Unity, Unreal) et SDK dédiés.</p>
                         </div>
-                    </div>
-                    <div class="veille-timeline__item">
-                        <div class="veille-timeline__marker"></div>
-                        <div class="veille-timeline__content">
+                    </article>
+                    <article class="vr-timeline__row vr-timeline__row--right" role="listitem">
+                        <div class="vr-timeline__dot" aria-hidden="true"></div>
+                        <div class="vr-timeline__card">
+                            <figure class="vr-timeline__fig"><img src="../assets/images/vr/meta_quest_3_mixed_reality_202605121751.jpeg" alt="Casque autonome et réalité mixte récente" width="480" height="300" loading="lazy" decoding="async"></figure>
                             <h3>Années 2020</h3>
                             <p>Casques autonomes (Quest), usages professionnels (formation, télétravail, métavers). Qualité d'image et confort en hausse.</p>
                         </div>
-                    </div>
+                    </article>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- ===== 3. DOMAINES D'UTILISATION ===== -->
-        <section class="content">
-            <div class="veille-block" id="domaines">
-                <h2>3. Domaines d'utilisation de la réalité virtuelle</h2>
-                <p class="veille-lead">La VR est déployée dans des secteurs variés : divertissement, santé, construction et formation. Les exemples ci-dessous illustrent des usages fréquemment documentés dans la presse spécialisée.</p>
-                <div class="veille-domaines-grid">
-                    <article class="veille-domaine-card veille-domaine-card--compact">
-                        <div class="veille-domaine-card__head">
-                            <span class="veille-domaine-card__icon" aria-hidden="true">🎮</span>
+            <section class="vr-section vr-reveal" id="domaines">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Secteurs</span>
+                    <h2>3. Domaines d'utilisation de la réalité virtuelle</h2>
+                </header>
+                <p class="vr-lead">La VR est déployée dans des secteurs variés : divertissement, santé, construction et formation. Les exemples ci-dessous illustrent des usages fréquemment documentés dans la presse spécialisée.</p>
+                <div class="vr-domain-grid">
+                    <article class="vr-domain-card">
+                        <div class="vr-domain-card__media"><img src="../assets/images/vr/vr_gaming_player_202605121751.jpeg" alt="Joueur en VR" width="640" height="400" loading="lazy" decoding="async"></div>
+                        <div class="vr-domain-card__body">
+                            <span class="vr-domain-card__ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="2"/></svg></span>
                             <h3>Jeu vidéo</h3>
-                        </div>
-                        <div class="veille-domaine-card__body">
-                            <ul>
+                            <p>Immersion forte, interactions via contrôleurs ou gestes, nouvelles formes de narration et d’expérience.</p>
+                            <ul class="vr-domain-card__list">
                                 <li>Immersion forte pour le joueur</li>
                                 <li>Interactions via contrôleurs ou gestes</li>
                                 <li>Nouvelles formes de narration et d’expérience</li>
                             </ul>
                         </div>
                     </article>
-                    <article class="veille-domaine-card veille-domaine-card--compact">
-                        <div class="veille-domaine-card__head">
-                            <span class="veille-domaine-card__icon" aria-hidden="true">🏥</span>
+                    <article class="vr-domain-card">
+                        <div class="vr-domain-card__media"><img src="../assets/images/vr/virtual_reality_surgery_training_202605121751.jpeg" alt="Simulation médicale en VR" width="640" height="400" loading="lazy" decoding="async"></div>
+                        <div class="vr-domain-card__body">
+                            <span class="vr-domain-card__ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
                             <h3>Médecine</h3>
-                        </div>
-                        <div class="veille-domaine-card__body">
-                            <ul>
+                            <p>Formation des soignants, simulations d’actes et approches thérapeutiques documentées.</p>
+                            <ul class="vr-domain-card__list">
                                 <li>Formation des professionnels de santé</li>
                                 <li>Simulations d’actes ou de protocoles</li>
                                 <li>Approches thérapeutiques (ex. exposition progressive)</li>
                             </ul>
                         </div>
                     </article>
-                    <article class="veille-domaine-card veille-domaine-card--compact">
-                        <div class="veille-domaine-card__head">
-                            <span class="veille-domaine-card__icon" aria-hidden="true">🏗️</span>
+                    <article class="vr-domain-card">
+                        <div class="vr-domain-card__media"><img src="../assets/images/vr/virtual_reality_architecture_visualization_202605121751.jpeg" alt="Visualisation architecturale en VR" width="640" height="400" loading="lazy" decoding="async"></div>
+                        <div class="vr-domain-card__body">
+                            <span class="vr-domain-card__ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg></span>
                             <h3>Architecture et BTP</h3>
-                        </div>
-                        <div class="veille-domaine-card__body">
-                            <ul>
+                            <p>Visites virtuelles, validation de projets et aide à la décision pour les parties prenantes.</p>
+                            <ul class="vr-domain-card__list">
                                 <li>Visites virtuelles de projets</li>
                                 <li>Visualisation avant construction</li>
                                 <li>Aide à la décision pour les parties prenantes</li>
                             </ul>
                         </div>
                     </article>
-                    <article class="veille-domaine-card veille-domaine-card--compact">
-                        <div class="veille-domaine-card__head">
-                            <span class="veille-domaine-card__icon" aria-hidden="true">🎓</span>
+                    <article class="vr-domain-card">
+                        <div class="vr-domain-card__media"><img src="../assets/images/vr/vr_training_simulation_industry_202605121751.jpeg" alt="Formation professionnelle en simulation VR" width="640" height="400" loading="lazy" decoding="async"></div>
+                        <div class="vr-domain-card__body">
+                            <span class="vr-domain-card__ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
                             <h3>Formation professionnelle</h3>
-                        </div>
-                        <div class="veille-domaine-card__body">
-                            <ul>
+                            <p>Mise en situation sans risque, répétition de procédures et optimisation des déplacements.</p>
+                            <ul class="vr-domain-card__list">
                                 <li>Mise en situation sans risque physique</li>
                                 <li>Répétition de gestes ou de procédures</li>
                                 <li>Réduction possible des coûts de déplacement</li>
@@ -206,173 +213,310 @@
                         </div>
                     </article>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- ===== 4. AVANTAGES ET LIMITES ===== -->
-        <section class="content">
-            <div class="veille-block" id="avantages-limites">
-                <h2>4. Avantages et limites de la réalité virtuelle</h2>
-                <p class="veille-lead">Il est utile de distinguer les atouts (immersion, pédagogie, simulation) des contraintes (coût, confort, complexité de développement).</p>
-                <div class="veille-pros-cons">
-                    <div class="veille-pros-cons__card veille-pros-cons__card--pros">
-                        <div class="veille-pros-cons__header">
-                            <span class="veille-pros-cons__icon" aria-hidden="true">✅</span>
+            <section class="vr-section vr-reveal" id="avantages-limites">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Analyse</span>
+                    <h2>4. Avantages et limites de la réalité virtuelle</h2>
+                </header>
+                <p class="vr-lead">Il est utile de distinguer les atouts (immersion, pédagogie, simulation) des contraintes (coût, confort, complexité de développement).</p>
+                <div class="vr-procon">
+                    <article class="vr-procon__card vr-procon__card--pro">
+                        <header class="vr-procon__head">
+                            <span class="vr-procon__badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
                             <h3>Avantages</h3>
-                        </div>
+                        </header>
                         <ul>
                             <li>Immersion forte et engagement accru</li>
                             <li>Apprentissage plus efficace (mise en situation)</li>
                             <li>Simulation sans risque (médical, industrie)</li>
                             <li>Réduction des coûts à long terme (formation, déplacements)</li>
                         </ul>
-                    </div>
-                    <div class="veille-pros-cons__card veille-pros-cons__card--cons">
-                        <div class="veille-pros-cons__header">
-                            <span class="veille-pros-cons__icon" aria-hidden="true">❌</span>
+                    </article>
+                    <article class="vr-procon__card vr-procon__card--con">
+                        <header class="vr-procon__head">
+                            <span class="vr-procon__badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
                             <h3>Limites</h3>
-                        </div>
+                        </header>
                         <ul>
                             <li>Coût du matériel (casques, PC performants)</li>
                             <li>Fatigue visuelle et cybersickness (motion sickness)</li>
                             <li>Développement complexe (3D, performances)</li>
                             <li>Accessibilité encore limitée (équipement, handicap)</li>
                         </ul>
-                    </div>
+                    </article>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- ===== 5. PERSPECTIVES D'AVENIR ===== -->
-        <section class="content">
-            <div class="veille-block" id="perspectives">
-                <h2>5. Perspectives d'avenir</h2>
-                <p class="veille-lead">Les annonces industrielles et les travaux de recherche pointent vers des casques plus confortables, davantage autonomes et couplés à l’IA, avec des usages professionnels qui se structurent.</p>
-                <div class="veille-perspectives-layout">
-                    <div class="veille-perspectives-text">
-                        <p>L'avenir de la VR s'oriente vers des <strong>casques plus légers et confortables</strong>, une <strong>autonomie complète</strong> (sans PC, tout-en-un), et une <strong>intégration croissante avec l'intelligence artificielle</strong> (avatars, assistants, génération de contenus). La généralisation dans le monde professionnel (réunions, formation, design) et l'essor du <strong>métavers</strong> renforcent le besoin de développeurs et d'UX spécialisés en environnements immersifs.</p>
-                    </div>
-                    <div class="veille-perspectives-aside">
-                        <figure class="veille-figure">
-                            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=500&q=80" alt="Casque de réalité virtuelle, usage contemporain" loading="lazy" width="500" height="330">
-                            <figcaption>Évolution du matériel et des usages</figcaption>
-                        </figure>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== 6. DÉMARCHE DE VEILLE ===== -->
-        <section class="content">
-            <div class="veille-block veille-block--method" id="demarche-veille">
-                <h2>6. Démarche de veille technologique</h2>
-                <p class="veille-lead">Je combine des alertes automatisées, une lecture régulière de sites d’actualité et une sélection manuelle des articles les plus pertinents pour alimenter les fiches de veille ci-dessous.</p>
-                <ul class="veille-method-list">
-                    <li>
-                        <span class="veille-method-list__icon" aria-hidden="true">🔔</span>
-                        <strong>J'utilise Google Alerts comme outil principal</strong> pour suivre l'actualité de la réalité virtuelle à partir de mots-clés précis : réalité virtuelle, casque VR, virtual reality et VR.
-                    </li>
-                    <li>
-                        <span class="veille-method-list__icon" aria-hidden="true">📰</span>
-                        <strong>Je consulte régulièrement des sites spécialisés et des médias tech</strong> afin de compléter les informations reçues par alertes.
-                    </li>
-                    <li>
-                        <span class="veille-method-list__icon" aria-hidden="true">🎬</span>
-                        <strong>Je compare les informations entre plusieurs sources</strong> (presse spécialisée, vidéos, actualités web) pour repérer les tendances importantes du marché.
-                    </li>
-                    <li>
-                        <span class="veille-method-list__icon" aria-hidden="true">📁</span>
-                        <strong>Je sélectionne les actualités les plus pertinentes</strong> puis je les synthétise en fiches de veille pour suivre l'évolution des usages, des casques et du secteur VR de manière régulière.
-                    </li>
+            <section class="vr-section vr-section--futur vr-reveal" id="perspectives">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Horizon</span>
+                    <h2>5. Perspectives d'avenir</h2>
+                </header>
+                <p class="vr-lead vr-lead--on-dark">Les annonces industrielles et les travaux de recherche pointent vers des casques plus confortables, davantage autonomes et couplés à l’IA, avec des usages professionnels qui se structurent.</p>
+                <p class="vr-horizon__lead">L'avenir de la VR s'oriente vers des <strong>casques plus légers et confortables</strong>, une <strong>autonomie complète</strong> (sans PC, tout-en-un), et une <strong>intégration croissante avec l'intelligence artificielle</strong> (avatars, assistants, génération de contenus). La généralisation dans le monde professionnel (réunions, formation, design) et l'essor du <strong>métavers</strong> renforcent le besoin de développeurs et d'UX spécialisés en environnements immersifs.</p>
+                <ul class="vr-horizon" aria-label="Axes d’évolution suivis en veille">
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">Apple</span> Vision Pro · visionOS · spatial computing</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">Meta</span> Quest 3 · MR grand public · social VR</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">Samsung</span> Galaxy XR · partenariat Google</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">Google</span> Android XR · écosystème ouvert</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">IA</span> Avatars · assistants · génération de mondes</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">RM</span> Réalité mixte · passthrough · B2B</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">Métavers</span> Mondes persistants · événements hybrides</li>
+                    <li class="vr-horizon__item"><span class="vr-horizon__tag">Formation</span> Simulations industrielles · sécurité</li>
                 </ul>
-                <div class="veille-sources">
-                    <h3>Organisation de ma veille</h3>
-                    <ul class="veille-sources-list">
-                        <li><strong>Outil principal :</strong> Google Alerts</li>
-                        <li><strong>Mots-clés suivis :</strong> réalité virtuelle, casque VR, virtual reality, VR</li>
-                        <li><strong>Compléments :</strong> sites tech, presse spécialisée, vidéos, actualités web</li>
-                    </ul>
-                </div>
-                <div class="veille-sources">
-                    <h3>Sources principales</h3>
-                    <ul class="veille-sources-list">
-                        <li><a href="https://www.frandroid.com" target="_blank" rel="noopener noreferrer">Frandroid</a></li>
-                        <li><a href="https://www.numerama.com" target="_blank" rel="noopener noreferrer">Numerama</a></li>
-                        <li><a href="https://www.theverge.com" target="_blank" rel="noopener noreferrer">The Verge</a></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- ===== CONCLUSION ===== -->
-        <section class="content">
-            <div class="veille-block" id="conclusion">
-                <h2>Conclusion</h2>
-                <p class="veille-lead">La réalité virtuelle correspond à un axe fort de mon intérêt professionnel ; la veille m’aide à suivre à la fois les évolutions techniques et les usages dans l’entreprise.</p>
-                <p>Cette veille me permet de suivre un domaine innovant qui m'intéresse particulièrement et qui pourrait avoir une place dans mon évolution future en informatique.</p>
-            </div>
-        </section>
-
-        <!-- ===== FICHES DE VEILLE (articles) ===== -->
-        <section class="content">
-            <div class="veille-block" id="fiches">
-                <h2>Fiches de veille</h2>
-                <p class="veille-lead">Synthèses d’articles ou d’événements repérés dans le cadre de ma veille ; chaque fiche renvoie à une source consultable en ligne.</p>
-                <div class="veille-articles">
-                    <article class="veille-card">
-                        <div class="veille-card__header">
-                            <span class="veille-card__date">Avril 2026</span>
-                            <span class="veille-card__source">Laval Virtual</span>
+            <section class="vr-section vr-reveal" id="demarche-veille">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Méthode</span>
+                    <h2>6. Démarche de veille technologique</h2>
+                </header>
+                <p class="vr-lead">Je combine des alertes automatisées, une lecture régulière de sites d’actualité et une sélection manuelle des articles les plus pertinents pour alimenter les fiches de veille ci-dessous.</p>
+                <div class="vr-workflow" role="list">
+                    <div class="vr-workflow__track" aria-hidden="true"></div>
+                    <article class="vr-workflow__step" role="listitem">
+                        <span class="vr-workflow__num">1</span>
+                        <h3>Google Alerts</h3>
+                        <p><strong>J'utilise Google Alerts comme outil principal</strong> pour suivre l'actualité de la réalité virtuelle à partir de mots-clés précis : réalité virtuelle, casque VR, virtual reality et VR.</p>
+                        <div class="vr-workflow__captures">
+                            <figure class="vr-workflow__capfig"><img src="../assets/images/réalitévirtuellealert.png" alt="Capture d’alerte Google « réalité virtuelle »" width="400" height="220" loading="lazy" decoding="async"></figure>
+                            <figure class="vr-workflow__capfig"><img src="../assets/images/alertcasqueVR.png" alt="Capture d’alerte Google « casque VR »" width="400" height="220" loading="lazy" decoding="async"></figure>
+                            <figure class="vr-workflow__capfig"><img src="../assets/images/alert.png" alt="Capture d’alerte Google « virtual reality »" width="400" height="220" loading="lazy" decoding="async"></figure>
                         </div>
-                        <h3 class="veille-card__title">Laval Virtual 2026 confirme la progression des technologies immersives</h3>
-                        <div class="veille-card__content">
-                            <h4>Résumé personnel</h4>
+                    </article>
+                    <article class="vr-workflow__step" role="listitem">
+                        <span class="vr-workflow__num">2</span>
+                        <h3>Consultation des médias tech</h3>
+                        <p><strong>Je consulte régulièrement des sites spécialisés et des médias tech</strong> afin de compléter les informations reçues par alertes.</p>
+                        <div class="vr-logos-row">
+                            <a class="vr-logo-pill vr-logo-pill--fr" href="https://www.frandroid.com" target="_blank" rel="noopener noreferrer">Frandroid</a>
+                            <a class="vr-logo-pill vr-logo-pill--nu" href="https://www.numerama.com" target="_blank" rel="noopener noreferrer">Numerama</a>
+                            <a class="vr-logo-pill vr-logo-pill--verge" href="https://www.theverge.com" target="_blank" rel="noopener noreferrer">The Verge</a>
+                            <a class="vr-logo-pill vr-logo-pill--01" href="https://www.01net.com" target="_blank" rel="noopener noreferrer">01net</a>
+                            <a class="vr-logo-pill vr-logo-pill--lm" href="https://www.lemonde.fr/pixels/" target="_blank" rel="noopener noreferrer">Le Monde Tech</a>
+                            <a class="vr-logo-pill vr-logo-pill--rv" href="https://www.realite-virtuelle.com/" target="_blank" rel="noopener noreferrer">Realite-Virtuelle.com</a>
+                        </div>
+                    </article>
+                    <article class="vr-workflow__step" role="listitem">
+                        <span class="vr-workflow__num">3</span>
+                        <h3>Analyse des informations</h3>
+                        <p><strong>Je compare les informations entre plusieurs sources</strong> (presse spécialisée, vidéos, actualités web) pour repérer les tendances importantes du marché.</p>
+                        <div class="vr-workflow__captures vr-workflow__captures--pair">
+                            <figure class="vr-workflow__capfig"><img src="../assets/images/Capture d'écran 2026-05-12 165558.png" alt="Veille : consultation d’articles en ligne" width="520" height="300" loading="lazy" decoding="async"></figure>
+                            <figure class="vr-workflow__capfig"><img src="../assets/images/Capture d'écran 2026-05-12 165809.png" alt="Veille : comparaison de sources" width="520" height="300" loading="lazy" decoding="async"></figure>
+                        </div>
+                    </article>
+                    <article class="vr-workflow__step" role="listitem">
+                        <span class="vr-workflow__num">4</span>
+                        <h3>Synthèse des fiches</h3>
+                        <p><strong>Je sélectionne les actualités les plus pertinentes</strong> puis je les synthétise en fiches de veille pour suivre l'évolution des usages, des casques et du secteur VR de manière régulière.</p>
+                        <figure class="vr-workflow__fig">
+                            <img src="../assets/images/vr/AI_avatar_virtual_reality_futuri…_202605122035.jpeg" alt="Illustration synthèse : avatars et environnements immersifs" width="560" height="320" loading="lazy" decoding="async">
+                        </figure>
+                        <div class="vr-workflow__summary">
+                            <p><strong>Organisation :</strong> outil principal Google Alerts ; mots-clés réalité virtuelle, casque VR, virtual reality, VR ; compléments via sites tech, presse spécialisée, vidéos.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="vr-section vr-reveal" id="actualites-2026">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Radar 2026</span>
+                    <h2>Actualités récentes</h2>
+                </header>
+                <p class="vr-lead">Sujets suivis dans la presse et les annonces industrielles — impact sur la formation, le développement et les usages professionnels.</p>
+                <div class="vr-news-grid">
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/Virtual_reality_patient_therapy_202605122035.jpeg" alt="Thérapie et rééducation en réalité virtuelle" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026-05">Mai 2026</time><span class="vr-news-card__src">Santé</span></div>
+                            <h3>H’ability — rééducation via casque VR</h3>
+                            <p class="vr-news-card__sum">Dispositifs immersifs pour la rééducation fonctionnelle : motivation des patients, exercices guidés et suivi des séances.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> croissance des solutions certifiées mêlant UX médicale, capteurs et logiciels métier.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://hability.fr/" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/Virtual_reality_police_training_202605122035.jpeg" alt="Simulation de formation forces de l’ordre en VR" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026-04">Avril 2026</time><span class="vr-news-card__src">Ynov / EOGN</span></div>
+                            <h3>SIMUGEND — formation des gendarmes en VR</h3>
+                            <p class="vr-news-card__sum">Simulateur tactique 3D co-construit avec la Gendarmerie : scénarios réalistes sur PC et casques XR pour compléter la formation.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> recours massif aux moteurs temps réel et à la simulation sérieuse dans la fonction publique.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://ynov.com/articles/actualites/simugend-une-collaboration-innovante-entre-l-ecole-des-officiers-de-la-gendarmerie-nationale-et-ynov-campus" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/samsung_galaxy_xr_headset_202605121751.jpeg" alt="Casque Samsung Galaxy XR" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026-04">Avril 2026</time><span class="vr-news-card__src">01net</span></div>
+                            <h3>Samsung Galaxy XR</h3>
+                            <p class="vr-news-card__sum">Nouvelle génération de casque grand public et pro : confort, écosystème Android et positionnement face aux références XR haut de gamme.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> diversification des fabricants et des stores pour les développeurs mobiles / XR.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.01net.com/actualites/samsung-galaxy-xr-le-rival-moins-cher-du-vision-pro-arrive-en-france.html" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/android_xr_interface_mixed_reality_202605122034.jpeg" alt="Interface Android XR en réalité mixte" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">Google / Android XR</span></div>
+                            <h3>Android XR</h3>
+                            <p class="vr-news-card__sum">Plateforme logicielle et guidelines pour casques et lunettes : intégration des services Google et ouverture aux OEM.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> nouvelles APIs, tests multi-appareils et stratégies de publication sur plusieurs stores XR.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://developer.android.com/develop/xr" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/apple_vision_pro_realistic_202605121751.jpeg" alt="Apple Vision Pro" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">Apple</span></div>
+                            <h3>Apple Vision Pro &amp; visionOS</h3>
+                            <p class="vr-news-card__sum">Spatial computing : fenêtres volumétriques, eye tracking et applications natives — socle logiciel distinct des casques gaming.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> montée en charge des compétences visionOS, design spatial et tests d’accessibilité.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.apple.com/apple-vision-pro/" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/virtual_reality_technology_exhibition_202605122035.jpeg" alt="Salon professionnel technologies immersives" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026-04">Avril 2026</time><span class="vr-news-card__src">Laval Virtual</span></div>
+                            <h3>Laval Virtual 2026</h3>
+                            <p class="vr-news-card__sum">Salon européen XR : VR, IA et lunettes connectées au service des usages pro, industriels et académiques.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> baromètre des intégrations B2B et des retours d’expérience exploitables en veille.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.laval-virtual.com/" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/Virtual_reality_historical_immer…_202605122035.jpeg" alt="Patrimoine et immersion historique en VR" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">Culture / XR</span></div>
+                            <h3>VR &amp; patrimoine immersif</h3>
+                            <p class="vr-news-card__sum">Expériences autour du <em>Titanic</em>, de Napoléon, de la Rome antique ou de <em>Guernica</em> : médiation immersive et conservation numérique.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> besoin de scénarisation, 3D historique rigoureuse et pipelines de rendu performants.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.numerama.com/pop-culture/" target="_blank" rel="noopener noreferrer">Piste médias</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/vr_esport_arena_players_202605122035.jpeg" alt="Joueurs en arène esport réalité virtuelle" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">EVA</span></div>
+                            <h3>EVA — Esports Virtual Arenas</h3>
+                            <p class="vr-news-card__sum">Arènes free-roam et ligues compétitives : la VR comme spectacle sportif et loisir haute densité.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> enjeux réseau, latence multijoueur et game design spatial.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.eva.gg/" target="_blank" rel="noopener noreferrer">Source</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/brain_virtual_reality_neuroscience_202605122035.jpeg" alt="Cerveau et expérience en réalité virtuelle" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">Recherche</span></div>
+                            <h3>VR &amp; neurosciences</h3>
+                            <p class="vr-news-card__sum">Travaux sur la proprioception, illusions corporelles et adaptation du cerveau à la VR (confort, présence, cybersickness).</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> critères UX plus stricts pour les applications grand public et médicales.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.lemonde.fr/pixels/" target="_blank" rel="noopener noreferrer">Piste médias</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/Artificial_intelligence_virtual_…_202605121751.jpeg" alt="Intelligence artificielle et environnements virtuels" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">IA générative</span></div>
+                            <h3>IA + VR</h3>
+                            <p class="vr-news-card__sum">Avatars intelligents, assistants contextuels et génération procédurale de mondes pour enrichir les simulations.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> pipelines de contenus, API et gouvernance des données au cœur des roadmaps produit.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.theverge.com/" target="_blank" rel="noopener noreferrer">Piste médias</a>
+                        </div>
+                    </article>
+                    <article class="vr-news-card">
+                        <div class="vr-news-card__media"><img src="../assets/images/vr/Industrial_VR_safety_training_fa…_202605122034.jpeg" alt="Formation sécurité industrielle en réalité virtuelle" width="480" height="280" loading="lazy" decoding="async"></div>
+                        <div class="vr-news-card__body">
+                            <div class="vr-news-card__meta"><time datetime="2026">2026</time><span class="vr-news-card__src">Industrie 4.0</span></div>
+                            <h3>Formation industrielle immersive</h3>
+                            <p class="vr-news-card__sum">Sécurité au poste, maintenance et onboarding : modules immersifs pour réduire les accidents et accélérer la montée en compétence.</p>
+                            <p class="vr-news-card__impact"><strong>Impact secteur :</strong> intégration LMS, jumeaux numériques et données terrain pour les SI internes.</p>
+                            <a class="vr-btn vr-btn--ghost" href="https://www.frandroid.com/" target="_blank" rel="noopener noreferrer">Piste médias</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="vr-section vr-reveal" id="fiches">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Synthèses</span>
+                    <h2>Fiches de veille</h2>
+                </header>
+                <p class="vr-lead">Synthèses d’articles ou d’événements repérés dans le cadre de ma veille ; chaque fiche renvoie à une source consultable en ligne.</p>
+                <div class="vr-fiches-grid">
+                    <article class="vr-fiche veille-card">
+                        <div class="vr-fiche__media"><img src="../assets/images/vr/apple_vision_pro_presentation_202605121751.jpeg" alt="Présentation type keynote autour des casques immersifs" width="640" height="360" loading="lazy" decoding="async"></div>
+                        <div class="vr-fiche__body">
+                            <div class="vr-fiche__meta"><span class="vr-fiche__date">Avril 2026</span><span class="vr-fiche__source">Laval Virtual</span></div>
+                            <h3 class="vr-fiche__title">Laval Virtual 2026 confirme la progression des technologies immersives</h3>
+                            <h4 class="vr-fiche__label">Résumé personnel</h4>
                             <p>Les actualités autour de Laval Virtual 2026 montrent que la réalité virtuelle reste un secteur actif, en particulier dans les usages professionnels. Le salon met en avant la VR, la XR, l'intelligence artificielle et les lunettes connectées. Cela montre que les technologies immersives ne concernent plus seulement le jeu vidéo, mais aussi la formation, l'industrie et les nouveaux outils numériques.</p>
-                            <h4>Impact sur mon projet</h4>
+                            <h4 class="vr-fiche__label">Impact sur mon projet</h4>
                             <p>Cette actualité confirme que la réalité virtuelle est un domaine d'avenir. Elle m'encourage à continuer à suivre ce secteur, car il évolue vers des usages concrets et professionnels qui peuvent correspondre à mon projet d'évolution dans l'informatique.</p>
-                            <p class="veille-card__source-wrap">
-                                <a href="https://www.laval-virtual.com/" class="veille-card__source-link" target="_blank" rel="noopener noreferrer">Lire la source</a>
-                            </p>
+                            <a href="https://www.laval-virtual.com/" class="vr-btn" target="_blank" rel="noopener noreferrer">Lire la source</a>
                         </div>
                     </article>
-                    <article class="veille-card">
-                        <div class="veille-card__header">
-                            <span class="veille-card__date">Avril 2026</span>
-                            <span class="veille-card__source">01net</span>
-                        </div>
-                        <h3 class="veille-card__title">Les nouveaux casques comme le Samsung Galaxy XR montrent l'évolution du matériel immersif</h3>
-                        <div class="veille-card__content">
-                            <h4>Résumé personnel</h4>
+                    <article class="vr-fiche veille-card">
+                        <div class="vr-fiche__media"><img src="../assets/images/vr/meta_quest_3_headset_realistic_202605121751.jpeg" alt="Casques immersifs grand public" width="640" height="360" loading="lazy" decoding="async"></div>
+                        <div class="vr-fiche__body">
+                            <div class="vr-fiche__meta"><span class="vr-fiche__date">Avril 2026</span><span class="vr-fiche__source">01net</span></div>
+                            <h3 class="vr-fiche__title">Les nouveaux casques comme le Samsung Galaxy XR montrent l'évolution du matériel immersif</h3>
+                            <h4 class="vr-fiche__label">Résumé personnel</h4>
                             <p>Les actualités sur les casques VR montrent que le matériel évolue vers des appareils plus confortables, plus simples à utiliser et davantage tournés vers la réalité mixte. L'exemple du Samsung Galaxy XR montre que les fabricants cherchent à proposer des expériences plus accessibles et mieux intégrées aux écosystèmes numériques.</p>
-                            <h4>Impact sur mon projet</h4>
+                            <h4 class="vr-fiche__label">Impact sur mon projet</h4>
                             <p>Cette évolution du matériel est importante pour ma veille, car elle montre que la VR dépend aussi des progrès techniques des casques. Pour un futur développeur, cela signifie qu'il faut suivre non seulement les logiciels, mais aussi les supports sur lesquels fonctionneront les applications immersives.</p>
-                            <p class="veille-card__source-wrap">
-                                <a href="https://www.01net.com/actualites/samsung-galaxy-xr-le-rival-moins-cher-du-vision-pro-arrive-en-france.html" class="veille-card__source-link" target="_blank" rel="noopener noreferrer">Lire la source</a>
-                            </p>
+                            <a href="https://www.01net.com/actualites/samsung-galaxy-xr-le-rival-moins-cher-du-vision-pro-arrive-en-france.html" class="vr-btn" target="_blank" rel="noopener noreferrer">Lire la source</a>
                         </div>
                     </article>
-                    <article class="veille-card">
-                        <div class="veille-card__header">
-                            <span class="veille-card__date">Mars / Avril 2026</span>
-                            <span class="veille-card__source">Le Monde</span>
-                        </div>
-                        <h3 class="veille-card__title">La réalité virtuelle se développe dans la formation, la santé et les usages professionnels</h3>
-                        <div class="veille-card__content">
-                            <h4>Résumé personnel</h4>
+                    <article class="vr-fiche veille-card">
+                        <div class="vr-fiche__media"><img src="../assets/images/vr/Meta_Quest_Apple_Vision_202605121751.jpeg" alt="Usages professionnels de la réalité virtuelle" width="640" height="360" loading="lazy" decoding="async"></div>
+                        <div class="vr-fiche__body">
+                            <div class="vr-fiche__meta"><span class="vr-fiche__date">Mars / Avril 2026</span><span class="vr-fiche__source">Le Monde</span></div>
+                            <h3 class="vr-fiche__title">La réalité virtuelle se développe dans la formation, la santé et les usages professionnels</h3>
+                            <h4 class="vr-fiche__label">Résumé personnel</h4>
                             <p>Plusieurs actualités récentes montrent que la réalité virtuelle est utilisée dans des contextes très concrets : formation professionnelle, médecine, prévention, simulation et apprentissage. Cela prouve que la VR dépasse aujourd'hui le simple cadre du divertissement et devient un outil utile dans différents secteurs.</p>
-                            <h4>Impact sur mon projet</h4>
+                            <h4 class="vr-fiche__label">Impact sur mon projet</h4>
                             <p>Cette tendance m'intéresse particulièrement car elle montre que la réalité virtuelle peut être liée à des applications utiles et innovantes. Cela correspond à mon intérêt pour les technologies immersives, mais aussi pour la création d'applications qui ont un vrai usage.</p>
-                            <p class="veille-card__source-wrap">
-                                <a href="https://www.lemonde.fr/pixels/article/2023/05/15/la-realite-virtuelle-s-impose-dans-les-entreprises_6170186_4408996.html" class="veille-card__source-link" target="_blank" rel="noopener noreferrer">Lire la source</a>
-                            </p>
+                            <a href="https://www.lemonde.fr/pixels/article/2023/05/15/la-realite-virtuelle-s-impose-dans-les-entreprises_6170186_4408996.html" class="vr-btn" target="_blank" rel="noopener noreferrer">Lire la source</a>
                         </div>
                     </article>
                 </div>
-            </div>
-        </section>
+            </section>
+
+            <section class="vr-section vr-reveal" id="sources-outils">
+                <header class="vr-section__head">
+                    <span class="vr-section__tag">Boîte à outils</span>
+                    <h2>Sources et outils</h2>
+                </header>
+                <p class="vr-lead">Outils et médias utilisés régulièrement pour croiser les informations.</p>
+                <div class="vr-sources-badges">
+                    <a class="vr-source-card" href="https://www.google.fr/alerts" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">Google Alerts</span><span class="vr-source-card__hint">Alertes mots-clés</span></a>
+                    <a class="vr-source-card" href="https://www.frandroid.com" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">Frandroid</span><span class="vr-source-card__hint">Actualités tech</span></a>
+                    <a class="vr-source-card" href="https://www.numerama.com" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">Numerama</span><span class="vr-source-card__hint">Tech &amp; société</span></a>
+                    <a class="vr-source-card" href="https://www.theverge.com" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">The Verge</span><span class="vr-source-card__hint">Culture gadget</span></a>
+                    <a class="vr-source-card" href="https://www.01net.com" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">01net</span><span class="vr-source-card__hint">Tests &amp; matériel</span></a>
+                    <a class="vr-source-card" href="https://www.lemonde.fr/pixels/" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">Le Monde</span><span class="vr-source-card__hint">Rubrique Pixels</span></a>
+                    <a class="vr-source-card" href="https://www.realite-virtuelle.com/" target="_blank" rel="noopener noreferrer"><span class="vr-source-card__name">Realite-Virtuelle.com</span><span class="vr-source-card__hint">Portail VR francophone</span></a>
+                </div>
+            </section>
+
+            <section class="vr-section vr-conclusion vr-conclusion--gradient vr-reveal" id="conclusion">
+                <div class="vr-conclusion__panel">
+                    <h2>Conclusion</h2>
+                    <p class="vr-lead">La réalité virtuelle correspond à un axe fort de mon intérêt professionnel ; la veille m’aide à suivre à la fois les évolutions techniques et les usages dans l’entreprise.</p>
+                    <p>Cette veille me permet de suivre un domaine innovant qui m'intéresse particulièrement et qui pourrait avoir une place dans mon évolution future en informatique.</p>
+                </div>
+            </section>
+
+        </div>
+        </div>
     </main>
 
-    <!-- ========== FOOTER ========== -->
     <footer>
         <div class="footer-content">
             <p>&copy; 2026 - Bulent KURT - Portfolio BTS SIO SLAM</p>
@@ -384,7 +528,6 @@
         </div>
     </footer>
 
-    <!-- ========== SCRIPTS ========== -->
     <script src="../assets/data/data.js"></script>
     <script src="../assets/js/main.js"></script>
 </body>

@@ -1040,6 +1040,252 @@
     };
 
     // ===================================
+    // 6a. VEILLE VR — Révélations au scroll (pages/veille-technologique.html)
+    // ===================================
+    const VeilleScrollReveal = {
+        init() {
+            if (!Utils.isPage('veille-technologique')) return;
+
+            const targets = [];
+            const vrReveal = document.querySelectorAll('main .vr-reveal');
+            if (vrReveal.length > 0) {
+                vrReveal.forEach(el => targets.push(el));
+            } else {
+                const header = document.querySelector('main .page-header');
+                const blocks = document.querySelectorAll('main .veille-block');
+                if (header) targets.push(header);
+                blocks.forEach(b => targets.push(b));
+            }
+
+            if (targets.length === 0) return;
+
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            if (reduceMotion) {
+                targets.forEach(el => {
+                    el.classList.add('veille-reveal', 'veille-reveal--visible');
+                });
+                return;
+            }
+
+            targets.forEach(el => el.classList.add('veille-reveal'));
+
+            const io = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    entry.target.classList.add('veille-reveal--visible');
+                    observer.unobserve(entry.target);
+                });
+            }, {
+                root: null,
+                rootMargin: '0px 0px -6% 0px',
+                threshold: 0.06
+            });
+
+            targets.forEach(el => io.observe(el));
+        }
+    };
+
+    // ===================================
+    // 6b. STAGES — Galerie captures + lightbox (pages/stages.html)
+    // ===================================
+    const StageScreenshots = {
+        lightbox: null,
+        lightboxImg: null,
+        lightboxClose: null,
+        lightboxPrev: null,
+        lightboxNext: null,
+        lightboxCounter: null,
+        backdrop: null,
+        activeGallery: null,
+        activeIndex: 0,
+        lastFocus: null,
+        onKeyDownBound: null,
+
+        init() {
+            if (!Utils.isPage('stages')) return;
+            if (typeof portfolioData === 'undefined') return;
+
+            this.createLightbox();
+            this.mountGalleries();
+            this.bindGalleryClicks();
+            this.bindLightboxControls();
+            this.onKeyDownBound = (e) => this.onKeyDown(e);
+        },
+
+        shotUrl(folder, file) {
+            return `../assets/images/${folder}/${encodeURIComponent(file)}`;
+        },
+
+        mountGalleries() {
+            const configs = portfolioData.stageScreenshots || [];
+
+            document.querySelectorAll('[data-stage-gallery]').forEach(mount => {
+                const id = parseInt(mount.getAttribute('data-stage-gallery'), 10);
+                const gallery = configs.find(c => c.galleryId === id);
+                mount.removeAttribute('aria-busy');
+
+                if (!gallery || !gallery.images || gallery.images.length === 0) {
+                    mount.innerHTML = '<p class="stage-gallery-empty text-muted">Aucune capture configurée pour ce stage.</p>';
+                    return;
+                }
+
+                const folder = gallery.folder;
+                const total = gallery.images.length;
+                const items = gallery.images.map((shot, idx) => {
+                    const src = this.shotUrl(folder, shot.file);
+                    const alt = Utils.escapeHTML(shot.alt);
+                    const label = Utils.escapeHTML(`Agrandir la capture ${idx + 1} sur ${total}`);
+                    return `
+                        <li class="stage-gallery-grid__cell">
+                            <button type="button" class="stage-gallery__trigger"
+                                data-gallery-id="${id}" data-shot-index="${idx}"
+                                aria-label="${label}">
+                                <span class="stage-gallery__thumb">
+                                    <img src="${src}" alt="${alt}" loading="lazy" decoding="async" width="480" height="300">
+                                </span>
+                                <span class="stage-gallery__caption" aria-hidden="true">Agrandir</span>
+                            </button>
+                        </li>`;
+                }).join('');
+
+                mount.innerHTML = `<ul class="stage-gallery-grid">${items}</ul>`;
+            });
+        },
+
+        bindGalleryClicks() {
+            const main = document.querySelector('main');
+            if (!main) return;
+
+            main.addEventListener('click', (e) => {
+                const trigger = e.target.closest('.stage-gallery__trigger');
+                if (!trigger) return;
+
+                const galleryId = parseInt(trigger.getAttribute('data-gallery-id'), 10);
+                const shotIndex = parseInt(trigger.getAttribute('data-shot-index'), 10);
+                if (Number.isNaN(galleryId) || Number.isNaN(shotIndex)) return;
+
+                this.lastFocus = trigger;
+                this.openLightbox(galleryId, shotIndex);
+            });
+        },
+
+        createLightbox() {
+            if (document.getElementById('stageLightbox')) {
+                this.lightbox = document.getElementById('stageLightbox');
+                this.lightboxImg = this.lightbox.querySelector('.stage-lightbox__img');
+                this.lightboxClose = this.lightbox.querySelector('.stage-lightbox__close');
+                this.lightboxPrev = this.lightbox.querySelector('.stage-lightbox__prev');
+                this.lightboxNext = this.lightbox.querySelector('.stage-lightbox__next');
+                this.lightboxCounter = this.lightbox.querySelector('.stage-lightbox__counter');
+                this.backdrop = this.lightbox.querySelector('.stage-lightbox__backdrop');
+                return;
+            }
+
+            const html = `
+                <div id="stageLightbox" class="stage-lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse de captures d'écran" hidden>
+                    <div class="stage-lightbox__backdrop" tabindex="-1"></div>
+                    <button type="button" class="stage-lightbox__close" aria-label="Fermer la visionneuse">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <div class="stage-lightbox__panel">
+                        <button type="button" class="stage-lightbox__nav stage-lightbox__prev" aria-label="Image précédente">
+                            <span aria-hidden="true">&#8249;</span>
+                        </button>
+                        <figure class="stage-lightbox__figure">
+                            <img class="stage-lightbox__img" src="" alt="">
+                            <figcaption class="stage-lightbox__counter"></figcaption>
+                        </figure>
+                        <button type="button" class="stage-lightbox__nav stage-lightbox__next" aria-label="Image suivante">
+                            <span aria-hidden="true">&#8250;</span>
+                        </button>
+                    </div>
+                </div>`;
+
+            document.body.insertAdjacentHTML('beforeend', html);
+            this.lightbox = document.getElementById('stageLightbox');
+            this.lightboxImg = this.lightbox.querySelector('.stage-lightbox__img');
+            this.lightboxClose = this.lightbox.querySelector('.stage-lightbox__close');
+            this.lightboxPrev = this.lightbox.querySelector('.stage-lightbox__prev');
+            this.lightboxNext = this.lightbox.querySelector('.stage-lightbox__next');
+            this.lightboxCounter = this.lightbox.querySelector('.stage-lightbox__counter');
+            this.backdrop = this.lightbox.querySelector('.stage-lightbox__backdrop');
+        },
+
+        bindLightboxControls() {
+            if (!this.lightbox) return;
+
+            this.lightboxClose.addEventListener('click', () => this.closeLightbox());
+            this.backdrop.addEventListener('click', () => this.closeLightbox());
+            this.lightboxPrev.addEventListener('click', () => this.stepShot(-1));
+            this.lightboxNext.addEventListener('click', () => this.stepShot(1));
+        },
+
+        onKeyDown(e) {
+            if (!this.lightbox || this.lightbox.hidden) return;
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                this.closeLightbox();
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                this.stepShot(-1);
+            } else if (e.key === 'ArrowRight') {
+                e.preventDefault();
+                this.stepShot(1);
+            }
+        },
+
+        openLightbox(galleryId, shotIndex) {
+            const configs = portfolioData.stageScreenshots || [];
+            const gallery = configs.find(c => c.galleryId === galleryId);
+            if (!gallery || !gallery.images || !gallery.images.length) return;
+
+            this.activeGallery = gallery;
+            this.activeIndex = Math.max(0, Math.min(shotIndex, gallery.images.length - 1));
+
+            this.renderLightboxFrame();
+            this.lightbox.hidden = false;
+            document.body.style.overflow = 'hidden';
+            document.addEventListener('keydown', this.onKeyDownBound);
+
+            requestAnimationFrame(() => {
+                this.lightboxClose.focus();
+            });
+        },
+
+        renderLightboxFrame() {
+            const g = this.activeGallery;
+            const shot = g.images[this.activeIndex];
+            const src = this.shotUrl(g.folder, shot.file);
+
+            this.lightboxImg.src = src;
+            this.lightboxImg.alt = shot.alt;
+            this.lightboxCounter.textContent = `${this.activeIndex + 1} / ${g.images.length}`;
+        },
+
+        stepShot(delta) {
+            if (!this.activeGallery) return;
+            const n = this.activeGallery.images.length;
+            this.activeIndex = (this.activeIndex + delta + n) % n;
+            this.renderLightboxFrame();
+        },
+
+        closeLightbox() {
+            if (!this.lightbox) return;
+            this.lightbox.hidden = true;
+            document.body.style.overflow = '';
+            document.removeEventListener('keydown', this.onKeyDownBound);
+            this.lightboxImg.removeAttribute('src');
+            this.activeGallery = null;
+
+            if (this.lastFocus && typeof this.lastFocus.focus === 'function') {
+                this.lastFocus.focus();
+                this.lastFocus = null;
+            }
+        }
+    };
+
+    // ===================================
     // 6b. FALLBACK LOGOS (page compétences BTS — SVG locaux)
     // ===================================
     const SkillCardLogoFallback = {
@@ -1143,6 +1389,12 @@
         // 8. Fallback logos compétences BTS
         SkillCardLogoFallback.init();
 
+        // 8a. Veille VR — animations au scroll
+        VeilleScrollReveal.init();
+
+        // 9. Galerie stages + lightbox
+        StageScreenshots.init();
+
         // Log dev
         console.log('✅ Portfolio BTS SIO - Scripts initialisés');
     }
@@ -1157,7 +1409,9 @@
         MobileMenu,
         CompetencesFilter,
         SiteBranding,
-        DynamicLists
+        DynamicLists,
+        VeilleScrollReveal,
+        StageScreenshots
     };
 
 })();

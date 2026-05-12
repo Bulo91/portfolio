@@ -355,6 +355,66 @@ const portfolioData = {
     // Contenu détaillé des stages : page pages/stages.html (statique).
     stages: [],
 
+    /**
+     * Captures d'écran par stage (dossiers assets/images/stage1 et stage2).
+     * Les chemins sont résolus en JS depuis pages/stages.html (../assets/images/…).
+     * Mettre à jour ce tableau si vous ajoutez ou renommez des fichiers dans ces dossiers.
+     */
+    stageScreenshots: [
+        {
+            galleryId: 1,
+            folder: "stage1",
+            images: [
+                {
+                    file: "stage1-01.png",
+                    alt: "Site vitrine MTD Construction — capture 1 (navigation et en-tête)"
+                },
+                {
+                    file: "stage1-02.png",
+                    alt: "Site vitrine MTD Construction — capture 2 (contenu principal)"
+                },
+                {
+                    file: "stage1-03.png",
+                    alt: "Site vitrine MTD Construction — capture 3 (section ou mise en page)"
+                },
+                {
+                    file: "stage1-04.png",
+                    alt: "Site vitrine MTD Construction — capture 4 (page ou bloc d'information)"
+                },
+                {
+                    file: "stage1-05.png",
+                    alt: "Site vitrine MTD Construction — capture 5 (interface utilisateur)"
+                }
+            ]
+        },
+        {
+            galleryId: 2,
+            folder: "stage2",
+            images: [
+                {
+                    file: "stage2-01.png",
+                    alt: "Évolution du site MTD Construction — capture 1 (fonctionnalités ou tableau de bord)"
+                },
+                {
+                    file: "stage2-02.png",
+                    alt: "Évolution du site MTD Construction — capture 2 (interface projet ou gestion)"
+                },
+                {
+                    file: "stage2-03.png",
+                    alt: "Évolution du site MTD Construction — capture 3 (parcours utilisateur)"
+                },
+                {
+                    file: "stage2-04.png",
+                    alt: "Évolution du site MTD Construction — capture 4 (formulaire ou détail)"
+                },
+                {
+                    file: "stage2-05.png",
+                    alt: "Évolution du site MTD Construction — capture 5 (vue d'ensemble du site)"
+                }
+            ]
+        }
+    ],
+
     // =========================================================================
     // FORMATIONS
     // =========================================================================
@@ -369,13 +429,13 @@ const portfolioData = {
                 "Formation à distance. Première année commencée au CFA ITIS à Évry, puis poursuite au CNED. Développement d'applications, conception de solutions logicielles et gestion de bases de données."
         },
         {
-            diplome: "BUT GEII",
-            specialite: "Génie Électrique et Informatique Industrielle — 1re année",
+            diplome: "BUT GEII — 1re année",
+            specialite: "Génie Électrique et Informatique Industrielle",
             etablissement: "IUT d'Évry",
             ville: "Évry",
             periode: "Septembre 2022 à juillet 2023",
             description:
-                "Électronique, systèmes embarqués et informatique industrielle. Réorientation après 1 an vers le BTS SIO SLAM."
+                "Première année effectuée à l'IUT d'Évry. Électronique, systèmes embarqués et informatique industrielle. Réorientation vers le BTS SIO SLAM après la première année ; le BUT n'a pas été validé."
         },
         {
             diplome: "Baccalauréat STI2D option SIN",
@@ -423,7 +483,7 @@ const portfolioData = {
             { nom: "Symfony", niveau: "Intermédiaire", contexte: "Applications web", projets: "MediatekFormation" },
             { nom: "Twig", niveau: "Intermédiaire", contexte: "Templates côté serveur", projets: "Symfony" },
             { nom: "API REST", niveau: "Intermédiaire", contexte: "Communication entre services", projets: "API, Android" },
-            { nom: "C", niveau: "Débutant", contexte: "Bases programmation système", projets: "BUT GEII" }
+            { nom: "C", niveau: "Débutant", contexte: "Bases programmation système", projets: "BUT GEII — 1re année" }
         ],
         frameworks: [],
         basesDonnees: null,

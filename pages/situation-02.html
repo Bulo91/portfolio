@@ -10,7 +10,6 @@
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-    <!-- ========== HEADER / NAVIGATION ========== -->
     <header>
         <nav class="navbar" role="navigation" aria-label="Navigation principale">
             <div class="logo">
@@ -55,306 +54,489 @@
         </nav>
     </header>
 
-    <!-- ========== CONTENU PRINCIPAL ========== -->
-    <main>
-        <section class="page-header">
-            <a href="situations.html" class="back-link">← Retour aux situations</a>
-            <h1>Développement et évolution d'une application C# avec API REST pour la gestion documentaire</h1>
-            <p><strong>Projet MediatekDocuments</strong> — BTS SIO SLAM</p>
-            <p>Période <strong>2025</strong> — Application de gestion documentaire connectée à une API REST, réalisée dans le cadre de la formation BTS SIO option SLAM au CNED.</p>
-        </section>
+    <main class="situation-page">
+        <div class="situation-page__inner">
+            <a href="situations.html" class="situation-page__back">← Retour aux situations</a>
 
-        <section class="content situation-detail">
-            <div class="situation-header-info">
-                <div class="info-grid">
-                    <div class="info-item">
+            <header class="situation-page__banner" aria-labelledby="sp02-title">
+                <div class="situation-page__banner-content">
+                    <p class="situation-page__eyebrow">Situation professionnelle SP02 · MediatekDocuments</p>
+                    <h1 id="sp02-title" class="situation-page__title">Développement et évolution d'une application C# avec API REST pour la gestion documentaire</h1>
+                    <p class="situation-page__lead">Application de gestion documentaire connectée à une API REST — BTS SIO option SLAM, CNED, <strong>2025</strong>.</p>
+                    <ul class="situation-page__pills" aria-label="Informations clés">
+                        <li class="situation-page__pill">Projet scolaire</li>
+                        <li class="situation-page__pill">Autonomie</li>
+                        <li class="situation-page__pill">Cahier des charges</li>
+                    </ul>
+                    <div class="situation-page__banner-badges" aria-label="Technologies principales">
+                        <span class="situation-page__tech-badge situation-page__tech-badge--accent">C#</span>
+                        <span class="situation-page__tech-badge">.NET</span>
+                        <span class="situation-page__tech-badge">API REST</span>
+                        <span class="situation-page__tech-badge">MySQL</span>
+                        <span class="situation-page__tech-badge">SQL</span>
+                    </div>
+                </div>
+                <div class="situation-page__banner-media">
+                    <div class="situation-page__banner-media-inner">
+                        <img src="../assets/images/sp02-1.png" alt="Gestion des documents dans l'application MediatekDocuments" width="1200" height="675" loading="eager" decoding="async">
+                    </div>
+                    <div class="situation-page__banner-overlay" aria-hidden="true"></div>
+                </div>
+            </header>
+
+            <section class="situation-page__section" aria-labelledby="sp02-intro-heading">
+                <h2 id="sp02-intro-heading" class="situation-page__section-title">Présentation du projet</h2>
+                <div class="situation-page__intro-grid">
+                    <div class="situation-page__intro-text">
+                        <p>Dans le cadre du BTS SIO option SLAM au CNED, j’ai travaillé sur <strong>MediatekDocuments</strong> : une application de gestion documentaire reliée à une <strong>API REST</strong> et à une base MySQL.</p>
+                        <p>L’application existante devait être enrichie avec de nouvelles fonctionnalités de <strong>gestion documentaire</strong> et de <strong>commandes</strong>, en respectant la sécurité, la qualité de code et la cohérence avec l’API.</p>
+                        <p>Le projet a été réalisé <strong>seul</strong>, découpé en missions avec temps estimé à respecter, jusqu’aux tests, à la documentation et à la préparation du déploiement.</p>
+                    </div>
+                    <figure class="situation-page__intro-figure">
+                        <img src="../assets/images/sp02-2.png" alt="Gestion des commandes dans l'application C#" width="640" height="400" loading="lazy" decoding="async">
+                        <figcaption class="situation-page__intro-caption">Application — gestion des commandes</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="situation-page__meta" aria-label="Informations sur le projet">
+                <div class="situation-page__meta-grid">
+                    <div class="situation-page__meta-item">
                         <strong>Contexte</strong>
                         <span>Projet réalisé dans le cadre de la formation BTS SIO option SLAM</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Structure / organisation</strong>
                         <span>Formation BTS SIO — CNED</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Type de mission</strong>
                         <span>Projet scolaire</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Période</strong>
                         <span>2025</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Contrainte de temps</strong>
                         <span>Projet découpé en missions avec temps estimé à respecter</span>
                     </div>
-                    <div class="info-item">
+                    <div class="situation-page__meta-item">
                         <strong>Personnes impliquées</strong>
                         <span>Travail réalisé seul</span>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            <!-- 1. Contexte du besoin -->
-            <article class="situation-section">
-                <h2>1. Contexte du besoin</h2>
-                <h3>Besoin de départ</h3>
-                <p>L'application existante devait être enrichie avec de nouvelles fonctionnalités de <strong>gestion documentaire</strong> et de <strong>commandes</strong>.</p>
-                <h3>Problématique</h3>
-                <p>Comment faire évoluer une application existante en respectant les contraintes fonctionnelles, la sécurité, la qualité de code et la cohérence entre l'application C# et l'API REST&nbsp;?</p>
-                <h3>Objectif principal</h3>
-                <p>Développer et améliorer une application de gestion documentaire connectée à une <strong>API REST</strong>.</p>
-                <h3>Objectifs secondaires</h3>
-                <ul class="competences-list">
-                    <li>Gérer les documents</li>
-                    <li>Gérer les commandes</li>
-                    <li>Gérer les exemplaires</li>
-                    <li>Mettre en place l'authentification</li>
-                    <li>Améliorer la sécurité et la qualité du code</li>
-                    <li>Intégrer des logs</li>
-                    <li>Tester et documenter l'application</li>
-                    <li>Préparer le déploiement</li>
-                </ul>
-            </article>
-
-            <!-- 2. Analyse du besoin -->
-            <article class="situation-section">
-                <h2>2. Analyse du besoin</h2>
-                <h3>Besoin métier</h3>
-                <p>Gérer des livres, DVD, revues, commandes et exemplaires dans une application documentaire.</p>
-                <h3>Contraintes</h3>
-                <ul class="competences-list">
-                    <li>Respect de l'existant</li>
-                    <li>Cohérence avec la base de données</li>
-                    <li>Respect des règles métier</li>
-                    <li>Sécurité des accès et des manipulations</li>
-                    <li>Respect des missions demandées</li>
-                </ul>
-                <h3>Attentes</h3>
-                <ul class="competences-list">
-                    <li>Application fonctionnelle</li>
-                    <li>Fonctionnalités complètes</li>
-                    <li>Base de données cohérente</li>
-                    <li>Application sécurisée</li>
-                    <li>Qualité de code correcte</li>
-                </ul>
-                <h3>Cahier des charges</h3>
-                <p>Oui, à travers les missions et consignes fournies dans le cadre de l'atelier.</p>
-                <h3>Contraintes techniques</h3>
-                <ul class="competences-list">
-                    <li>Utilisation de C#</li>
-                    <li>Utilisation d'une API REST</li>
-                    <li>Base de données MySQL</li>
-                    <li>Gestion des transactions</li>
-                    <li>Respect des règles ACID</li>
-                    <li>Mise en place de triggers SQL</li>
-                    <li>Réalisation de tests avec Postman</li>
-                </ul>
-            </article>
-
-            <!-- 3. Ma mission -->
-            <article class="situation-section">
-                <h2>3. Ma mission</h2>
-                <p><strong>Rôle :</strong> développeur — <strong>Travail :</strong> projet réalisé seul.</p>
-                <h3>Tâches confiées</h3>
-                <ul class="competences-list">
-                    <li>Ajouter, modifier et supprimer des documents</li>
-                    <li>Gérer les commandes de livres, DVD et revues</li>
-                    <li>Gérer l'état des exemplaires</li>
-                    <li>Mettre en place une authentification</li>
-                    <li>Corriger des problèmes de sécurité</li>
-                    <li>Intégrer des logs</li>
-                    <li>Réaliser des tests</li>
-                    <li>Créer la documentation</li>
-                    <li>Participer à la préparation du déploiement</li>
-                </ul>
-                <h3>Réalisé par moi-même</h3>
-                <p>L'ensemble des fonctionnalités demandées dans l'atelier a été réalisé individuellement.</p>
-                <h3>Modifications dans l'existant</h3>
-                <p>J'ai fait évoluer l'application C# existante, la base de données et l'API associée.</p>
-            </article>
-
-            <!-- 4. Réalisation technique -->
-            <article class="situation-section">
-                <h2>4. Réalisation technique</h2>
-                <h3>Technologies</h3>
-                <div class="tech-tags">
-                    <span class="tag">C#</span>
-                    <span class="tag">.NET</span>
-                    <span class="tag">API REST</span>
-                    <span class="tag">MySQL</span>
-                    <span class="tag">SQL</span>
+            <section class="situation-page__section" aria-labelledby="sp02-trios-heading">
+                <h2 id="sp02-trios-heading" class="visually-hidden">Contexte, objectifs et solution</h2>
+                <div class="situation-page__trio-grid">
+                    <article class="situation-page__trio-card">
+                        <div class="situation-page__trio-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3 class="situation-page__trio-title">Contexte</h3>
+                        <p class="situation-page__trio-text">L’application existante devait être enrichie avec de nouvelles fonctionnalités de <strong>gestion documentaire</strong> et de <strong>commandes</strong>.</p>
+                        <p class="situation-page__trio-text"><strong>Problématique :</strong> comment faire évoluer une application existante en respectant les contraintes fonctionnelles, la sécurité, la qualité de code et la cohérence entre l’application C# et l’API REST&nbsp;?</p>
+                    </article>
+                    <article class="situation-page__trio-card">
+                        <div class="situation-page__trio-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                        </div>
+                        <h3 class="situation-page__trio-title">Objectif</h3>
+                        <p class="situation-page__trio-text"><strong>Objectif principal :</strong> développer et améliorer une application de gestion documentaire connectée à une <strong>API REST</strong>.</p>
+                        <ul class="situation-page__trio-list">
+                            <li>Gérer les documents</li>
+                            <li>Gérer les commandes</li>
+                            <li>Gérer les exemplaires</li>
+                            <li>Mettre en place l’authentification</li>
+                            <li>Améliorer la sécurité et la qualité du code</li>
+                            <li>Intégrer des logs</li>
+                            <li>Tester et documenter l’application</li>
+                            <li>Préparer le déploiement</li>
+                        </ul>
+                    </article>
+                    <article class="situation-page__trio-card">
+                        <div class="situation-page__trio-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3 class="situation-page__trio-title">Solution développée</h3>
+                        <p class="situation-page__trio-text">Application cliente <strong>C#</strong> reliée à une <strong>API REST</strong> et à une base <strong>MySQL</strong>, avec transactions, triggers SQL et tests (Postman, tests unitaires).</p>
+                        <p class="situation-page__trio-text"><strong>Rôle :</strong> développeur — <strong>Travail :</strong> projet réalisé seul. L’ensemble des fonctionnalités demandées dans l’atelier a été réalisé individuellement.</p>
+                        <p class="situation-page__trio-text"><strong>Modifications dans l’existant :</strong> évolution de l’application C#, de la base de données et de l’API associée.</p>
+                    </article>
                 </div>
-                <h3>Architecture</h3>
-                <p>Application cliente C# reliée à une <strong>API REST</strong> et à une base de données MySQL.</p>
-                <h3>Logiciels et outils</h3>
-                <ul class="competences-list">
-                    <li><strong>IDE :</strong> Visual Studio</li>
-                    <li><strong>Tests API :</strong> Postman</li>
-                    <li><strong>Base de données :</strong> MySQL (phpMyAdmin ou outil SQL équivalent)</li>
-                    <li><strong>Versioning :</strong> Git, GitHub</li>
-                    <li><strong>Tests :</strong> Postman, tests unitaires</li>
-                    <li><strong>Gestion :</strong> organisation personnelle des tâches avec une logique de type Kanban</li>
-                </ul>
-            </article>
+            </section>
 
-            <!-- 5. Étapes de réalisation -->
-            <article class="situation-section">
-                <h2>5. Étapes de réalisation</h2>
-                <ul class="competences-list">
-                    <li><strong>Étape 1 —</strong> Gérer les documents avec ajout, modification et suppression sécurisée.</li>
-                    <li><strong>Étape 2 —</strong> Mettre en place la gestion des commandes de livres, DVD et revues.</li>
-                    <li><strong>Étape 3 —</strong> Ajouter le suivi de l'état des exemplaires.</li>
-                    <li><strong>Étape 4 —</strong> Mettre en place les authentifications et la gestion des droits.</li>
-                    <li><strong>Étape 5 —</strong> Renforcer la sécurité, corriger la qualité, ajouter les logs, tester, documenter et préparer le déploiement.</li>
-                </ul>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp02-tech-heading">
+                <h2 id="sp02-tech-heading" class="situation-page__section-title">Technologies utilisées</h2>
+                <p class="situation-page__section-lead">Stack applicative et outils utilisés tout au long du projet.</p>
+                <div class="situation-page__tech-row" aria-label="Stack technique">
+                    <span class="situation-page__tech-pill">C#</span>
+                    <span class="situation-page__tech-pill">.NET</span>
+                    <span class="situation-page__tech-pill">API REST</span>
+                    <span class="situation-page__tech-pill">MySQL</span>
+                    <span class="situation-page__tech-pill">SQL</span>
+                    <span class="situation-page__tech-pill">Git</span>
+                    <span class="situation-page__tech-pill">GitHub</span>
+                    <span class="situation-page__tech-pill">Postman</span>
+                </div>
+                <dl class="situation-page__tools">
+                    <div class="situation-page__tools-row">
+                        <dt>IDE</dt>
+                        <dd>Visual Studio</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Tests API</dt>
+                        <dd>Postman</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Base de données</dt>
+                        <dd>MySQL (phpMyAdmin ou outil SQL équivalent)</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Architecture</dt>
+                        <dd>Application cliente C# reliée à une API REST et à une base de données MySQL</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Versioning</dt>
+                        <dd>Git, GitHub</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Tests</dt>
+                        <dd>Postman, tests unitaires</dd>
+                    </div>
+                    <div class="situation-page__tools-row">
+                        <dt>Gestion</dt>
+                        <dd>Organisation personnelle des tâches avec une logique de type Kanban</dd>
+                    </div>
+                </dl>
+            </section>
 
-            <!-- 6. Fonctionnalités réalisées -->
-            <article class="situation-section">
-                <h2>6. Fonctionnalités réalisées</h2>
-                <ul class="competences-list">
-                    <li>Gestion des livres, DVD et revues</li>
-                    <li>Ajout, modification et suppression de documents avec sécurisation</li>
-                    <li>Gestion des commandes et de leur suivi</li>
-                    <li>Gestion de l'état des exemplaires</li>
-                    <li>Authentification avec limitation des accès selon le profil</li>
-                    <li>Ajout de logs</li>
-                    <li>Mise en place de tests</li>
-                    <li>Documentation et préparation au déploiement</li>
-                </ul>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp02-features-heading">
+                <h2 id="sp02-features-heading" class="situation-page__section-title">Fonctionnalités principales</h2>
+                <div class="situation-page__features">
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Documents (livres, DVD, revues)</h3>
+                        <p class="situation-page__feature-desc">Gestion des livres, DVD et revues dans l’application documentaire.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">CRUD documents sécurisé</h3>
+                        <p class="situation-page__feature-desc">Ajout, modification et suppression de documents avec sécurisation.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Commandes</h3>
+                        <p class="situation-page__feature-desc">Gestion des commandes et de leur suivi.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Exemplaires</h3>
+                        <p class="situation-page__feature-desc">Gestion de l’état des exemplaires.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Authentification</h3>
+                        <p class="situation-page__feature-desc">Authentification avec limitation des accès selon le profil.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><line x1="10" y1="9" x2="8" y2="9"></line></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Logs</h3>
+                        <p class="situation-page__feature-desc">Ajout de logs pour le suivi et le diagnostic.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Tests &amp; documentation</h3>
+                        <p class="situation-page__feature-desc">Mise en place de tests, documentation et préparation au déploiement.</p>
+                    </article>
+                    <article class="situation-page__feature">
+                        <div class="situation-page__feature-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="situation-page__feature-title">Sécurité</h3>
+                        <p class="situation-page__feature-desc">Correction de problèmes de sécurité et renforcement des accès.</p>
+                    </article>
+                </div>
+            </section>
 
-            <!-- 7. Difficultés rencontrées -->
-            <article class="situation-section">
-                <h2>7. Difficultés rencontrées</h2>
-                <h3>Comprendre la logique métier et les héritages entre tables</h3>
-                <p><strong>Solution :</strong> analyse de la structure de la base de données et respect des insertions multiples via transactions.</p>
-                <h3>Gérer correctement les règles métier sur les commandes et exemplaires</h3>
-                <p><strong>Solution :</strong> application des contraintes demandées, des triggers et des contrôles côté application.</p>
-                <h3>Faire fonctionner les échanges entre l'application C#, l'API REST et les tests</h3>
-                <p><strong>Solution :</strong> tests progressifs avec Postman et correction des échanges de données.</p>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp02-shots-heading">
+                <h2 id="sp02-shots-heading" class="situation-page__section-title">Captures du projet</h2>
+                <p class="situation-page__section-lead">Interface applicative, tests API et base de données.</p>
+                <div class="situation-page__shots">
+                    <a href="../assets/images/sp02-1.png" class="situation-page__shot" target="_blank" rel="noopener noreferrer">
+                        <span class="situation-page__shot-zoom">
+                            <img src="../assets/images/sp02-1.png" alt="Gestion des documents dans l'application C#" width="800" height="450" loading="lazy" decoding="async">
+                        </span>
+                        <span class="situation-page__shot-label">Documents</span>
+                    </a>
+                    <a href="../assets/images/sp02-2.png" class="situation-page__shot" target="_blank" rel="noopener noreferrer">
+                        <span class="situation-page__shot-zoom">
+                            <img src="../assets/images/sp02-2.png" alt="Gestion des commandes dans l'application C#" width="800" height="450" loading="lazy" decoding="async">
+                        </span>
+                        <span class="situation-page__shot-label">Commandes</span>
+                    </a>
+                    <a href="../assets/images/sp02-3.png" class="situation-page__shot" target="_blank" rel="noopener noreferrer">
+                        <span class="situation-page__shot-zoom">
+                            <img src="../assets/images/sp02-3.png" alt="Authentification ou gestion des exemplaires" width="800" height="450" loading="lazy" decoding="async">
+                        </span>
+                        <span class="situation-page__shot-label">Authentification / exemplaires</span>
+                    </a>
+                    <a href="../assets/images/sp02-api.png" class="situation-page__shot situation-page__shot--schema" target="_blank" rel="noopener noreferrer">
+                        <span class="situation-page__shot-zoom">
+                            <img src="../assets/images/sp02-api.png" alt="Tests de l'API REST avec Postman" width="800" height="450" loading="lazy" decoding="async">
+                        </span>
+                        <span class="situation-page__shot-label">API REST (Postman)</span>
+                    </a>
+                    <a href="../assets/images/sp02-bdd.png" class="situation-page__shot situation-page__shot--schema" target="_blank" rel="noopener noreferrer">
+                        <span class="situation-page__shot-zoom">
+                            <img src="../assets/images/sp02-bdd.png" alt="Structure ou aperçu de la base de données" width="800" height="450" loading="lazy" decoding="async">
+                        </span>
+                        <span class="situation-page__shot-label">Base de données</span>
+                    </a>
+                </div>
+            </section>
 
-            <!-- 8. Résultats -->
-            <article class="situation-section">
-                <h2>8. Résultats</h2>
-                <p>L'application a été enrichie avec de nouvelles fonctionnalités de gestion documentaire et une <strong>API exploitable</strong>.</p>
-                <p><strong>Projet terminé :</strong> oui.</p>
-                <h3>Ce qui fonctionne</h3>
-                <ul class="competences-list">
-                    <li>Gestion documentaire</li>
-                    <li>Gestion des commandes</li>
-                    <li>Authentification</li>
-                    <li>Suivi des exemplaires</li>
-                    <li>Sécurité de base</li>
-                    <li>Logs et tests</li>
-                </ul>
-                <h3>Ce qui reste améliorable</h3>
-                <ul class="competences-list">
-                    <li>L'interface peut encore être améliorée visuellement</li>
-                    <li>Certains traitements pourraient être davantage optimisés</li>
-                </ul>
-                <h3>Retour du tuteur / cadre du projet</h3>
-                <p>Le projet répond aux attentes pédagogiques de l'atelier.</p>
-                <h3>Ce que je retiens de cette expérience</h3>
-                <p>Ce projet m'a permis de mieux comprendre le développement d'une application métier en C#, les échanges via API REST, la gestion de base de données et les contraintes de sécurité.</p>
-            </article>
+            <section class="situation-page__section" aria-labelledby="sp02-skills-heading">
+                <h2 id="sp02-skills-heading" class="situation-page__section-title">Compétences acquises</h2>
+                <div class="situation-page__skill-grid">
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Développement</h3>
+                        <p class="situation-page__skill-text">Évolution d’une application métier en C# / .NET, intégration d’une API REST et mise en œuvre de la logique côté client et serveur.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Gestion de projet</h3>
+                        <p class="situation-page__skill-text">Découpage en missions avec temps estimé, organisation personnelle façon Kanban et suivi jusqu’aux livrables.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Base de données</h3>
+                        <p class="situation-page__skill-text">MySQL : cohérence avec les règles métier, transactions, triggers et relations entre commandes et exemplaires.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Interface utilisateur</h3>
+                        <p class="situation-page__skill-text">Application cliente Windows ; identification des pistes d’amélioration visuelle mentionnées en fin de projet.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Résolution de problèmes</h3>
+                        <p class="situation-page__skill-text">Analyse de la structure BDD et des héritages entre tables, règles métier sur commandes et exemplaires, débogage des échanges C# / API avec Postman.</p>
+                    </article>
+                    <article class="situation-page__skill-card">
+                        <h3 class="situation-page__skill-title">Travail en autonomie</h3>
+                        <p class="situation-page__skill-text">Réalisation individuelle des fonctionnalités de l’atelier : documents, commandes, sécurité, logs, tests et documentation.</p>
+                    </article>
+                </div>
+            </section>
 
-            <!-- 9. Compétences BTS mobilisées -->
-            <article class="situation-section">
-                <h2>9. Compétences BTS mobilisées</h2>
-                <ul class="competences-mobilisees">
-                    <li>
-                        <strong>B2.1 — Concevoir et développer une solution applicative</strong>
-                        <p>J'ai ajouté plusieurs fonctionnalités dans l'application C# et dans l'API.</p>
-                        <p><em>Preuves envisageables :</em> code source, captures d'écran, dépôt GitHub.</p>
-                    </li>
-                    <li>
-                        <strong>B2.3 — Gérer les données</strong>
-                        <p>J'ai travaillé sur la base de données, les commandes, les exemplaires, les transactions et les triggers.</p>
-                        <p><em>Preuves envisageables :</em> scripts SQL, schéma de la base de données, captures des tables.</p>
-                    </li>
-                    <li>
-                        <strong>B1.4 — Travailler en mode projet</strong>
-                        <p>J'ai suivi un ensemble de missions découpées en tâches avec une progression structurée.</p>
-                        <p><em>Preuves envisageables :</em> Kanban, compte rendu, bilans.</p>
-                    </li>
-                    <li>
-                        <strong>B3.5 — Assurer la cybersécurité d'une solution applicative et de son développement</strong>
-                        <p>J'ai mis en place des authentifications, des contrôles d'accès et des corrections de sécurité.</p>
-                        <p><em>Preuves envisageables :</em> code, configuration, captures des écrans d'authentification.</p>
-                    </li>
-                </ul>
-            </article>
+            <section class="situation-page__section situation-page__section--detail" aria-labelledby="sp02-detail-heading">
+                <h2 id="sp02-detail-heading" class="situation-page__section-title">Analyse, réalisation et bilan</h2>
 
-            <!-- 10. Livrables et preuves -->
-            <article class="situation-section">
-                <h2>10. Livrables et preuves</h2>
-                <p class="text-muted">Les preuves détaillées (captures, documents et éléments techniques) sont présentées ci-dessous.</p>
-
-                <ul class="competences-list">
-                    <li>
-                        <strong>Dépôt GitHub application C# :</strong>
-                        <a href="https://github.com/Bulo91/mediatekdocuments-csharp" target="_blank">Voir le dépôt</a>
-                    </li>
-                    <li>
-                        <strong>Dépôt GitHub API REST :</strong>
-                        <a href="https://github.com/Bulo91/rest_mediatekdocuments" target="_blank">Voir le dépôt</a>
-                    </li>
-                    <li>
-                        <strong>Cahier des charges :</strong>
-                        <a href="../assets/documents/cahier_des_chargessp2.pdf" target="_blank">Consulter le document</a>
-                    </li>
-                    <li>
-                        <strong>Missions du projet :</strong>
-                        <a href="../assets/documents/AP2_missions.pdf" target="_blank">Consulter les missions</a>
-                    </li>
-                </ul>
-
-                <h3>Captures de l'application</h3>
-                <div class="images-grid">
-                    <img src="../assets/images/sp02-1.png" alt="Gestion des documents dans l'application C#">
-                    <img src="../assets/images/sp02-2.png" alt="Gestion des commandes dans l'application C#">
-                    <img src="../assets/images/sp02-3.png" alt="Authentification ou gestion des exemplaires">
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Analyse du besoin</h3>
+                    <p class="situation-page__detail-p"><strong>Besoin métier :</strong> gérer des livres, DVD, revues, commandes et exemplaires dans une application documentaire.</p>
+                    <div class="situation-page__detail-cols">
+                        <div>
+                            <p class="situation-page__detail-label">Contraintes</p>
+                            <ul class="situation-page__detail-list">
+                                <li>Respect de l’existant</li>
+                                <li>Cohérence avec la base de données</li>
+                                <li>Respect des règles métier</li>
+                                <li>Sécurité des accès et des manipulations</li>
+                                <li>Respect des missions demandées</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="situation-page__detail-label">Attentes</p>
+                            <ul class="situation-page__detail-list">
+                                <li>Application fonctionnelle</li>
+                                <li>Fonctionnalités complètes</li>
+                                <li>Base de données cohérente</li>
+                                <li>Application sécurisée</li>
+                                <li>Qualité de code correcte</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="situation-page__detail-label">Cahier des charges &amp; technique</p>
+                            <ul class="situation-page__detail-list">
+                                <li>Cahier des charges : oui, à travers les missions et consignes fournies dans le cadre de l’atelier.</li>
+                                <li>C#, API REST, MySQL, transactions, règles ACID, triggers SQL, tests avec Postman.</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
 
-                <h3>API REST et base de données</h3>
-                <div class="images-grid">
-                    <img src="../assets/images/sp02-api.png" alt="Tests de l'API REST avec Postman">
-                    <img src="../assets/images/sp02-bdd.png" alt="Structure ou aperçu de la base de données">
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Ma mission — tâches confiées</h3>
+                    <ul class="situation-page__detail-list situation-page__detail-list--2col">
+                        <li>Ajouter, modifier et supprimer des documents</li>
+                        <li>Gérer les commandes de livres, DVD et revues</li>
+                        <li>Gérer l’état des exemplaires</li>
+                        <li>Mettre en place une authentification</li>
+                        <li>Corriger des problèmes de sécurité</li>
+                        <li>Intégrer des logs</li>
+                        <li>Réaliser des tests</li>
+                        <li>Créer la documentation</li>
+                        <li>Participer à la préparation du déploiement</li>
+                    </ul>
                 </div>
-            </article>
 
-            <!-- 11. Bilan personnel -->
-            <article class="situation-section">
-                <h2>11. Bilan personnel</h2>
-                <h3>Ce que j'ai appris</h3>
-                <ul class="competences-list">
-                    <li>Faire évoluer une application existante</li>
-                    <li>Travailler avec une API REST</li>
-                    <li>Mieux comprendre la logique métier d'une application documentaire</li>
-                    <li>Gérer des règles métier et des contraintes SQL</li>
-                    <li>Tester et documenter une application</li>
-                </ul>
-                <h3>Ce que je ferais différemment</h3>
-                <p>Je structurerais davantage certains traitements dès le départ et j'anticiperais mieux les points liés à la base de données.</p>
-                <h3>Ce que cette situation montre de moi</h3>
-                <p>Cette situation montre mon autonomie, ma capacité d'adaptation, ma rigueur et ma progression sur un projet technique complet.</p>
-                <h3>Pourquoi cette situation est importante dans mon portfolio</h3>
-                <p>Elle montre ma capacité à travailler sur une application métier complète en C#, avec API, base de données, sécurité, qualité et tests.</p>
-            </article>
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Étapes de réalisation</h3>
+                    <ol class="situation-page__steps">
+                        <li><strong>Étape 1 —</strong> Gérer les documents avec ajout, modification et suppression sécurisée.</li>
+                        <li><strong>Étape 2 —</strong> Mettre en place la gestion des commandes de livres, DVD et revues.</li>
+                        <li><strong>Étape 3 —</strong> Ajouter le suivi de l’état des exemplaires.</li>
+                        <li><strong>Étape 4 —</strong> Mettre en place les authentifications et la gestion des droits.</li>
+                        <li><strong>Étape 5 —</strong> Renforcer la sécurité, corriger la qualité, ajouter les logs, tester, documenter et préparer le déploiement.</li>
+                    </ol>
+                </div>
 
-            <!-- 12. Synthèse -->
-            <article class="situation-section">
-                <h2>12. Synthèse</h2>
-                <p>La situation <strong>MediatekDocuments</strong> couvre l'évolution d'une application C# et de son API REST pour la gestion documentaire (documents, commandes, exemplaires, authentification), avec exigences de sécurité, de qualité et de cohérence avec une base MySQL, en lien direct avec les objectifs du BTS SIO SLAM.</p>
-            </article>
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Difficultés rencontrées</h3>
+                    <div class="situation-page__diff-grid">
+                        <article class="situation-page__diff-card">
+                            <h4 class="situation-page__diff-h">Logique métier &amp; BDD</h4>
+                            <p>Comprendre la logique métier et les héritages entre tables.</p>
+                            <p><strong>Solution :</strong> analyse de la structure de la base de données et respect des insertions multiples via transactions.</p>
+                        </article>
+                        <article class="situation-page__diff-card">
+                            <h4 class="situation-page__diff-h">Règles métier</h4>
+                            <p>Gérer correctement les règles métier sur les commandes et exemplaires.</p>
+                            <p><strong>Solution :</strong> application des contraintes demandées, des triggers et des contrôles côté application.</p>
+                        </article>
+                        <article class="situation-page__diff-card">
+                            <h4 class="situation-page__diff-h">Échanges C# / API</h4>
+                            <p>Faire fonctionner les échanges entre l’application C#, l’API REST et les tests.</p>
+                            <p><strong>Solution :</strong> tests progressifs avec Postman et correction des échanges de données.</p>
+                        </article>
+                    </div>
+                </div>
 
-            <nav class="situation-nav" aria-label="Navigation entre les situations">
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Résultats</h3>
+                    <p class="situation-page__detail-p">L’application a été enrichie avec de nouvelles fonctionnalités de gestion documentaire et une <strong>API exploitable</strong>.</p>
+                    <p class="situation-page__detail-p"><strong>Projet terminé :</strong> oui.</p>
+                    <p class="situation-page__detail-p"><strong>Ce que je retiens de cette expérience :</strong> ce projet m’a permis de mieux comprendre le développement d’une application métier en C#, les échanges via API REST, la gestion de base de données et les contraintes de sécurité.</p>
+                    <div class="situation-page__detail-cols">
+                        <div>
+                            <p class="situation-page__detail-label">Ce qui fonctionne</p>
+                            <ul class="situation-page__detail-list">
+                                <li>Gestion documentaire</li>
+                                <li>Gestion des commandes</li>
+                                <li>Authentification</li>
+                                <li>Suivi des exemplaires</li>
+                                <li>Sécurité de base</li>
+                                <li>Logs et tests</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="situation-page__detail-label">Ce qui reste améliorable</p>
+                            <ul class="situation-page__detail-list">
+                                <li>L’interface peut encore être améliorée visuellement</li>
+                                <li>Certains traitements pourraient être davantage optimisés</li>
+                            </ul>
+                            <p class="situation-page__detail-p"><strong>Retour du tuteur / cadre du projet :</strong> le projet répond aux attentes pédagogiques de l’atelier.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Compétences BTS mobilisées</h3>
+                    <ul class="situation-page__bts-list">
+                        <li class="situation-page__bts-item">
+                            <strong>B2.1 — Concevoir et développer une solution applicative</strong>
+                            <p>J’ai ajouté plusieurs fonctionnalités dans l’application C# et dans l’API.</p>
+                            <p><em>Preuves envisageables :</em> code source, captures d’écran, dépôt GitHub.</p>
+                        </li>
+                        <li class="situation-page__bts-item">
+                            <strong>B2.3 — Gérer les données</strong>
+                            <p>J’ai travaillé sur la base de données, les commandes, les exemplaires, les transactions et les triggers.</p>
+                            <p><em>Preuves envisageables :</em> scripts SQL, schéma de la base de données, captures des tables.</p>
+                        </li>
+                        <li class="situation-page__bts-item">
+                            <strong>B1.4 — Travailler en mode projet</strong>
+                            <p>J’ai suivi un ensemble de missions découpées en tâches avec une progression structurée.</p>
+                            <p><em>Preuves envisageables :</em> Kanban, compte rendu, bilans.</p>
+                        </li>
+                        <li class="situation-page__bts-item">
+                            <strong>B3.5 — Assurer la cybersécurité d’une solution applicative et de son développement</strong>
+                            <p>J’ai mis en place des authentifications, des contrôles d’accès et des corrections de sécurité.</p>
+                            <p><em>Preuves envisageables :</em> code, configuration, captures des écrans d’authentification.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Livrables et preuves</h3>
+                    <p class="situation-page__section-lead">Les preuves détaillées (captures, documents et éléments techniques) sont regroupées ci-dessous.</p>
+                    <ul class="situation-page__links">
+                        <li>
+                            <strong>Dépôt GitHub application C# :</strong>
+                            <a href="https://github.com/Bulo91/mediatekdocuments-csharp" target="_blank" rel="noopener noreferrer">Voir le dépôt</a>
+                        </li>
+                        <li>
+                            <strong>Dépôt GitHub API REST :</strong>
+                            <a href="https://github.com/Bulo91/rest_mediatekdocuments" target="_blank" rel="noopener noreferrer">Voir le dépôt</a>
+                        </li>
+                        <li>
+                            <strong>Cahier des charges :</strong>
+                            <a href="../assets/documents/cahier_des_chargessp2.pdf" target="_blank" rel="noopener noreferrer">Consulter le document</a>
+                        </li>
+                        <li>
+                            <strong>Missions du projet :</strong>
+                            <a href="../assets/documents/AP2_missions.pdf" target="_blank" rel="noopener noreferrer">Consulter les missions</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="situation-page__detail-block">
+                    <h3 class="situation-page__detail-title">Bilan personnel</h3>
+                    <div class="situation-page__detail-cols">
+                        <div>
+                            <p class="situation-page__detail-label">Ce que j’ai appris</p>
+                            <ul class="situation-page__detail-list">
+                                <li>Faire évoluer une application existante</li>
+                                <li>Travailler avec une API REST</li>
+                                <li>Mieux comprendre la logique métier d’une application documentaire</li>
+                                <li>Gérer des règles métier et des contraintes SQL</li>
+                                <li>Tester et documenter une application</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="situation-page__detail-label">Ce que je ferais différemment</p>
+                            <p class="situation-page__detail-p">Je structurerais davantage certains traitements dès le départ et j’anticiperais mieux les points liés à la base de données.</p>
+                            <p class="situation-page__detail-label">Ce que cette situation montre de moi</p>
+                            <p class="situation-page__detail-p">Cette situation montre mon autonomie, ma capacité d’adaptation, ma rigueur et ma progression sur un projet technique complet.</p>
+                        </div>
+                    </div>
+                    <p class="situation-page__detail-p"><strong>Pourquoi cette situation est importante dans mon portfolio :</strong> elle montre ma capacité à travailler sur une application métier complète en C#, avec API, base de données, sécurité, qualité et tests.</p>
+                </div>
+
+                <div class="situation-page__detail-block situation-page__detail-block--highlight">
+                    <h3 class="situation-page__detail-title">Synthèse</h3>
+                    <p class="situation-page__detail-p">La situation <strong>MediatekDocuments</strong> couvre l’évolution d’une application C# et de son API REST pour la gestion documentaire (documents, commandes, exemplaires, authentification), avec exigences de sécurité, de qualité et de cohérence avec une base MySQL, en lien direct avec les objectifs du BTS SIO SLAM.</p>
+                </div>
+            </section>
+
+            <nav class="situation-nav situation-page__nav" aria-label="Navigation entre les situations">
                 <a href="situation-01.html">← SP01 — MediatekFormation</a>
                 <a href="situation-03.html">SP03 — suite du portfolio →</a>
             </nav>
-        </section>
+        </div>
     </main>
 
     <footer>
