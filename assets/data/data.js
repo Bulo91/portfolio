@@ -28,24 +28,24 @@ const portfolioData = {
         localisation: "Évry",
         photo: "", // Désactivée temporairement : laisser vide
         /** Accueil (hero) : statut affiché sous le nom */
-        titrePrincipal: "Étudiant en BTS SIO option SLAM",
+        titrePrincipal: "Développeur Full-Stack | BTS SIO SLAM | Recherche alternance Bac+3",
         /** Texte de présentation sous le statut (page d'accueil) */
         presentationAccueil:
-            "Je présente ici mon parcours, mes compétences, mes projets et mes expériences réalisés dans le cadre de mon BTS SIO SLAM.",
+            "Titulaire d’un BTS SIO option SLAM obtenu en 2026, je souhaite poursuivre en Bac+3 informatique, idéalement en alternance. Je m’intéresse au développement Full-Stack, web, logiciel et applicatif.",
         objectifProfessionnel:
-            "Continuer à me former en informatique pour évoluer vers un métier de développeur full stack.",
+            "Je recherche une alternance en développement Full-Stack en Île-de-France pour poursuivre mon parcours en Bac+3 informatique et contribuer à des projets concrets.",
         resumeParagraphes: [],
         objectif:
-            "Continuer à me former en informatique pour évoluer vers un métier de développeur full stack.",
+            "Je recherche une alternance en développement Full-Stack en Île-de-France pour poursuivre mon parcours en Bac+3 informatique et contribuer à des projets concrets.",
 
         // Technologies maîtrisées (pour les badges)
-        technos: ["JavaScript", "PHP", "SQL", "HTML/CSS", "Java"],
+        technos: ["PHP", "Symfony", "Java", "C#", "SQL", "Android", "HTML/CSS", "JavaScript"],
 
         // Réseaux sociaux / liens
         reseaux: {
             linkedin: "https://www.linkedin.com/in/bk910/",
             github: "https://github.com/Bulo91",
-            portfolio: ""
+            portfolio: "https://portfolio-bulent.com"
         }
     },
 
@@ -226,7 +226,7 @@ const portfolioData = {
     situations: [
         {
             id: "SP01",
-            titre: "Développement et amélioration d'une application web avec Symfony",
+            titre: "MediaTekFormation — Application web Symfony",
             contexte: "Projet scolaire — BTS SIO SLAM (CNED)",
             organisation: "CNED — formation BTS SIO",
             periode: "2024 – 2025",
@@ -267,7 +267,7 @@ const portfolioData = {
         {
             id: "SP02",
             titre:
-                "Développement et évolution d'une application C# avec API REST pour la gestion documentaire",
+                "MediaTekDocuments — Application C# WinForms et API REST",
             contexte: "Projet scolaire — BTS SIO SLAM (CNED) — MediatekDocuments",
             organisation: "CNED — formation BTS SIO",
             periode: "2025",
@@ -308,7 +308,7 @@ const portfolioData = {
         {
             id: "SP03",
             titre:
-                "Développement d'une application mobile Android avec gestion des favoris",
+                "Projets Android — MediaTekFormation Mobile",
             contexte: "Projet scolaire — BTS SIO SLAM (CNED) — MediatekFormation Mobile",
             organisation: "CNED — formation BTS SIO",
             periode: "2025",
@@ -424,9 +424,9 @@ const portfolioData = {
             specialite: "SLAM (Solutions Logicielles et Applications Métiers)",
             etablissement: "CNED",
             ville: "À distance",
-            periode: "Depuis septembre 2023",
+            periode: "Septembre 2023 à juillet 2026 — diplôme obtenu en 2026",
             description:
-                "Formation à distance. Première année commencée au CFA ITIS à Évry, puis poursuite au CNED. Développement d'applications, conception de solutions logicielles et gestion de bases de données."
+                "BTS SIO option SLAM obtenu en 2026. CFA ITIS : septembre 2023 à juillet 2024 ; CNED à distance : septembre 2024 à juillet 2026. Développement d'applications, conception de solutions logicielles et gestion de bases de données."
         },
         {
             diplome: "BUT GEII — 1re année",
@@ -472,17 +472,17 @@ const portfolioData = {
     // Aligné sur pages/competences-bts.html (affichage statique ; données de secours / cohérence)
     competencesTechniques: {
         langages: [
+            { nom: "PHP", niveau: "Intermédiaire", contexte: "Développement back-end", projets: "Symfony, BTS" },
+            { nom: "Symfony", niveau: "Intermédiaire", contexte: "Applications web", projets: "MediatekFormation" },
+            { nom: "Java", niveau: "Intermédiaire", contexte: "POO et Android", projets: "MediatekFormation Mobile" },
+            { nom: "C#", niveau: "Débutant", contexte: "Application Windows WinForms et API REST", projets: "MediatekDocuments" },
+            { nom: "SQL", niveau: "Intermédiaire", contexte: "Bases de données", projets: "BTS, API, Android" },
             { nom: "HTML", niveau: "Bon", contexte: "Structure des pages web", projets: "Portfolio, projets BTS" },
             { nom: "CSS", niveau: "Bon", contexte: "Mise en forme, responsive design", projets: "Portfolio, projets web" },
             { nom: "JavaScript", niveau: "Débutant", contexte: "Interactions simples", projets: "Portfolio" },
-            { nom: "PHP", niveau: "Intermédiaire", contexte: "Développement back-end", projets: "Symfony, BTS" },
-            { nom: "SQL", niveau: "Intermédiaire", contexte: "Bases de données", projets: "BTS, API, Android" },
-            { nom: "Java", niveau: "Intermédiaire", contexte: "POO et Android", projets: "MediatekFormation Mobile" },
-            { nom: "C#", niveau: "Débutant", contexte: "API REST", projets: "MediatekDocuments" },
-            { nom: "Python", niveau: "Débutant", contexte: "Apprentissage", projets: "Exercices" },
-            { nom: "Symfony", niveau: "Intermédiaire", contexte: "Applications web", projets: "MediatekFormation" },
             { nom: "Twig", niveau: "Intermédiaire", contexte: "Templates côté serveur", projets: "Symfony" },
             { nom: "API REST", niveau: "Intermédiaire", contexte: "Communication entre services", projets: "API, Android" },
+            { nom: "Python", niveau: "Débutant", contexte: "Apprentissage", projets: "Exercices" },
             { nom: "C", niveau: "Débutant", contexte: "Bases programmation système", projets: "BUT GEII — 1re année" }
         ],
         frameworks: [],
