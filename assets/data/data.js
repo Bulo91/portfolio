@@ -19,27 +19,20 @@ const portfolioData = {
     profil: {
         nom: "KURT",
         prenom: "Bulent",
-        option: "SLAM",
-        annee: "2024-2026",
-        etablissement: "CNED",
-        ville: "Évry",
+        etablissement: "IUT d’Évry, Université Évry Paris-Saclay",
+        ville: "Évry-Courcouronnes",
         email: "bulentkurt802@gmail.com",
         telephone: "06 38 01 83 21",
-        localisation: "Évry",
-        photo: "", // Désactivée temporairement : laisser vide
-        /** Accueil (hero) : statut affiché sous le nom */
-        titrePrincipal: "Développeur Full-Stack | BTS SIO SLAM | Recherche alternance Bac+3",
-        /** Texte de présentation sous le statut (page d'accueil) */
+        telephoneHref: "tel:+33638018321",
+        localisation: "Évry-Courcouronnes (91)",
+        photo: "",
+        titrePrincipal: "Développeur web full stack en alternance",
         presentationAccueil:
-            "Titulaire d’un BTS SIO option SLAM obtenu en 2026, je souhaite poursuivre en Bac+3 informatique, idéalement en alternance. Je m’intéresse au développement Full-Stack, web, logiciel et applicatif.",
+            "Je prépare la licence professionnelle Métiers de l’informatique : applications web à l’IUT d’Évry. Chez MTD Construction, je travaille sur les outils numériques utilisés au bureau et sur les chantiers.",
         objectifProfessionnel:
-            "Je recherche une alternance en développement Full-Stack en Île-de-France pour poursuivre mon parcours en Bac+3 informatique et contribuer à des projets concrets.",
+            "Je veux concevoir des applications de gestion faciles à prendre en main, du premier écran jusqu’à la base de données.",
         resumeParagraphes: [],
-        objectif:
-            "Je recherche une alternance en développement Full-Stack en Île-de-France pour poursuivre mon parcours en Bac+3 informatique et contribuer à des projets concrets.",
-
-        // Technologies maîtrisées (pour les badges)
-        technos: ["PHP", "Symfony", "Java", "C#", "SQL", "Android", "HTML/CSS", "JavaScript"],
+        technos: ["PHP", "Symfony", "Laravel", "JavaScript", "HTML/CSS", "MySQL", "PostgreSQL", "Git"],
 
         // Réseaux sociaux / liens
         reseaux: {
@@ -393,23 +386,23 @@ const portfolioData = {
             images: [
                 {
                     file: "stage2-01.png",
-                    alt: "Évolution du site MTD Construction — capture 1 (fonctionnalités ou tableau de bord)"
+                    alt: "Prototype de stage MTD Construction — capture 1 (fonctionnalités ou tableau de bord)"
                 },
                 {
                     file: "stage2-02.png",
-                    alt: "Évolution du site MTD Construction — capture 2 (interface projet ou gestion)"
+                    alt: "Prototype de stage MTD Construction — capture 2 (interface projet ou gestion)"
                 },
                 {
                     file: "stage2-03.png",
-                    alt: "Évolution du site MTD Construction — capture 3 (parcours utilisateur)"
+                    alt: "Prototype de stage MTD Construction — capture 3 (parcours utilisateur)"
                 },
                 {
                     file: "stage2-04.png",
-                    alt: "Évolution du site MTD Construction — capture 4 (formulaire ou détail)"
+                    alt: "Prototype de stage MTD Construction — capture 4 (formulaire ou détail)"
                 },
                 {
                     file: "stage2-05.png",
-                    alt: "Évolution du site MTD Construction — capture 5 (vue d'ensemble du site)"
+                    alt: "Prototype de stage MTD Construction — capture 5 (vue d'ensemble du site)"
                 }
             ]
         }
@@ -420,11 +413,19 @@ const portfolioData = {
     // =========================================================================
     formations: [
         {
+            diplome: "Licence professionnelle Métiers de l’informatique : applications web",
+            specialite: "Développement avancé d’applications web intranet et internet (DAWII)",
+            etablissement: "IUT d’Évry, Université Évry Paris-Saclay",
+            ville: "Évry-Courcouronnes",
+            periode: "Depuis septembre 2026",
+            description: "Parcours DAWII en cours. Je poursuis cette licence en alternance chez MTD Construction."
+        },
+        {
             diplome: "BTS SIO (Services Informatiques aux Organisations) – option SLAM",
             specialite: "SLAM (Solutions Logicielles et Applications Métiers)",
             etablissement: "CNED",
             ville: "À distance",
-            periode: "Septembre 2023 à juillet 2026 — diplôme obtenu en 2026",
+            periode: "Septembre 2023 à juillet 2026 — diplôme obtenu en juillet 2026",
             description:
                 "BTS SIO option SLAM obtenu en 2026. CFA ITIS : septembre 2023 à juillet 2024 ; CNED à distance : septembre 2024 à juillet 2026. Développement d'applications, conception de solutions logicielles et gestion de bases de données."
         },
@@ -442,7 +443,7 @@ const portfolioData = {
             specialite: "Systèmes d'Information et Numérique",
             etablissement: "Lycée Georges Brassens",
             ville: "Évry-Courcouronnes",
-            periode: "2022",
+            periode: "Juillet 2022",
             description: "Mention Assez bien. Bases en informatique, réseaux et systèmes numériques."
         }
     ],
@@ -459,10 +460,9 @@ const portfolioData = {
             nom: "PIX",
             organisme: "Ministère de l'Éducation nationale / Plateforme PIX",
             date: "16/02/2026",
-            description:
-                "Évaluation et validation des compétences numériques (données, communication, sécurité, création de contenu).",
+            description: "Niveau Avancé 1, 519 points sur 895.",
             lien: "",
-            fichier: ""
+            fichier: "certification-pix-20260216.pdf"
         }
     ],
 
@@ -472,8 +472,8 @@ const portfolioData = {
     // Aligné sur pages/competences-bts.html (affichage statique ; données de secours / cohérence)
     competencesTechniques: {
         langages: [
-            { nom: "PHP", niveau: "Intermédiaire", contexte: "Développement back-end", projets: "Symfony, BTS" },
-            { nom: "Symfony", niveau: "Intermédiaire", contexte: "Applications web", projets: "MediatekFormation" },
+            { nom: "PHP", niveau: "Intermédiaire", contexte: "Développement back-end", projets: "MTD Construction, FleetCare Pro, BTS" },
+            { nom: "Symfony", niveau: "Intermédiaire", contexte: "Applications web", projets: "Prototype MTD, MediatekFormation" },
             { nom: "Java", niveau: "Intermédiaire", contexte: "POO et Android", projets: "MediatekFormation Mobile" },
             { nom: "C#", niveau: "Débutant", contexte: "Application Windows WinForms et API REST", projets: "MediatekDocuments" },
             { nom: "SQL", niveau: "Intermédiaire", contexte: "Bases de données", projets: "BTS, API, Android" },
@@ -485,8 +485,13 @@ const portfolioData = {
             { nom: "Python", niveau: "Débutant", contexte: "Apprentissage", projets: "Exercices" },
             { nom: "C", niveau: "Débutant", contexte: "Bases programmation système", projets: "BUT GEII — 1re année" }
         ],
-        frameworks: [],
-        basesDonnees: null,
+        frameworks: [{ nom: "Laravel", utilisation: "Application de gestion d’atelier", projets: "FleetCare Pro" }],
+        basesDonnees: {
+            sgdb: "MySQL, PostgreSQL, SQLite",
+            contexte: "Applications web, client Windows et application Android",
+            operations: ["Modélisation relationnelle", "Requêtes SQL", "Persistance locale"],
+            projets: "FleetCare Pro, MediaTekDocuments, MediaTekFormation Mobile"
+        },
         outilsDev: [
             { nom: "Git", usage: "Versioning — BTS, stages" },
             { nom: "GitHub", usage: "Dépôts — projets" },
@@ -504,7 +509,7 @@ const portfolioData = {
             { titre: "Travail en mode projet (Kanban)", description: "Tâches et avancement." },
             { titre: "UML", description: "Cas d’utilisation, classes." },
             { titre: "MCD / MLD / MPD", description: "Modélisation données avant SQL." },
-            { titre: "Tests", description: "Vérifications manuelles des parcours." },
+            { titre: "Tests", description: "Vérification des parcours et tests automatisés avec Pest et PHPUnit." },
             { titre: "Débogage", description: "Erreurs, logs, IDE." },
             { titre: "Sécurité (bases)", description: "Validation, bonnes pratiques." },
             { titre: "Responsive design", description: "CSS et media queries." },
