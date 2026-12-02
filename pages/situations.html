@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projets de Bulent KURT : lecteur IPTV Android TV en cours, MediaTekFormation avec Symfony, MediaTekDocuments en C# et projets Android.">
+    <meta name="description" content="Projets de Bulent KURT chez MTD Construction, projets personnels FleetCare Pro, Mon Budget et Android TV, et applications réalisées en BTS SIO.">
     <meta name="author" content="Bulent KURT">
     <meta name="theme-color" content="#7C9EB2">
-    <title>Situations professionnelles | Portfolio BTS SIO SLAM - Bulent KURT</title>
+    <title>Projets | Bulent KURT</title>
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -22,8 +22,8 @@
                 <li><a href="a-propos.html">À propos</a></li>
                 <li><a href="formation.html">Formation</a></li>
                 <li><a href="competences-bts.html">Compétences</a></li>
-                <li><a href="situations.html" class="active">Situations</a></li>
-                <li><a href="stages.html">Stages</a></li>
+                <li><a href="situations.html" class="active">Projets</a></li>
+                <li><a href="stages.html">Expériences</a></li>
                 <li><a href="veille-technologique.html">Veille technologique</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -58,57 +58,75 @@
 
     <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
-        <!-- ===== EN-TÊTE DE PAGE ===== -->
         <section class="page-header">
-            <a href="../index.html" class="back-link">← Retour à l'accueil</a>
-            <h1>Projets et situations professionnelles</h1>
+            <a href="../index.html" class="back-link">← Retour à l’accueil</a>
+            <h1>Mes projets</h1>
+            <p>Applications web et mobiles réalisées en entreprise, à titre personnel et pendant mon BTS.</p>
         </section>
 
-        <!-- ===== LISTE DES SITUATIONS ===== -->
-        <section class="content">
-            <div class="section-title">
-                <h2>Projet personnel en cours</h2>
+        <section class="content" aria-labelledby="projets-entreprise">
+            <div class="section-title"><h2 id="projets-entreprise">En entreprise</h2></div>
+            <div class="situations-grid">
+                <article class="situation-card">
+                    <h3>Tableau de bord des chantiers</h3>
+                    <p class="situation-context">MTD Construction · En cours de cadrage</p>
+                    <p>Je définis les besoins d’un outil destiné à réunir le planning, les dépenses et les photos d’un chantier et permettre de préparer ses devis et ses factures.</p>
+                    <a href="stages.html#alternance" class="btn btn-secondary btn-sm">Voir mes missions</a>
+                </article>
+                <article class="situation-card">
+                    <h3>Site vitrine de MTD Construction</h3>
+                    <p class="situation-context">Stage puis alternance · 2024 et 2026</p>
+                    <p>J’ai créé et mis en ligne la première version en six semaines en 2024. En octobre 2026, j’ai revu les pages qui présentent les prestations et les réalisations et permettent de demander un devis.</p>
+                    <a href="stages.html#stage-2024" class="btn btn-secondary btn-sm">Voir la première version</a>
+                </article>
+                <article class="situation-card">
+                    <h3>Prototype de suivi des projets clients</h3>
+                    <p class="situation-context">MTD Construction · Stage de février à mars 2025</p>
+                    <p>J’ai développé un espace d’administration en PHP, Symfony et MySQL pour explorer le suivi des dossiers clients. Ce prototype est resté au stade de la démonstration.</p>
+                    <a href="stages.html#stage-2025" class="btn btn-secondary btn-sm">Découvrir le prototype</a>
+                </article>
             </div>
+        </section>
 
-            <article class="situation-card">
-                <h3>Lecteur IPTV Android TV</h3>
-                <p class="situation-context">Projet personnel — en cours de développement</p>
-                <p>Je développe un lecteur IPTV pour Android TV avec Kotlin, Media3 et Room. Le travail porte sur l’import et le parsing de listes M3U, une architecture modulaire et une navigation adaptée à la télécommande (DPAD), avec tests et suivi du code avec Git/GitHub.</p>
-                <div class="situation-tags">
-                    <span class="tag">Kotlin</span><span class="tag">Android TV</span><span class="tag">Media3</span><span class="tag">Room</span><span class="tag">M3U</span><span class="tag">DPAD</span>
-                </div>
-            </article>
-
-            <div class="section-title">
-                <h2>Projets réalisés pendant le BTS SIO SLAM</h2>
+        <section class="content" aria-labelledby="projets-personnels">
+            <div class="section-title"><h2 id="projets-personnels">Projets personnels</h2></div>
+            <div class="situations-grid">
+                <article id="fleetcare" class="situation-card">
+                    <h3>FleetCare Pro</h3>
+                    <p>Dans cette application en préproduction, le client accepte ou refuse un devis depuis son portail. Le garage retrouve sa réponse dans le dossier de l’intervention.</p>
+                    <div class="situation-tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">PostgreSQL</span></div>
+                    <a href="situation-04.html" class="btn btn-secondary btn-sm">Découvrir FleetCare Pro</a>
+                </article>
+                <article class="situation-card">
+                    <h3>Mon Budget</h3>
+                    <p>Pour suivre mes dépenses, j’ai développé un outil qui regroupe dans une même vue les opérations issues de plusieurs sources de paiement. J’ai testé la version 1.4 en local.</p>
+                </article>
+                <article class="situation-card">
+                    <h3>Lecteur IPTV pour Android TV</h3>
+                    <p>Je travaille sur l’import de listes de chaînes M3U et sur une interface qui se pilote avec les touches directionnelles de la télécommande.</p>
+                    <div class="situation-tags"><span class="tag">Kotlin</span><span class="tag">Media3</span><span class="tag">Room</span></div>
+                </article>
             </div>
-            
-            <div id="situationsContainer">
-                <!-- Généré dynamiquement par JavaScript depuis data.js -->
-                <noscript>
-                    <div class="situations-grid">
-                        <article class="situation-card">
-                            <h3>SP01 - MediatekFormation</h3>
-                            <p class="situation-context">Projet scolaire (CNED) - 2024-2025</p>
-                            <p>Amelioration d'une application web Symfony avec back-office, securisation et tests.</p>
-                            <a href="situation-01.html" class="btn btn-secondary btn-sm">Voir le detail</a>
-                        </article>
-                        
-                        <article class="situation-card">
-                            <h3>SP02 - MediatekDocuments</h3>
-                            <p class="situation-context">Projet scolaire (CNED) - 2025</p>
-                            <p>Evolution d'une application C# et API REST pour la gestion documentaire et la securite.</p>
-                            <a href="situation-02.html" class="btn btn-secondary btn-sm">Voir le detail</a>
-                        </article>
-                        
-                        <article class="situation-card">
-                            <h3>SP03 - MediatekFormation Mobile</h3>
-                            <p class="situation-context">Projet scolaire (CNED) - 2025</p>
-                            <p>Developpement Android avec filtrage, favoris, SQLite et synchronisation via API REST.</p>
-                            <a href="situation-03.html" class="btn btn-secondary btn-sm">Voir le detail</a>
-                        </article>
-                    </div>
-                </noscript>
+        </section>
+
+        <section class="content" aria-labelledby="projets-bts">
+            <div class="section-title"><h2 id="projets-bts">Projets du BTS SIO SLAM</h2></div>
+            <div class="situations-grid">
+                <article class="situation-card">
+                    <h3>MediaTekFormation</h3>
+                    <p>Développement d’un espace d’administration Symfony pour gérer les formations, les playlists et les catégories d’un catalogue vidéo.</p>
+                    <a href="situation-01.html" class="btn btn-secondary btn-sm">Voir l’application web</a>
+                </article>
+                <article class="situation-card">
+                    <h3>MediaTekDocuments</h3>
+                    <p>Évolution d’un logiciel de médiathèque en C# et de son API REST pour gérer les documents, les exemplaires et les commandes.</p>
+                    <a href="situation-02.html" class="btn btn-secondary btn-sm">Voir le logiciel documentaire</a>
+                </article>
+                <article class="situation-card">
+                    <h3>MediaTekFormation Mobile</h3>
+                    <p>Ajout d’une recherche par titre et de favoris enregistrés dans SQLite sur l’application Android de consultation des formations.</p>
+                    <a href="situation-03.html" class="btn btn-secondary btn-sm">Voir l’application Android</a>
+                </article>
             </div>
         </section>
     </main>
@@ -116,7 +134,7 @@
     <!-- ========== FOOTER ========== -->
     <footer>
         <div class="footer-content">
-            <p>&copy; 2026 - Bulent KURT - Portfolio BTS SIO SLAM</p>
+            <p class="footer-copyright">&copy; 2026 · Bulent KURT</p>
             <p>
                 <a href="https://github.com/Bulo91" target="_blank" rel="noopener noreferrer">GitHub</a> |
                 <a href="https://www.linkedin.com/in/bk910/" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
