@@ -6,7 +6,7 @@
     <meta name="description" content="SP02 — Développement et évolution d'une application C# avec API REST pour la gestion documentaire (MediatekDocuments, BTS SIO SLAM CNED).">
     <meta name="author" content="Bulent KURT">
     <meta name="theme-color" content="#7C9EB2">
-    <title>SP02 — Développement et évolution d'une application C# avec API REST pour la gestion documentaire | Portfolio BTS SIO SLAM</title>
+    <title>SP02 — Développement et évolution d'une application C# avec API REST pour la gestion documentaire | BTS SIO · Bulent KURT</title>
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -21,8 +21,8 @@
                 <li><a href="a-propos.html">À propos</a></li>
                 <li><a href="formation.html">Formation</a></li>
                 <li><a href="competences-bts.html">Compétences</a></li>
-                <li><a href="situations.html" class="active">Situations</a></li>
-                <li><a href="stages.html">Stages</a></li>
+                <li><a href="situations.html" class="active">Projets</a></li>
+                <li><a href="stages.html">Expériences</a></li>
                 <li><a href="veille-technologique.html">Veille technologique</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -76,26 +76,19 @@
                         <span class="situation-page__tech-badge">SQL</span>
                     </div>
                 </div>
-                <div class="situation-page__banner-media">
-                    <div class="situation-page__banner-media-inner">
-                        <img src="../assets/images/sp02-1.png" alt="Gestion des documents dans l'application MediatekDocuments" width="1200" height="675" loading="eager" decoding="async">
-                    </div>
-                    <div class="situation-page__banner-overlay" aria-hidden="true"></div>
+                <div class="situation-page__banner-content">
+                    <h2 class="situation-page__detail-title">Une application pour les équipes de médiathèque</h2>
+                    <p>Les services administratifs et de prêt du réseau MediaTek86 ont besoin de retrouver un document, de suivre sa commande, puis de connaître l’état de chaque exemplaire.</p>
+                    <a href="../assets/documents/cahier_des_chargessp2.pdf">Lire le cahier des charges (PDF)</a>
                 </div>
             </header>
 
             <section class="situation-page__section" aria-labelledby="sp02-intro-heading">
                 <h2 id="sp02-intro-heading" class="situation-page__section-title">Présentation du projet</h2>
-                <div class="situation-page__intro-grid">
-                    <div class="situation-page__intro-text">
-                        <p>Dans le cadre du BTS SIO option SLAM au CNED, j’ai travaillé sur <strong>MediatekDocuments</strong> : une application de gestion documentaire reliée à une <strong>API REST</strong> et à une base MySQL.</p>
-                        <p>L’application existante devait être enrichie avec de nouvelles fonctionnalités de <strong>gestion documentaire</strong> et de <strong>commandes</strong>, en respectant la sécurité, la qualité de code et la cohérence avec l’API.</p>
-                        <p>Le projet a été réalisé <strong>seul</strong>, découpé en missions avec temps estimé à respecter, jusqu’aux tests, à la documentation et à la préparation du déploiement.</p>
-                    </div>
-                    <figure class="situation-page__intro-figure">
-                        <img src="../assets/images/sp02-2.png" alt="Gestion des commandes dans l'application C#" width="640" height="400" loading="lazy" decoding="async">
-                        <figcaption class="situation-page__intro-caption">Application — gestion des commandes</figcaption>
-                    </figure>
+                <div class="situation-page__intro-text">
+                    <p>Dans le cadre du BTS SIO option SLAM au CNED, j’ai travaillé sur <strong>MediatekDocuments</strong> : une application de gestion documentaire reliée à une <strong>API REST</strong> et à une base MySQL.</p>
+                    <p>L’application existante devait être enrichie avec de nouvelles fonctionnalités de <strong>gestion documentaire</strong> et de <strong>commandes</strong>, en respectant la sécurité, la qualité de code et la cohérence avec l’API.</p>
+                    <p>Le projet a été réalisé <strong>seul</strong>, découpé en missions avec temps estimé à respecter, jusqu’aux tests, à la documentation et à la préparation du déploiement.</p>
                 </div>
             </section>
 
@@ -276,39 +269,18 @@
             </section>
 
             <section class="situation-page__section" aria-labelledby="sp02-shots-heading">
-                <h2 id="sp02-shots-heading" class="situation-page__section-title">Captures du projet</h2>
-                <p class="situation-page__section-lead">Interface applicative, tests API et base de données.</p>
-                <div class="situation-page__shots">
-                    <a href="../assets/images/sp02-1.png" class="situation-page__shot" target="_blank" rel="noopener noreferrer">
-                        <span class="situation-page__shot-zoom">
-                            <img src="../assets/images/sp02-1.png" alt="Gestion des documents dans l'application C#" width="800" height="450" loading="lazy" decoding="async">
-                        </span>
-                        <span class="situation-page__shot-label">Documents</span>
-                    </a>
-                    <a href="../assets/images/sp02-2.png" class="situation-page__shot" target="_blank" rel="noopener noreferrer">
-                        <span class="situation-page__shot-zoom">
-                            <img src="../assets/images/sp02-2.png" alt="Gestion des commandes dans l'application C#" width="800" height="450" loading="lazy" decoding="async">
-                        </span>
-                        <span class="situation-page__shot-label">Commandes</span>
-                    </a>
-                    <a href="../assets/images/sp02-3.png" class="situation-page__shot" target="_blank" rel="noopener noreferrer">
-                        <span class="situation-page__shot-zoom">
-                            <img src="../assets/images/sp02-3.png" alt="Authentification ou gestion des exemplaires" width="800" height="450" loading="lazy" decoding="async">
-                        </span>
-                        <span class="situation-page__shot-label">Authentification / exemplaires</span>
-                    </a>
-                    <a href="../assets/images/sp02-api.png" class="situation-page__shot situation-page__shot--schema" target="_blank" rel="noopener noreferrer">
-                        <span class="situation-page__shot-zoom">
-                            <img src="../assets/images/sp02-api.png" alt="Tests de l'API REST avec Postman" width="800" height="450" loading="lazy" decoding="async">
-                        </span>
-                        <span class="situation-page__shot-label">API REST (Postman)</span>
-                    </a>
-                    <a href="../assets/images/sp02-bdd.png" class="situation-page__shot situation-page__shot--schema" target="_blank" rel="noopener noreferrer">
-                        <span class="situation-page__shot-zoom">
-                            <img src="../assets/images/sp02-bdd.png" alt="Structure ou aperçu de la base de données" width="800" height="450" loading="lazy" decoding="async">
-                        </span>
-                        <span class="situation-page__shot-label">Base de données</span>
-                    </a>
+                <h2 id="sp02-shots-heading" class="situation-page__section-title">Deux exemples dans le code</h2>
+                <div class="situations-grid">
+                    <article class="situation-card">
+                        <h3>Commandes de documents</h3>
+                        <p>Le client Windows représente les commandes de livres et de DVD en C#. Un test vérifie comment les valeurs transmises sont reprises lors de la création d’une commande.</p>
+                        <a href="https://github.com/Bulo91/mediatekdocuments-csharp/blob/main/MediaTekDocumentsTests/model/CommandeDocumentTests.cs">Voir le test C# d’une commande</a>
+                    </article>
+                    <article class="situation-card">
+                        <h3>Abonnements aux revues</h3>
+                        <p>Côté API, un test vérifie si une date de parution se situe dans la période couverte par un abonnement.</p>
+                        <a href="https://github.com/Bulo91/rest_mediatekdocuments/blob/main/src/test/ParutionDansAbonnementTest.php">Voir le test PHP des dates de parution</a>
+                    </article>
                 </div>
             </section>
 
@@ -460,29 +432,29 @@
                         <li class="situation-page__bts-item">
                             <strong>B2.1 — Concevoir et développer une solution applicative</strong>
                             <p>J’ai ajouté plusieurs fonctionnalités dans l’application C# et dans l’API.</p>
-                            <p><em>Preuves envisageables :</em> code source, captures d’écran, dépôt GitHub.</p>
+
                         </li>
                         <li class="situation-page__bts-item">
                             <strong>B2.3 — Gérer les données</strong>
                             <p>J’ai travaillé sur la base de données, les commandes, les exemplaires, les transactions et les triggers.</p>
-                            <p><em>Preuves envisageables :</em> scripts SQL, schéma de la base de données, captures des tables.</p>
+
                         </li>
                         <li class="situation-page__bts-item">
                             <strong>B1.4 — Travailler en mode projet</strong>
                             <p>J’ai suivi un ensemble de missions découpées en tâches avec une progression structurée.</p>
-                            <p><em>Preuves envisageables :</em> Kanban, compte rendu, bilans.</p>
+
                         </li>
                         <li class="situation-page__bts-item">
                             <strong>B3.5 — Assurer la cybersécurité d’une solution applicative et de son développement</strong>
                             <p>J’ai mis en place des authentifications, des contrôles d’accès et des corrections de sécurité.</p>
-                            <p><em>Preuves envisageables :</em> code, configuration, captures des écrans d’authentification.</p>
+
                         </li>
                     </ul>
                 </div>
 
                 <div class="situation-page__detail-block">
                     <h3 class="situation-page__detail-title">Livrables et preuves</h3>
-                    <p class="situation-page__section-lead">Les preuves détaillées (captures, documents et éléments techniques) sont regroupées ci-dessous.</p>
+                    <p class="situation-page__section-lead">Les dépôts publics permettent de consulter le code du client et de l’API. Les documents du CNED décrivent les fonctionnalités attendues.</p>
                     <ul class="situation-page__links">
                         <li>
                             <strong>Dépôt GitHub application C# :</strong>
@@ -541,7 +513,7 @@
 
     <footer>
         <div class="footer-content">
-            <p>&copy; 2026 - Bulent KURT - Portfolio BTS SIO SLAM</p>
+            <p class="footer-copyright">&copy; 2026 · Bulent KURT</p>
             <p>
                 <a href="https://github.com/Bulo91" target="_blank" rel="noopener noreferrer">GitHub</a> |
                 <a href="https://www.linkedin.com/in/bk910/" target="_blank" rel="noopener noreferrer">LinkedIn</a> |

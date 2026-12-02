@@ -5,34 +5,6 @@
    =================================== */
 
 /* ===================================
-   @font-face - Polices locales
-   ===================================
-   Fichiers attendus dans /assets/fonts/ :
-   - poppins.woff2 (pour titres h1, h2, h3, navbar)
-   - inter.woff2 (pour texte courant)
-   
-   Téléchargement : https://gwfh.mranftl.com/fonts
-   =================================== */
-
-/* Poppins - Police pour les titres (h1, h2, h3) et navbar */
-@font-face {
-    font-family: 'Poppins';
-    src: url('../fonts/poppins.woff2') format('woff2');
-    font-weight: 400 700; /* Supporte Regular à Bold */
-    font-style: normal;
-    font-display: swap;
-}
-
-/* Inter - Police pour le texte courant */
-@font-face {
-    font-family: 'Inter';
-    src: url('../fonts/inter.woff2') format('woff2');
-    font-weight: 400 600; /* Supporte Regular à SemiBold */
-    font-style: normal;
-    font-display: swap;
-}
-
-/* ===================================
    Variables CSS - Mode Clair (défaut)
    ===================================
    Design System Bleu

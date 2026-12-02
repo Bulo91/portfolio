@@ -1,3 +1,20 @@
+# Portfolio de Bulent KURT
+
+Je suis développeur web full stack en alternance chez MTD Construction et étudiant en licence professionnelle Métiers de l’informatique : applications web à l’IUT d’Évry. Ce portfolio présente mon expérience en entreprise, mes projets personnels et les travaux que j’ai réalisés en BTS SIO option SLAM.
+
+- [Mon expérience chez MTD Construction](pages/stages.html)
+- [Mes projets](pages/situations.html), dont [FleetCare Pro](pages/situation-04.html)
+- [Mon parcours de formation](pages/formation.html) et [mon CV](assets/documents/CV_Bulent_KURT.pdf)
+
+## Aperçu local
+
+Le site utilise des pages HTML, une feuille de style et du JavaScript. À la racine du dépôt, lancer `python3 -m http.server 8000`, puis ouvrir `http://localhost:8000`.
+
+Le projet GitHub est relié à Cloudflare Pages. Le contrôle **Cloudflare Pages** associé au commit indique le résultat du déploiement.
+
+<details>
+<summary>Notes de la version préparée pour le BTS SIO</summary>
+
 # Portfolio BTS SIO SLAM - Épreuve E4
 
 Portfolio numérique statique pour le BTS Services Informatiques aux Organisations, option SLAM (Solutions Logicielles et Applications Métiers).
@@ -293,3 +310,5 @@ Ce portfolio est un template à compléter. Pour toute question concernant :
 **Bonne chance pour votre BTS SIO ! 🎓**
 
 *Portfolio créé avec HTML, CSS et JavaScript vanilla - 100% offline*
+
+</details>

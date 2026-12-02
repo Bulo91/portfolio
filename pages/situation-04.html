@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Situation professionnelle 04 - non publiee dans cette version du portfolio.">
+    <meta name="description" content="Projet personnel de Bulent KURT développé avec Laravel et PostgreSQL. Un portail pour le suivi des interventions automobiles et la validation des devis.">
     <meta name="author" content="Bulent KURT">
     <meta name="theme-color" content="#7C9EB2">
-    <title>SP04 | Portfolio BTS SIO SLAM</title>
+    <title>FleetCare Pro | Bulent KURT</title>
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -18,8 +18,8 @@
                 <li><a href="a-propos.html">À propos</a></li>
                 <li><a href="formation.html">Formation</a></li>
                 <li><a href="competences-bts.html">Compétences</a></li>
-                <li><a href="situations.html" class="active">Situations</a></li>
-                <li><a href="stages.html">Stages</a></li>
+                <li><a href="situations.html" class="active">Projets</a></li>
+                <li><a href="stages.html">Expériences</a></li>
                 <li><a href="veille-technologique.html">Veille technologique</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -46,20 +46,39 @@
     </header>
     <main>
         <section class="page-header">
-            <a href="situations.html" class="back-link">← Retour aux situations</a>
-            <h1>SP04 non publiee</h1>
-            <p>Cette situation est volontairement masquee dans la version actuellement publiee du portfolio.</p>
+            <a href="situations.html#projets-personnels" class="back-link">← Retour aux projets personnels</a>
+            <h1>FleetCare Pro</h1>
+            <p>Projet personnel en préproduction · Application web pour garages et clients</p>
         </section>
-        <section class="content">
-            <article class="about-section">
-                <h3>Version en ligne</h3>
-                <p>Le portfolio publie actuellement les situations SP01, SP02 et SP03, qui sont finalisees et presentables.</p>
-            </article>
-        </section>
+        <div class="content situation-page__inner">
+            <section class="situation-page__section">
+                <h2 class="situation-page__section-title">Du devis à la décision du client</h2>
+                <p class="situation-page__section-lead">Passionné d’automobile, j’ai développé un portail qui permet à un garage et à son client de suivre la même intervention. J’ai voulu qu’une réponse à un devis puisse être retrouvée dans le dossier, sans ressaisie.</p>
+                <div class="situations-grid">
+                <article class="situation-card">
+                    <h3>Côté garage</h3>
+                    <p>Le garage suit l’intervention et transmet le devis. Il peut ensuite consulter la décision du client dans le dossier correspondant.</p>
+                </article>
+                <article class="situation-card">
+                    <h3>Côté client</h3>
+                    <p>Depuis son espace, le client consulte le devis et choisit de l’accepter ou de le refuser. Tant qu’il n’a pas répondu, le devis reste en attente.</p>
+                </article>
+                </div>
+            </section>
+            <section class="situation-page__section">
+                <h2 class="situation-page__section-title">Développement et tests</h2>
+                <p class="situation-page__section-lead">J’ai construit l’application en PHP avec Laravel et PostgreSQL. Parmi les règles que j’ai vérifiées, un devis envoyé conserve le statut « en attente » tant que le client n’a pris aucune décision.</p>
+                <p>Lors de l’exécution de juillet 2026, les <strong>344 tests automatisés</strong> du projet ont réussi.</p>
+            </section>
+            <nav class="situation-nav situation-page__nav" aria-label="Autres projets">
+                <a href="situations.html#projets-personnels">← Tous mes projets personnels</a>
+                <a href="stages.html#alternance">Mon travail en entreprise →</a>
+            </nav>
+        </div>
     </main>
     <footer>
         <div class="footer-content">
-            <p>&copy; 2026 - Bulent KURT - Portfolio BTS SIO SLAM</p>
+            <p class="footer-copyright">&copy; 2026 · Bulent KURT</p>
             <p>
                 <a href="https://github.com/Bulo91" target="_blank" rel="noopener noreferrer">GitHub</a> |
                 <a href="https://www.linkedin.com/in/bk910/" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
