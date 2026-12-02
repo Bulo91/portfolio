@@ -591,12 +591,11 @@
         updateFooter() {
             const p = portfolioData.profil;
             const nom = this.nomComplet();
-            const year = 2026;
-            const line = `© ${year} ${nom} - Portfolio BTS SIO`;
+            const line = `© ${new Date().getFullYear()} · ${nom}`;
 
             document.querySelectorAll('footer .footer-content').forEach(fc => {
-                const firstP = fc.querySelector('p.footer-copyright') || fc.querySelector('p');
-                if (firstP && /Portfolio BTS SIO/i.test(firstP.textContent)) {
+                const firstP = fc.querySelector('.footer-copyright');
+                if (firstP) {
                     firstP.textContent = line;
                 }
                 fc.querySelectorAll('a').forEach(a => {
@@ -611,8 +610,7 @@
                         a.href = `mailto:${p.email}`;
                     }
                     if (a.getAttribute('href')?.startsWith('tel:') && p.telephone) {
-                        const tel = String(p.telephone).replace(/\s/g, '');
-                        a.href = `tel:${tel}`;
+                        a.href = p.telephoneHref;
                     }
                 });
             });
@@ -634,7 +632,7 @@
             if (presEl && p.presentationAccueil) presEl.textContent = p.presentationAccueil;
 
             const objLabel = hero.querySelector('.hero-objective-label');
-            if (objLabel) objLabel.textContent = 'Objectif professionnel :';
+            if (objLabel) objLabel.textContent = 'Objectif professionnel';
 
             const objText = hero.querySelector('.hero-objective-text');
             if (objText && p.objectifProfessionnel) objText.textContent = p.objectifProfessionnel;
@@ -668,8 +666,7 @@
 
             const phoneP = root.querySelector('.contact-list li:nth-child(3) p');
             if (phoneP && p.telephone) {
-                const tel = String(p.telephone).replace(/\s/g, '');
-                phoneP.innerHTML = `<a href="tel:${Utils.escapeHTML(tel)}">${Utils.escapeHTML(p.telephone)}</a>`;
+                phoneP.innerHTML = `<a href="${Utils.escapeHTML(p.telephoneHref)}">${Utils.escapeHTML(p.telephone)}</a>`;
             }
 
             const locP = root.querySelector('.contact-list li:nth-child(4) p');
@@ -1030,8 +1027,8 @@
                     <div class="placeholder-photo">${photoBlock}</div>
                     <div class="profile-info">
                         <h2>${Utils.escapeHTML(profil.prenom)} ${Utils.escapeHTML(profil.nom)}</h2>
-                        <p class="role">BTS SIO Option ${Utils.escapeHTML(profil.option)} — ${Utils.escapeHTML(profil.annee)}</p>
-                        <p>${Utils.escapeHTML(profil.objectif)}</p>
+                        <p class="role">${Utils.escapeHTML(profil.titrePrincipal)}</p>
+                        <p>${Utils.escapeHTML(profil.presentationAccueil)}</p>
                         <div class="tech-tags mt-md">${techTags}</div>
                     </div>
                 </div>
@@ -1396,7 +1393,7 @@
         StageScreenshots.init();
 
         // Log dev
-        console.log('✅ Portfolio BTS SIO - Scripts initialisés');
+        console.log('✅ Portfolio - Scripts initialisés');
     }
 
     // Démarrer
